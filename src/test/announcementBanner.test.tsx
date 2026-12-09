@@ -30,30 +30,20 @@ describe("partnership announcement banner", () => {
   it("sits under the nav with both partner logos and opens a two-tab dialog", () => {
     renderHeader();
 
-    const banner = screen.getByRole("button", {
-      name: /One month in Lisbon and already working with/i,
-    });
+    const banner = screen.getByRole("button", { name: /learn more/i });
     expect(banner.getAttribute("aria-haspopup")).toBe("dialog");
 
-    // Soft diagonal wash, capped at 56px so it never outgrows the h-16 nav.
-    expect(banner.className).toContain("announcement-wash");
+    // Lavender strip, capped at 56px so it never outgrows the h-16 nav above it.
+    expect(banner.className).toContain("bg-[rgb(205,212,249)]");
     expect(banner.className).toContain("min-h-14");
     expect(banner.className).toContain("w-full");
 
-    // One short white line, no "learn more" link.
+    // One FreeBrain-blue phrase, no separate eyebrow styling.
     expect(banner.textContent).toContain(
-      "One month in Lisbon and already working with",
+      "One month working in Lisbon and already working with",
     );
-    expect(banner.textContent).not.toMatch(/learn more/i);
-    const [glint, phrase] = Array.from(banner.querySelectorAll("span"));
-    expect(glint.className).toContain("announcement-glint");
-    expect(glint.getAttribute("aria-hidden")).toBe("true");
-    expect(phrase.className).toContain("text-foreground");
-    // Not bold.
-    expect(phrase.className).not.toMatch(/font-(bold|semibold|extrabold)/);
-    // 20% smaller than text-sm / sm:text-base.
-    expect(phrase.className).toContain("text-[0.7rem]");
-    expect(phrase.className).toContain("sm:text-[0.8rem]");
+    expect(banner.querySelectorAll("span")).toHaveLength(2);
+    expect(banner.querySelector("span")?.className).toContain("text-background");
 
     const logos = Array.from(banner.querySelectorAll("img")).map((img) =>
       img.getAttribute("src"),
@@ -62,13 +52,6 @@ describe("partnership announcement banner", () => {
     logos.forEach((src) => expect(src).not.toContain("http"));
     // The Santa Casa block mark gets rounded corners.
     expect(banner.querySelector("img")?.className).toContain("rounded-lg");
-
-    // Both marks share one wrapper so they wrap as a unit — full width on
-    // the second line below sm, never a lone logo left behind on line one.
-    const logoGroup = banner.querySelector("img")?.parentElement;
-    expect(logoGroup?.querySelectorAll("img")).toHaveLength(2);
-    expect(logoGroup?.className).toContain("basis-full");
-    expect(logoGroup?.className).toContain("sm:basis-auto");
 
     fireEvent.click(banner);
 
@@ -97,9 +80,7 @@ describe("partnership announcement banner", () => {
   it("carries every announcement video across the two tabs", () => {
     renderHeader();
 
-    fireEvent.click(
-      screen.getByRole("button", { name: /One month in Lisbon and already working with/i }),
-    );
+    fireEvent.click(screen.getByRole("button", { name: /learn more/i }));
     const dialog = screen.getByRole("dialog");
 
     // Tab 1 — Santa Casa card, with the workshop sample player in its footer.
