@@ -7,7 +7,7 @@ interface AdvisorsSectionProps {
   onOpenModal: OpenModalFn;
 }
 
-/** Advisors band — Anoop + Martin spotlights, with a full-width invite card opening the advisors modal. */
+/** Advisors band — Anoop + Martin + Sri spotlights, with an invite card of the same width opening the advisors modal. */
 export const AdvisorsSection = ({ onOpenModal }: AdvisorsSectionProps) => {
   const { t } = useTranslation();
 
@@ -90,9 +90,37 @@ export const AdvisorsSection = ({ onOpenModal }: AdvisorsSectionProps) => {
             </p>
           </a>
 
+          <a
+            href={EXTERNAL_LINKS.sriLinkedin}
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label={`${t("advisors.members.advisor3.name")} on LinkedIn`}
+            className="flex flex-col items-center text-center gap-4 rounded-2xl bg-secondary border border-foreground/10 p-6 transition-colors hover:bg-secondary/80"
+          >
+            <div className="flex h-[155px] w-[155px] shrink-0 items-center justify-center rounded-full border border-foreground bg-foreground/10 p-[10px]">
+              <img
+                src="/advisor_sri.jpeg"
+                alt={t("advisors.members.advisor3.name")}
+                loading="lazy"
+                className="h-full w-full rounded-full object-cover object-top"
+              />
+            </div>
+            <div className="space-y-1 flex flex-col items-center">
+              <h4 className="text-base font-semibold text-foreground">
+                {t("advisors.members.advisor3.name")}
+              </h4>
+              <p className="text-xs font-medium italic text-brand-pink">
+                {t("advisors.members.advisor3.role")}
+              </p>
+            </div>
+            <p className="text-sm text-muted-foreground leading-relaxed flex-1 whitespace-pre-line">
+              {t("advisors.members.advisor3.contribution")}
+            </p>
+          </a>
+
           <article
             onClick={openAdvisorsModal}
-            className="col-span-full flex flex-col items-center justify-center text-center gap-4 rounded-2xl bg-secondary border border-foreground/10 p-6 transition-colors hover:bg-secondary/80 cursor-pointer group"
+            className="flex flex-col items-center justify-center text-center gap-4 rounded-2xl bg-secondary border border-foreground/10 p-6 transition-colors hover:bg-secondary/80 cursor-pointer group"
           >
             <div
               aria-hidden="true"

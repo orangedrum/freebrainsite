@@ -13,6 +13,8 @@ const Index = lazy(() => import("./pages/Index"));
 const About = lazy(() => import("./pages/About"));
 const Team = lazy(() => import("./pages/Team"));
 const LisbonPilot = lazy(() => import("./pages/LisbonPilot"));
+const Pilot = lazy(() => import("./pages/Pilot"));
+const News = lazy(() => import("./pages/News"));
 const MovementPlanner = lazy(() => import("./pages/MovementPlanner"));
 const Movements = lazy(() => import("./pages/Movements"));
 const BunnyChallenge = lazy(() => import("./pages/BunnyChallenge"));
@@ -45,6 +47,8 @@ const App = () => (
             <Route path="/team" element={<Team />} />
             <Route path="/teams" element={<Navigate to="/team" replace />} />
             <Route path="/lisbon-pilot" element={<LisbonPilot />} />
+            <Route path="/pilot" element={<Pilot />} />
+            <Route path="/news" element={<News />} />
             <Route path="/movement-planner" element={<MovementPlanner />} />
             <Route path="/movements" element={<Movements />} />
             <Route path="/bunny-challenge" element={<BunnyChallenge />} />

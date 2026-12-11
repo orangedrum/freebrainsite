@@ -7,7 +7,7 @@ import { SectionHeading } from "@/components/shared/SectionHeading";
 import { GridBackground } from "@/components/shared/GridBackground";
 import { HeroSection } from "@/features/home/HeroSection";
 import { ConditionsMarquee } from "@/features/home/ConditionsMarquee";
-import { WebSummitSection } from "@/features/home/WebSummitSection";
+import { PilotBannerSection } from "@/features/home/PilotBannerSection";
 import { OnDemandTherapySection } from "@/features/home/OnDemandTherapySection";
 import { BecomeFreeBrainerSection } from "@/features/home/BecomeFreeBrainerSection";
 import { GetInvolvedSection } from "@/features/home/GetInvolvedSection";
@@ -51,7 +51,7 @@ const Index = () => {
 
       <main className="flex-1">
         <HeroSection onOpenModal={openModal} />
-        <WebSummitSection />
+        <PilotBannerSection />
         <ConditionsMarquee />
 
         <section id="platform" className="relative scroll-mt-24 overflow-hidden py-20 md:py-32 z-0">

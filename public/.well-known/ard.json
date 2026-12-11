@@ -76,6 +76,41 @@
         "language": "en",
         "schemaOrgType": "Event"
       }
+    },
+    {
+      "identifier": "urn:air:freethebrains.com:web:pilot",
+      "displayName": "FreeBrain Medellín Pilot",
+      "type": "text/html",
+      "url": "https://www.freethebrains.com/pilot",
+      "description": "The FreeBrain Q1 2027 pilot across 1–3 care facilities in Medellín: mandate, plan, and how physical therapists, care facilities, academic partners and sponsors take part.",
+      "tags": ["research-pilot", "movement-therapy", "medellin", "care-facilities", "sponsorship"],
+      "representativeQueries": [
+        "join a movement therapy pilot in Medellín",
+        "sponsor a neurological care pilot",
+        "physical therapist pilot program for Parkinson's"
+      ],
+      "updatedAt": "2026-12-10T00:00:00Z",
+      "metadata": {
+        "language": "en",
+        "schemaOrgType": "CollectionPage"
+      }
+    },
+    {
+      "identifier": "urn:air:freethebrains.com:web:news",
+      "displayName": "FreeBrain News",
+      "type": "text/html",
+      "url": "https://www.freethebrains.com/news",
+      "description": "Announcements and press from FreeBrain: clinical partnerships, community programs and conference appearances.",
+      "tags": ["news", "announcements", "press", "partnerships"],
+      "representativeQueries": [
+        "FreeBrain announcements and partnerships",
+        "FreeBrain press and news"
+      ],
+      "updatedAt": "2026-12-10T00:00:00Z",
+      "metadata": {
+        "language": "en",
+        "schemaOrgType": "CollectionPage"
+      }
     }
   ]
 }

@@ -13,7 +13,8 @@
     "tryBunnyDemo": "Prueba el demo del conejo ✌️👈",
     "primaryNavigation": "Navegación principal",
     "openMenu": "Abrir menú",
-    "closeMenu": "Cerrar menú"
+    "closeMenu": "Cerrar menú",
+    "news": "Noticias"
   },
   "breadcrumb": {
     "home": "Inicio"
@@ -447,6 +448,11 @@
         "name": "Martín Zúñiga",
         "role": "Cofundador y CEO de Hattrick IT | MBA | Dispositivos médicos y salud digital",
         "contribution": "Como veterano en salud digital, Martín dirige una empresa de desarrollo de software que trabaja en medtech y salud digital. Su experiencia incluye construir productos digitales y software para entornos regulados, trabajar con equipos en fase temprana y hacer crecer un negocio.\n\nComo asesor de FreeBrain, Martín apoya al equipo en decisiones de producto y tecnología, estrategia de negocios y convertir ideas en pasos prácticos."
+      },
+      "advisor3": {
+        "name": "Sri Soundararajan",
+        "role": "Fundador y CEO de SpadEx, Líder de ingeniería de software, Inversor, Asesor de startups, Mentor",
+        "contribution": "Sri es fundador y CEO de SpadEx, pionero en microagentes tokenómicos nativos para empresas. Sri cuenta con 18 años de experiencia profesional dirigiendo organizaciones de ingeniería en Intel, Mobileye, Samsung y NVidia. Con una profunda experiencia en inteligencia artificial y desarrollo de software de productos, crea aplicaciones de IA reales y diseña soluciones de IA agéntica escalables y económicamente viables. Además de su labor emprendedora, asesora e invierte activamente en startups de tecnología de IA en fase temprana."
       }
     }
   },
@@ -482,15 +488,8 @@
       }
     }
   },
-  "announcementBanner": {
-    "phrase": "Un mes en Lisboa y ya trabajamos con",
-    "modalTitle": "Nuestro primer mes en Lisboa",
-    "modalDescription": "Desde que aterrizamos en Lisboa el mes pasado, FreeBrain ya trabaja con dos socios locales.",
-    "tabSantaCasa": "Santa Casa",
-    "tabCentro": "Centro de Fisioterapia",
-    "storyCta": "Encantados de trabajar con Santa Casa"
-  },
   "about": {
+    "newsCta": "Encantados de trabajar con Santa Casa",
     "title": "Sobre FreeBrain: De la distonía focal a la terapia de movimiento",
     "description": "La historia de FreeBrain: el diagnóstico de distonía focal de un baterista de Disney, el tango como medicina y cómo mantener activo a un padre con Parkinson en casa.",
     "personJobTitle": "Fundadora y diseñadora de innovación",
@@ -598,19 +597,134 @@
     }
   },
   "websummit": {
-    "pill": "Web Summit · Lisboa",
-    "title": "Buscando alianzas institucionales para Web Summit 2026",
-    "dates": "9–12 de noviembre de 2026 · MEO Arena, Lisboa",
-    "booth": "ALPHA 8, Pabellón 4, Stand A8-34",
-    "description": "Ofrecemos sesiones gratuitas de terapia de movimiento para asociarse con nuestro piloto de Lisboa y compartir una terapia de movimiento positivamente adictiva en el mayor escenario tecnológico del mundo. ¡Infórmese sobre cómo formar parte de nuestro piloto!",
-    "cta": "Venos en Web Summit",
-    "lisbonCta": "Conozca el Piloto de Lisboa",
-    "countdown": {
-      "days": "Días",
-      "hours": "Horas",
-      "minutes": "Minutos",
-      "seconds": "Segundos",
-      "live": "¡Estamos en vivo en Lisboa! Ven a vernos."
+    "cta": "Venos en Web Summit"
+  },
+  "pilotBanner": {
+    "pill": "El Piloto FreeBrain · Medellín",
+    "title": "12 semanas. Centros reales. Resultados reales.",
+    "description": "Nuestro piloto de Q1 2027 en Medellín abre sus puertas — a fisioterapeutas, centros de cuidado, socios académicos y patrocinadores listos para comprobar si FreeBrain ayuda a los residentes a moverse más y a sentirse mejor.",
+    "cta": "Explora el piloto"
+  },
+  "pilot": {
+    "seoTitle": "El Piloto FreeBrain — Medellín, Q1 2027 | FreeBrain",
+    "seoDescription": "Un piloto de 12 semanas en 1–3 centros de cuidado de Medellín, Colombia — qué estamos probando, cómo funciona y cómo pueden participar fisioterapeutas, centros de cuidado, socios académicos y patrocinadores.",
+    "hero": {
+      "pill": "Q1 2027 · Medellín, Colombia",
+      "title": "Un piloto que puedes ver por dentro",
+      "subtitle": "Doce semanas, un trimestre, un informe independiente — y un lugar para todos los que quieran dar forma: fisioterapeutas, centros de cuidado, socios académicos y patrocinadores.",
+      "primaryCta": "Participa",
+      "secondaryCta": "Ver qué incluye"
+    },
+    "subnav": {
+      "ariaLabel": "Secciones de la página del piloto",
+      "overview": "El piloto",
+      "therapists": "Fisioterapeutas",
+      "facilities": "Centros de cuidado",
+      "academics": "Socios académicos",
+      "sponsor": "Patrocinadores"
+    },
+    "overview": {
+      "title": "El piloto",
+      "subtitle": "Lo que probamos en Q1 2027 — mandato, socios y plan.",
+      "mandateTitle": "Mandato",
+      "objectiveLabel": "Objetivo",
+      "objective": "Comprobar si FreeBrain ayuda al personal de cuidado existente a ofrecer movimiento de forma constante, y si los residentes se mueven más y se sienten mejor.",
+      "whereLabel": "Dónde",
+      "where": "Medellín, Colombia — 1–3 centros de cuidado.",
+      "whoLabel": "Quién",
+      "who": "Personas mayores en cuidado residencial y de día, incluidas personas con condiciones neurológicas.",
+      "budgetLabel": "Presupuesto",
+      "budget": "$50.000, patrocinio sin contrapartida accionaria.",
+      "timelineLabel": "Cronología",
+      "timeline": "Q1 2027 — línea base, 10 semanas de entrega, evaluación final.",
+      "stakeholdersLabel": "Partes interesadas",
+      "stakeholders": "Centros, fisioterapeutas, socio académico, patrocinadores, residentes y familias.",
+      "outcomesLabel": "Resultados esperados",
+      "outcomes": "Evidencia sobre la adopción por parte del personal, el movimiento de los residentes, el bienestar, la seguridad y la intención del centro de continuar.",
+      "partnersTitle": "Socios",
+      "partner1Title": "Centros de cuidado",
+      "partner1Body": "Alojan el programa y lo integran en la atención diaria.",
+      "partner2Title": "Fisioterapeutas",
+      "partner2Body": "Screenan a los residentes, guían al personal y rastrean resultados a través del portal de FreeBrain.",
+      "partner3Title": "Patrocinadores",
+      "partner3Body": "Financian el piloto y comparten sus hallazgos.",
+      "partnerJump": "Ir a la sección",
+      "planTitle": "El plan",
+      "rolesLabel": "Roles",
+      "roles": "Líder del centro (coordinación), campeones del personal (entrega), fisioterapeuta (evaluación y supervisión), socio académico (protocolo y análisis), FreeBrain (plataforma y coordinación).",
+      "milestonesLabel": "Hitos",
+      "milestones": "Semanas −4 a 0: aprobaciones y formación. Semana 0: línea base. Semanas 1–10: entrega. Semana 6: revisión intermedia. Semana 11: evaluación final. Informe en 30 días.",
+      "indicatorsLabel": "Indicadores",
+      "indicators": "Las métricas anteriores, con objetivos acordados antes del lanzamiento.",
+      "safeguardsLabel": "Salvaguardas",
+      "safeguards": "Aprobación de ética, consentimiento informado, evaluación del fisioterapeuta, reglas de parada, protección de datos y no injerencia de los patrocinadores en los resultados.",
+      "deliveryTitle": "Entrega coordinada",
+      "delivery": "Reuniones semanales con cada centro, campeones del personal identificados y un seguimiento de hitos. Los problemas escalan de líder del centro a líder del fisioterapeuta al coordinador de FreeBrain en 24 horas. Los eventos de seguridad se reportan el mismo día.",
+      "monitorTitle": "Monitoreo y aprendizaje",
+      "monitor": "Un panel en vivo y un resumen quincenal comparan el progreso con los indicadores acordados. La revisión de la semana 6 decide qué cambiar, con reglas de ajuste acordadas de antemano.",
+      "reportTitle": "Informe claro",
+      "report": "Un resumen estructurado de 1–2 páginas: indicadores vs. objetivos, resultados de los residentes, experiencia del personal, seguridad, finanzas y recomendaciones. El informe final se entrega el 30 de abril de 2027, con un resumen listo para patrocinadores."
+    },
+    "therapists": {
+      "title": "Fisioterapeutas",
+      "subtitle": "Supervisa el programa, usa tu biblioteca, rastrea a tus pacientes — en un solo portal.",
+      "body": "Supervisarás los programas de movimiento para los residentes, verás cómo se usa tu biblioteca y rastrearás el progreso de tus pacientes en un solo portal. Espera unas 3–4 horas por semana. Recibirás un estipendio, crédito público y coautoría en los hallazgos.",
+      "bullet1": "Se requiere licencia vigente y firma del protocolo de seguridad",
+      "bullet2": "Incorpora al menos 1–10 de tus propios pacientes durante el piloto",
+      "bullet3": "Mínimo 5 vídeos cualificados enviados antes de la fecha de inicio del piloto (TBD)",
+      "briefTitle": "Requisitos de contenido",
+      "briefIntro": "Necesitamos contenido de fisioterapeutas — envía al menos cinco vídeos que cumplan todo lo siguiente:",
+      "briefDuration": "No más de 10 minutos cada uno",
+      "briefFocus": "Orientados a contenido neurológico, específico de Parkinson y deterioro cognitivo",
+      "briefFormats": "Vídeos separados para entrega de pie, asistida y sentada",
+      "briefConsent": "Consentimiento para publicarlos en FreeBrain de forma gratuita para quienes participen en el piloto",
+      "cta": "Postúlate como terapeuta"
+    },
+    "facilities": {
+      "title": "Centros de cuidado",
+      "subtitle": "Tu personal imparte las sesiones. Nosotros aportamos la plataforma y el andamiaje.",
+      "body": "Tu personal existente imparte sesiones de movimiento cortas guiadas por vídeo, sin carga adicional de formación. Recibes acceso gratuito, formación inicial, un resumen de progreso para tus administradores y acceso prioritario a un uso continuado.",
+      "bullet1": "Compromete tiempo del personal, nombra un líder del centro y gestiona los procesos de consentimiento",
+      "bullet2": "Acceso gratuito durante el piloto, con resumen de progreso para administradores",
+      "bullet3": "Acceso prioritario al uso continuado después — y puedes retirarte en cualquier momento",
+      "cta": "Aloja el piloto"
+    },
+    "academics": {
+      "title": "Socios académicos",
+      "subtitle": "Codiseña el protocolo y ejecuta el análisis sobre datos del mundo real.",
+      "body": "Buscamos un equipo universitario de fisioterapia, gerontología o salud pública para codiseñar el protocolo, gestionar la revisión ética, seleccionar instrumentos y realizar un análisis independiente.",
+      "bullet1": "Datos del mundo real de 1–3 centros de cuidado",
+      "bullet2": "Prácticas estudiantiles dentro de un piloto en marcha",
+      "bullet3": "Una vía de publicación sobre hallazgos anonimizados",
+      "cta": "Propón una alianza"
+    },
+    "sponsor": {
+      "title": "Patrocinadores",
+      "subtitle": "Financian el piloto — y comparten sus hallazgos, sin tocar el método.",
+      "body": "Los patrocinadores financian el piloto y comparten sus hallazgos.",
+      "integrity": "Los patrocinadores no tienen influencia sobre métodos ni resultados — eso es lo que hace creíbles los resultados.",
+      "benefits": "Cada nivel recibe informes co-marcados, reconocimiento en el lanzamiento y en los resultados, y un caso de estudio construido a partir del informe final.",
+      "tiersTitle": "Niveles de patrocinio",
+      "tier1Name": "Title",
+      "tier1Amount": "$25.000",
+      "tier1Slots": "1 disponible",
+      "tier2Name": "Impact partner",
+      "tier2Amount": "$10.000",
+      "tier2Slots": "2 disponibles",
+      "tier3Name": "Community",
+      "tier3Amount": "$5.000",
+      "tier3Slots": "1 disponible",
+      "tiersNote": "Los tres niveles juntos financian el presupuesto de $50.000 del piloto.",
+      "cta": "Patrocina el piloto"
+    },
+    "closing": {
+      "title": "¿Listo para ser parte?",
+      "body": "Terapeutas, centros, académicos y patrocinadores — un formulario llega a todo el equipo.",
+      "cta": "Participa"
+    },
+    "media": {
+      "facilitiesAlt": "Personal de cuidado guiando a personas mayores en una sesión de movimiento sentada",
+      "academicsAlt": "Estudiantes y profesores de fisioterapia colaborando en una alianza de investigación"
     }
   },
   "lisbonPilot": {
@@ -816,5 +930,17 @@
     "title": "404",
     "message": "¡Ups! Página no encontrada",
     "returnHome": "Volver al Inicio"
+  },
+  "news": {
+    "seoTitle": "Noticias y anuncios — Alianzas y prensa | FreeBrain",
+    "seoDescription": "Anuncios y prensa de FreeBrain: alianzas clínicas, programas comunitarios y nuestra presencia en Web Summit Lisboa.",
+    "title": "Noticias",
+    "subtitle": "Anuncios, alianzas y prensa de FreeBrain.",
+    "webSummit": {
+      "pill": "Anuncio de prensa",
+      "title": "Invitados como startup alpha en Web Summit Lisboa",
+      "body1": "FreeBrain fue invitada a Web Summit Lisboa como startup alpha — llevando la terapia de movimiento para condiciones neurológicas a una de las mayores conferencias de tecnología del mundo.",
+      "body2": "En el stand, el equipo ofreció demos en vivo del planificador de movimiento y el reto Bunny de FreeBrain."
+    }
   }
 }

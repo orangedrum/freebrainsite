@@ -9,8 +9,10 @@ interface AnnouncementCardProps {
   title: string;
   titleAs?: "h2" | "p";
   /** Portrait announcement loop — plays silently, like the story GIFs. */
-  videoSrc: string;
-  /** Which side the announcement video sits on. Copy stays first in the DOM. */
+  videoSrc?: string;
+  /** Still image for announcements without footage (alt stays decorative). */
+  imageSrc?: string;
+  /** Which side the announcement media sits on. Copy stays first in the DOM. */
   mediaSide?: "left" | "right";
   /** Body copy: paragraphs, inline links, whatever the announcement needs. */
   children: ReactNode;
@@ -34,6 +36,7 @@ export const AnnouncementCard = ({
   title,
   titleAs = "h2",
   videoSrc,
+  imageSrc,
   mediaSide = "right",
   children,
   footer,
@@ -43,17 +46,26 @@ export const AnnouncementCard = ({
 
   const media = (
     <figure className="overflow-hidden rounded-2xl bg-white">
-      <video
-        src={videoSrc}
-        autoPlay
-        loop
-        muted
-        playsInline
-        preload="metadata"
-        aria-hidden="true"
-        tabIndex={-1}
-        className="aspect-[3/4] w-full object-cover"
-      />
+      {imageSrc ? (
+        <img
+          src={imageSrc}
+          alt=""
+          loading="lazy"
+          className="aspect-[3/4] w-full object-cover"
+        />
+      ) : (
+        <video
+          src={videoSrc}
+          autoPlay
+          loop
+          muted
+          playsInline
+          preload="metadata"
+          aria-hidden="true"
+          tabIndex={-1}
+          className="aspect-[3/4] w-full object-cover"
+        />
+      )}
     </figure>
   );
 

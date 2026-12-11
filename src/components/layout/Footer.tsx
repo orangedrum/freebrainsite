@@ -98,6 +98,14 @@ export const Footer = () => {
             </li>
             <li>
               <Link
+                to="/news"
+                className="text-muted-foreground hover:text-foreground transition-colors"
+              >
+                {t("header.news")}
+              </Link>
+            </li>
+            <li>
+              <Link
                 to="/lisbon-pilot"
                 className="text-muted-foreground hover:text-foreground transition-colors"
               >

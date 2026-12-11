@@ -4,6 +4,7 @@
     "getInvolved": "Get Involved",
     "about": "About",
     "team": "Team",
+    "news": "News",
     "movementPlanner": "Movement Planner",
     "sampleExercises": "Exercise Finder",
     "resources": "Resources",
@@ -447,6 +448,11 @@
         "name": "Martín Zúñiga",
         "role": "Co-founder and CEO of Hattrick IT | MBA | Medical Devices and Digital Health",
         "contribution": "As a veteran in digital health, Martin runs a software development company working across medtech and digital health. His experience includes building digital products and software for regulated environments, working with early-stage teams, and growing a business.\n\nAs an advisor to FreeBrain, Martín supports the team on product and technology decisions, business strategy, and turning ideas into practical next steps."
+      },
+      "advisor3": {
+        "name": "Sri Soundararajan",
+        "role": "Founder & CEO - SpadEx, Software Engineering Leader, Investor, Startup Advisor, Mentor",
+        "contribution": "Sri is the founder and CEO of SpadEx, pioneering native tokenomical micro-agents for enterprise. Sri has 18 years of industry experience leading engineering organizations across Intel, Mobileye, Samsung and NVidia. With deep expertise in artificial intelligence and product software development, he builds real-world AI applications and architects scalable, economically-viable agentic AI solutions. Alongside his entrepreneurship, he actively advises and invests in early-stage AI tech startups."
       }
     }
   },
@@ -482,15 +488,8 @@
       }
     }
   },
-  "announcementBanner": {
-    "phrase": "One month in Lisbon and already working with",
-    "modalTitle": "Our first month in Lisbon",
-    "modalDescription": "Since landing in Lisbon last month, FreeBrain is already working with two local partners.",
-    "tabSantaCasa": "Santa Casa",
-    "tabCentro": "Centro de Fisioterapia",
-    "storyCta": "Stoked to be working with Santa Casa"
-  },
   "about": {
+    "newsCta": "Stoked to be working with Santa Casa",
     "title": "About FreeBrain: From Focal Dystonia to Movement Therapy",
     "description": "FreeBrain's story: a Disney drummer's Focal Dystonia diagnosis, tango as medicine, and how to keep a parent with Parkinson's active at home.",
     "personJobTitle": "Founder & Innovation Designer",
@@ -598,19 +597,146 @@
     }
   },
   "websummit": {
-    "pill": "Web Summit · Lisbon",
-    "title": "Seeking Institution Partnerships for Web Summit 2026",
-    "dates": "November 9–12, 2026 · MEO Arena, Lisbon",
-    "booth": "FreeBrain Booth | Nov 11: ALPHA 8, Pavilion 4, Booth A8-34",
-    "description": "We're offering free movement therapy sessions to partner with us for our Lisbon pilot to share positively addicting movement therapy the world's biggest tech stage. Learn more about being part of our pilot!",
-    "cta": "See us at Web Summit",
-    "lisbonCta": "Learn about Lisbon Pilot",
-    "countdown": {
-      "days": "Days",
-      "hours": "Hours",
-      "minutes": "Minutes",
-      "seconds": "Seconds",
-      "live": "We're live in Lisbon! Come find us."
+    "cta": "See us at Web Summit"
+  },
+  "news": {
+    "seoTitle": "News & Announcements — Partnerships and Press | FreeBrain",
+    "seoDescription": "Announcements and press from FreeBrain: clinical partnerships, community programs, and our appearance at Web Summit Lisbon.",
+    "title": "News",
+    "subtitle": "Announcements, partnerships and press from FreeBrain.",
+    "webSummit": {
+      "pill": "Press announcement",
+      "title": "Invited as an alpha startup at Web Summit Lisbon",
+      "body1": "FreeBrain was invited to Web Summit Lisbon as an alpha startup — bringing movement therapy for neurological conditions to one of the world's largest technology conferences.",
+      "body2": "At the booth, the team ran live demos of the FreeBrain movement planner and the bunny challenge."
+    }
+  },
+  "pilotBanner": {
+    "pill": "The FreeBrain Pilot · Medellín",
+    "title": "12 weeks. Real facilities. Real results.",
+    "description": "Our Q1 2027 pilot in Medellín is opening its doors — to physical therapists, care facilities, academic partners and sponsors ready to test whether FreeBrain helps residents move more and feel better.",
+    "cta": "Explore the pilot"
+  },
+  "pilot": {
+    "seoTitle": "The FreeBrain Pilot — Medellín, Q1 2027 | FreeBrain",
+    "seoDescription": "A 12-week pilot across 1–3 care facilities in Medellín, Colombia — what we're testing, how it runs, and how physical therapists, care facilities, academic partners and sponsors can take part.",
+    "hero": {
+      "pill": "Q1 2027 · Medellín, Colombia",
+      "title": "A pilot you can actually see inside",
+      "subtitle": "Twelve weeks, one quarter, an independent report — and a place for everyone who wants to shape it: physical therapists, care facilities, academic partners and sponsors.",
+      "primaryCta": "Get involved",
+      "secondaryCta": "See what's included"
+    },
+    "subnav": {
+      "ariaLabel": "Pilot page sections",
+      "overview": "The Pilot",
+      "therapists": "Physical Therapists",
+      "facilities": "Care Facilities",
+      "academics": "Academic Partners",
+      "sponsor": "Sponsors"
+    },
+    "overview": {
+      "title": "The Pilot",
+      "subtitle": "What we're testing in Q1 2027 — mandate, partners and plan.",
+      "mandateTitle": "Mandate",
+      "objectiveLabel": "Objective",
+      "objective": "Test whether FreeBrain helps existing care staff deliver movement consistently, and whether residents move more and feel better.",
+      "whereLabel": "Where",
+      "where": "Medellín, Colombia — 1–3 care facilities.",
+      "whoLabel": "Who",
+      "who": "Older adults in residential and day care, including people living with neurological conditions.",
+      "budgetLabel": "Budget",
+      "budget": "$50,000, equity-free sponsorship.",
+      "timelineLabel": "Timeline",
+      "timeline": "Q1 2027 — baseline, 10 delivery weeks, post-assessment.",
+      "stakeholdersLabel": "Stakeholders",
+      "stakeholders": "Facilities, physical therapists, academic partner, sponsors, residents and families.",
+      "outcomesLabel": "Expected outcomes",
+      "outcomes": "Evidence on staff adoption, resident movement, wellbeing, safety, and facility intent to continue.",
+      "partnersTitle": "Partners",
+      "partner1Title": "Facilities",
+      "partner1Body": "Host the program and integrate it into daily care.",
+      "partner2Title": "Physical Therapists",
+      "partner2Body": "Screen residents, guide staff, and track outcomes through the FreeBrain portal.",
+      "partner3Title": "Sponsors",
+      "partner3Body": "Fund the pilot and share in its findings.",
+      "partnerJump": "Jump to section",
+      "planTitle": "The Plan",
+      "rolesLabel": "Roles",
+      "roles": "Facility lead (scheduling), staff champions (delivery), PT (assessment and oversight), academic partner (protocol and analysis), FreeBrain (platform and coordination).",
+      "milestonesLabel": "Milestones",
+      "milestones": "Weeks −4 to 0: approvals and training. Week 0: baseline. Weeks 1–10: delivery. Week 6: midpoint review. Week 11: post-assessment. Report within 30 days.",
+      "indicatorsLabel": "Indicators",
+      "indicators": "The metrics above, with targets agreed before launch.",
+      "safeguardsLabel": "Safeguards",
+      "safeguards": "Ethics approval, informed consent, PT screening, stop rules, data protection, and sponsor non-interference in results.",
+      "deliveryTitle": "Coordinated Delivery",
+      "delivery": "Weekly check-ins with each facility, named staff champions, and a milestone tracker. Issues escalate from facility lead to PT lead to FreeBrain coordinator within 24 hours. Safety events are reported the same day.",
+      "monitorTitle": "Monitor and Learn",
+      "monitor": "A live dashboard and a fortnightly digest compare progress with the agreed indicators. A week-6 review decides what to change, using pre-agreed adjustment rules.",
+      "reportTitle": "Clear Report",
+      "report": "A structured summary of 1–2 pages: indicators vs targets, resident outcomes, staff experience, safety, financials, and recommendations. The final report is delivered by April 30, 2027, with a sponsor-ready one-pager."
+    },
+    "therapists": {
+      "title": "Physical Therapists",
+      "subtitle": "Supervise the program, run your library, track your patients — in one portal.",
+      "body": "You'll supervise movement programs for residents, see how your library is used, and track your patients' progress in one portal. Expect about 3–4 hours a week. You'll receive a stipend, public credit, and co-authorship on the findings.",
+      "bullet1": "Current license and sign-off on the safety protocol required",
+      "bullet2": "Onboard at least 1–10 of your own patients during the pilot",
+      "bullet3": "Minimum of 5 qualifying videos submitted before the pilot start date (TBD)",
+      "briefTitle": "Content Requirements",
+      "briefIntro": "We need content from physical therapists — submit at least five videos that meet all of the following:",
+      "briefDuration": "No longer than 10 minutes each",
+      "briefFocus": "Geared towards neurological, Parkinson's specific, and cognitive decline content",
+      "briefFormats": "Separate videos for standing, assisted, and seated delivery",
+      "briefConsent": "Consent to publish them on FreeBrain free of charge for those part of the pilot",
+      "cta": "Apply as a therapist"
+    },
+    "facilities": {
+      "title": "Care Facilities",
+      "subtitle": "Your staff deliver the sessions. We bring the platform and the scaffolding.",
+      "body": "Your existing staff deliver short, video-guided movement sessions, with no extra training burden. You get free access, onboarding, a progress summary for your administrators, and first access to continued use.",
+      "bullet1": "Commit staff time, name a facility lead, and run consent processes",
+      "bullet2": "Free access during the pilot, with a progress summary for administrators",
+      "bullet3": "First access to continued use afterwards — and you can withdraw at any time",
+      "cta": "Host the pilot"
+    },
+    "academics": {
+      "title": "Academic Partners",
+      "subtitle": "Co-design the protocol and run the analysis on real-world data.",
+      "body": "We're seeking a university physical therapy, gerontology, or public-health team to co-design the protocol, handle ethics review, select instruments, and run an independent analysis.",
+      "bullet1": "Real-world data from 1–3 care facilities",
+      "bullet2": "Student placements inside a live pilot",
+      "bullet3": "A publication pathway on anonymised findings",
+      "cta": "Propose a partnership"
+    },
+    "sponsor": {
+      "title": "Sponsors",
+      "subtitle": "Fund the pilot — and share in its findings, without touching the method.",
+      "body": "Sponsors fund the pilot and share in its findings.",
+      "integrity": "Sponsors have no influence on methods or findings — that's what makes the results credible.",
+      "benefits": "Every tier receives co-branded reporting, recognition at launch and at results, and a case study built from the final report.",
+      "tiersTitle": "Sponsorship tiers",
+      "tier1Name": "Title",
+      "tier1Amount": "$25,000",
+      "tier1Slots": "1 available",
+      "tier2Name": "Impact partner",
+      "tier2Amount": "$10,000",
+      "tier2Slots": "2 available",
+      "tier3Name": "Community",
+      "tier3Amount": "$5,000",
+      "tier3Slots": "1 available",
+      "tiersNote": "All three tiers together fund the $50,000 pilot budget.",
+      "cta": "Sponsor the pilot"
+    },
+    "closing": {
+      "title": "Ready to be part of it?",
+      "body": "Therapists, facilities, academics and sponsors — one form reaches the whole team.",
+      "cta": "Get involved"
+    },
+    "media": {
+      "facilitiesAlt": "Care staff guiding older adults through a seated movement session",
+      "academicsAlt": "Physical therapy students and faculty collaborating on a research partnership"
     }
   },
   "lisbonPilot": {

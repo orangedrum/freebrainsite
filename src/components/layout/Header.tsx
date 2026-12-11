@@ -4,7 +4,6 @@ import { Link } from "react-router-dom";
 import { Menu, X } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { ResourcesMenu } from "@/components/layout/ResourcesMenu";
-import { PartnershipBanner } from "@/components/shared/PartnershipBanner";
 import { LOGO_URL } from "@/lib/constants";
 import { scrollToSection } from "@/lib/navigation";
 
@@ -34,6 +33,13 @@ export const Header = () => {
       >
         {t("header.team")}
       </Link>
+      <Link
+        to="/news"
+        onClick={() => setMobileOpen(false)}
+        className="text-foreground hover:text-primary transition-colors"
+      >
+        {t("header.news")}
+      </Link>
       <ResourcesMenu />
       <Button variant="default" className="w-full justify-start bg-primary text-brand" onClick={handleGetInvolved}>
         {t("header.getInvolved")}
@@ -49,8 +55,7 @@ export const Header = () => {
   );
 
   return (
-    <>
-      <header className="sticky top-0 z-50 w-full border-b border-foreground/10 bg-background/95 backdrop-blur supports-[backdrop-filter]:bg-background/60">
+    <header className="sticky top-0 z-50 w-full border-b border-foreground/10 bg-background/95 backdrop-blur supports-[backdrop-filter]:bg-background/60">
         <div className="container mx-auto flex h-16 items-center justify-between px-4 md:px-6">
           <Link to="/" className="flex items-center gap-2" aria-label="FreeBrain home">
             <img
@@ -78,6 +83,13 @@ export const Header = () => {
                 asChild
               >
                 <Link to="/team">{t("header.team")}</Link>
+              </Button>
+              <Button
+                variant="ghost"
+                className="text-foreground hover:bg-foreground/10 hover:text-foreground"
+                asChild
+              >
+                <Link to="/news">{t("header.news")}</Link>
               </Button>
               <ResourcesMenu />
               <Button
@@ -107,9 +119,6 @@ export const Header = () => {
         </div>
 
         {mobileOpen && mobileLinks}
-      </header>
-
-      <PartnershipBanner />
-    </>
+    </header>
   );
 };

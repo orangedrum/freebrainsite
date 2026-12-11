@@ -51,6 +51,7 @@ export const EXTERNAL_LINKS = {
   founderLinkedin: "https://www.linkedin.com/in/jeankaluza",
   anoopLinkedin: "https://www.linkedin.com/in/anoop-antony-529a72181/",
   martinLinkedin: "https://www.linkedin.com/in/martin-zuniga/",
+  sriLinkedin: "https://www.linkedin.com/in/srivathsans/",
   instagram:
     "https://www.instagram.com/freebrainsmove?igsh=ZTloaDF3dzNscWVm",
   facebook: "https://www.facebook.com/share/1HsPvX6Hfz/",

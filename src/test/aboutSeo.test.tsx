@@ -159,7 +159,7 @@ describe("About page SEO", () => {
     });
   });
 
-  it("ships both announcements — the Lisbon clinic partnership and the Santa Casa workshops", async () => {
+  it("ships the clinic partnership inline and links Santa Casa out to /news", async () => {
     await renderAbout();
 
     // The clinic partnership lives inline on the "What is FreeBrain" tab.
@@ -178,31 +178,20 @@ describe("About page SEO", () => {
       document.querySelector('main video[src*="announce_centrofisioterapialisboa"]'),
     ).not.toBeNull();
 
-    // Santa Casa moved out of the story tab and into a dialog behind this button.
-    const trigger = screen.getByRole("button", {
+    // Santa Casa lives permanently on the news page — no dialogs anywhere.
+    const trigger = screen.getByRole("link", {
       name: /Stoked to be working with Santa Casa/i,
     });
-    expect(trigger.getAttribute("aria-haspopup")).toBe("dialog");
+    expect(trigger.getAttribute("href")).toBe("/news");
+    expect(document.querySelector('[role="dialog"]')).toBeNull();
 
-    fireEvent.click(trigger);
-
-    const dialogText = (document.body.textContent ?? "").replace(/\s+/g, " ");
-    expect(dialogText).toContain("Jean is personally volunteering with Santa Casa");
-    expect(dialogText).toContain("A one-minute sample from one of Jean's workshops");
-    expect(document.querySelector('video[src*="announce_santacasa"]')).not.toBeNull();
-    expect(
-      document.querySelector('video[src*="1minworkshopsample_lisbon"]'),
-    ).not.toBeNull();
-
-    // Both announcements now link to the Lisbon Pilot (the footer has its own).
+    // Announcement cards no longer link to the (never-run) Lisbon pilot.
     const pilotLinks = Array.from(
-      document.querySelectorAll<HTMLAnchorElement>('a[href="/lisbon-pilot"]'),
-    ).filter(
-      (link) =>
-        (link.closest("main") || link.closest('[role="dialog"]')) &&
-        /Lisbon Pilot|Piloto de Lisboa|Lissabon-Pilot/.test(link.textContent ?? ""),
+      document.querySelectorAll<HTMLAnchorElement>('main a[href="/lisbon-pilot"]'),
+    ).filter((link) =>
+      /Lisbon Pilot|Piloto de Lisboa|Lissabon-Pilot/.test(link.textContent ?? ""),
     );
-    expect(pilotLinks).toHaveLength(2);
+    expect(pilotLinks).toHaveLength(0);
   });
 
   it("keeps every link white — the page background is brand blue", async () => {
@@ -213,11 +202,13 @@ describe("About page SEO", () => {
     const links = Array.from(document.querySelectorAll("main a"));
     expect(links.length).toBeGreaterThan(0);
 
-    // CTA buttons carry their own background (white/blue), so they are exempt.
+    // CTA buttons and the story link carry their own background, so they are exempt.
     const ctas = links.filter((link) =>
-      /Join Pilot|Get Involved|Try Bunny Demo/.test(link.textContent ?? ""),
+      /Join Pilot|Get Involved|Try Bunny Demo|Stoked to be working with Santa Casa/.test(
+        link.textContent ?? "",
+      ),
     );
-    expect(ctas).toHaveLength(5);
+    expect(ctas).toHaveLength(6);
     ctas.forEach((link) => expect(link.className).toMatch(/bg-(primary|secondary|brand)/));
     // The blue "Try Bunny Demo" CTA under the audiences copy.
     expect(
@@ -235,7 +226,9 @@ describe("About page SEO", () => {
 
     const inline = links.filter(
       (link) =>
-        !/Join Pilot|Get Involved|Try Bunny Demo/.test(link.textContent ?? "") &&
+        !/Join Pilot|Get Involved|Try Bunny Demo|Stoked to be working with Santa Casa/.test(
+          link.textContent ?? "",
+        ) &&
         !link.closest('nav[aria-label="breadcrumb"]') &&
         !onWhiteCard(link),
     );

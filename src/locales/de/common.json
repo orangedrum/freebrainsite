@@ -13,7 +13,8 @@
     "tryBunnyDemo": "Bunny-Demo ausprobieren ✌️👈",
     "primaryNavigation": "Hauptnavigation",
     "openMenu": "Menü öffnen",
-    "closeMenu": "Menü schließen"
+    "closeMenu": "Menü schließen",
+    "news": "Neuigkeiten"
   },
   "breadcrumb": {
     "home": "Start"
@@ -445,6 +446,11 @@
         "name": "Martín Zúñiga",
         "role": "Mitgründer und CEO von Hattrick IT | MBA | Medizintechnik und Digital Health",
         "contribution": "Als Veteran im Digital Health führt Martín ein Software-Entwicklungsunternehmen, das im Medtech- und Digital-Health-Bereich tätig ist. Zu seiner Erfahrung gehören der Aufbau digitaler Produkte und Software für regulierte Umgebungen, die Arbeit mit Teams in der Frühphase und das Wachstum eines Unternehmens.\n\nAls Berater von FreeBrain unterstützt Martín das Team bei Produkt- und Technologieentscheidungen, Geschäftsstrategie und der Umsetzung von Ideen in praktische nächste Schritte."
+      },
+      "advisor3": {
+        "name": "Sri Soundararajan",
+        "role": "Gründer und CEO von SpadEx, Software-Engineering-Leader, Investor, Startup-Berater, Mentor",
+        "contribution": "Sri ist Gründer und CEO von SpadEx und Pionier nativer tokenomischer Mikroagenten für Unternehmen. Sri verfügt über 18 Jahre Berufserfahrung in der Leitung von Engineering-Organisationen bei Intel, Mobileye, Samsung und NVidia. Mit tiefer Expertise in künstlicher Intelligenz und Produktsoftwareentwicklung baut er reale KI-Anwendungen und entwirft skalierbare, wirtschaftlich tragfähige agentische KI-Lösungen. Neben seiner unternehmerischen Tätigkeit berät und investiert er aktiv in frühe KI-Start-ups."
       }
     }
   },
@@ -480,15 +486,8 @@
       }
     }
   },
-  "announcementBanner": {
-    "phrase": "Seit einem Monat in Lissabon und arbeiten bereits mit",
-    "modalTitle": "Unser erster Monat in Lissabon",
-    "modalDescription": "Seit unserer Ankunft in Lissabon im letzten Monat arbeitet FreeBrain bereits mit zwei lokalen Partnern.",
-    "tabSantaCasa": "Santa Casa",
-    "tabCentro": "Centro de Fisioterapia",
-    "storyCta": "Total begeistert, mit Santa Casa zu arbeiten"
-  },
   "about": {
+    "newsCta": "Total begeistert, mit Santa Casa zu arbeiten",
     "title": "Über FreeBrain: Von der fokalen Dystonie zur Bewegungstherapie",
     "description": "FreeBrains Geschichte: die Diagnose fokaler Dystonie eines Disney-Trommlers, Tango als Medizin und wie man einen Elternteil mit Parkinson zu Hause aktiv hält.",
     "personJobTitle": "Gründerin & Innovations- und Experience-Designerin",
@@ -596,19 +595,134 @@
     }
   },
   "websummit": {
-    "pill": "Web Summit · Lissabon",
-    "title": "Partnerschaften mit Einrichtungen für das Web Summit 2026 gesucht",
-    "dates": "9.–12. November 2026 · MEO Arena, Lissabon",
-    "booth": "ALPHA 8, Pavillon 4, Stand A8-34",
-    "description": "Wir bieten kostenlose Bewegungstherapie-Sitzungen an, um mit unserem Lissabon-Pilot zu kooperieren und positiv süchtigmachende Bewegungstherapie auf der größten Tech-Bühne der Welt zu teilen. Erfahren Sie, wie Sie Teil unseres Pilots werden können!",
-    "cta": "Triff uns auf dem Web Summit",
-    "lisbonCta": "Lissabon-Pilot entdecken",
-    "countdown": {
-      "days": "Tage",
-      "hours": "Stunden",
-      "minutes": "Minuten",
-      "seconds": "Sekunden",
-      "live": "Wir sind live in Lissabon! Komm vorbei."
+    "cta": "Triff uns auf dem Web Summit"
+  },
+  "pilotBanner": {
+    "pill": "Das FreeBrain-Pilotprojekt · Medellín",
+    "title": "12 Wochen. Echte Einrichtungen. Echte Ergebnisse.",
+    "description": "Unser Pilotprojekt im Q1 2027 in Medellín öffnet seine Türen — für Physiotherapeuten, Pflegeeinrichtungen, akademische Partner und Sponsoren, die testen wollen, ob FreeBrain die Bewohner mehr bewegen und sich besser fühlen lässt.",
+    "cta": "Pilotprojekt entdecken"
+  },
+  "pilot": {
+    "seoTitle": "Das FreeBrain-Pilotprojekt — Medellín, Q1 2027 | FreeBrain",
+    "seoDescription": "Ein 12-wöchiges Pilotprojekt in 1–3 Pflegeeinrichtungen in Medellín, Kolumbien — was wir testen, wie es abläuft und wie Physiotherapeuten, Pflegeeinrichtungen, akademische Partner und Sponsoren teilnehmen können.",
+    "hero": {
+      "pill": "Q1 2027 · Medellín, Kolumbien",
+      "title": "Ein Pilotprojekt, in das du hineinschauen kannst",
+      "subtitle": "Zwölf Wochen, ein Quartal, ein unabhängiger Bericht — und ein Platz für alle, die es mitgestalten wollen: Physiotherapeuten, Pflegeeinrichtungen, akademische Partner und Sponsoren.",
+      "primaryCta": "Mitmachen",
+      "secondaryCta": "Was enthalten ist"
+    },
+    "subnav": {
+      "ariaLabel": "Abschnitte der Pilotseite",
+      "overview": "Das Pilotprojekt",
+      "therapists": "Physiotherapeuten",
+      "facilities": "Pflegeeinrichtungen",
+      "academics": "Akademische Partner",
+      "sponsor": "Sponsoren"
+    },
+    "overview": {
+      "title": "Das Pilotprojekt",
+      "subtitle": "Was wir im Q1 2027 testen — Auftrag, Partner und Plan.",
+      "mandateTitle": "Auftrag",
+      "objectiveLabel": "Ziel",
+      "objective": "Testen, ob FreeBrain vorhandene Pflegekräfte dabei hilft, Bewegung konstant zu vermitteln, und ob sich Bewohner mehr bewegen und sich besser fühlen.",
+      "whereLabel": "Ort",
+      "where": "Medellín, Kolumbien — 1–3 Pflegeeinrichtungen.",
+      "whoLabel": "Teilnehmende",
+      "who": "Ältere Menschen in der Wohn- und Tagespflege, einschließlich Menschen mit neurologischen Erkrankungen.",
+      "budgetLabel": "Budget",
+      "budget": "$50.000, Förderung ohne Beteiligungsanteile.",
+      "timelineLabel": "Zeitplan",
+      "timeline": "Q1 2027 — Ausgangsmessung, 10 Umsetzungswochen, Abschlussevaluation.",
+      "stakeholdersLabel": "Interessengruppen",
+      "stakeholders": "Einrichtungen, Physiotherapeuten, akademischer Partner, Sponsoren, Bewohner und Familien.",
+      "outcomesLabel": "Erwartete Ergebnisse",
+      "outcomes": "Belege zur Übernahme durch das Personal, zur Bewegung der Bewohner, zum Wohlbefinden, zur Sicherheit und zur Fortsetzungsabsicht der Einrichtung.",
+      "partnersTitle": "Partner",
+      "partner1Title": "Pflegeeinrichtungen",
+      "partner1Body": "Beherbergen das Programm und integrieren es in die tägliche Betreuung.",
+      "partner2Title": "Physiotherapeuten",
+      "partner2Body": "Screenen Bewohner, begleiten das Personal und verfolgen Ergebnisse über das FreeBrain-Portal.",
+      "partner3Title": "Sponsoren",
+      "partner3Body": "Finanzieren das Pilotprojekt und teilen sich die Ergebnisse.",
+      "partnerJump": "Zum Abschnitt springen",
+      "planTitle": "Der Plan",
+      "rolesLabel": "Rollen",
+      "roles": "Einrichtungsleiter (Planung), Staff-Champions (Umsetzung), Physiotherapeut (Begutachtung und Aufsicht), akademischer Partner (Protokoll und Analyse), FreeBrain (Plattform und Koordination).",
+      "milestonesLabel": "Meilensteine",
+      "milestones": "Wochen −4 bis 0: Freigaben und Schulung. Woche 0: Ausgangsmessung. Wochen 1–10: Umsetzung. Woche 6: Zwischenreview. Woche 11: Abschlussevaluation. Bericht binnen 30 Tagen.",
+      "indicatorsLabel": "Indikatoren",
+      "indicators": "Die oben genannten Kennzahlen, mit vor dem Start vereinbarten Zielen.",
+      "safeguardsLabel": "Sicherheitsvorkehrungen",
+      "safeguards": "Ethikfreigabe, informierte Einwilligung, physiotherapeutisches Screening, Abbruchregeln, Datenschutz und Nicht-Einflussnahme der Sponsoren auf die Ergebnisse.",
+      "deliveryTitle": "Koordinierte Umsetzung",
+      "delivery": "Wöchentliche Check-ins mit jeder Einrichtung, benannte Staff-Champions und ein Meilenstein-Tracker. Probleme eskalieren innerhalb von 24 Stunden vom Einrichtungsleiter zur Physiotherapeuten-Leitung zum FreeBrain-Koordinator. Sicherheitsereignisse werden am selben Tag gemeldet.",
+      "monitorTitle": "Beobachten und Lernen",
+      "monitor": "Ein Live-Dashboard und ein zweiwöchentlicher Digest vergleichen den Fortschritt mit den vereinbarten Indikatoren. Der Review in Woche 6 entscheidet, was geändert wird, nach vorab vereinbarten Anpassungsregeln.",
+      "reportTitle": "Klarer Bericht",
+      "report": "Eine strukturierte Zusammenfassung von 1–2 Seiten: Indikatoren vs. Ziele, Bewohnerergebnisse, Erfahrungen des Personals, Sicherheit, Finanzen und Empfehlungen. Der Abschlussbericht wird bis zum 30. April 2027 geliefert, mit einem sponsorfertigen One-Pager."
+    },
+    "therapists": {
+      "title": "Physiotherapeuten",
+      "subtitle": "Begleite das Programm, nutze deine Bibliothek, verfolge deine Patienten — in einem Portal.",
+      "body": "Du begleitest Bewegungsprogramme für die Bewohner, siehst, wie deine Bibliothek genutzt wird, und verfolgst den Fortschritt deiner Patienten in einem Portal. Rechne mit etwa 3–4 Stunden pro Woche. Du erhältst ein Honorar, öffentliche Anerkennung und Co-Autorenschaft bei den Ergebnissen.",
+      "bullet1": "Aktuelle Approbation und Unterschrift des Sicherheitsprotokolls erforderlich",
+      "bullet2": "Während des Pilotprojekts mindestens 1–10 deiner eigenen Patienten aufnehmen",
+      "bullet3": "Mindestens 5 qualifizierte Videos vor dem Pilotstart (TBD) einreichen",
+      "briefTitle": "Inhaltsanforderungen",
+      "briefIntro": "Wir brauchen Inhalte von Physiotherapeuten — reiche mindestens fünf Videos ein, die alle folgenden Kriterien erfüllen:",
+      "briefDuration": "Jeweils maximal 10 Minuten",
+      "briefFocus": "Ausgerichtet auf neurologische Inhalte, Parkinson-spezifisch und kognitiven Abbau",
+      "briefFormats": "Getrennte Videos für Stehen, unterstützte und sitzende Durchführung",
+      "briefConsent": "Einwilligung, sie auf FreeBrain kostenlos für Teilnehmende des Pilotprojekts zu veröffentlichen",
+      "cta": "Als Therapeut bewerben"
+    },
+    "facilities": {
+      "title": "Pflegeeinrichtungen",
+      "subtitle": "Dein Personal leitet die Sitzungen. Wir bringen die Plattform und das Gerüst.",
+      "body": "Dein bestehendes Personal leitet kurze, videogeführte Bewegungseinheiten, ohne zusätzlichen Schulungsaufwand. Du erhältst kostenlosen Zugang, Einarbeitung, einen Fortschrittsbericht für deine Verwaltung und Vorzugszugang zur Weiterführung.",
+      "bullet1": "Personalzeit zusagen, eine Einrichtungsleitung benennen und Einwilligungsprozesse durchführen",
+      "bullet2": "Kostenloser Zugang während des Pilotprojekts, mit Fortschrittsbericht für die Verwaltung",
+      "bullet3": "Vorzugszugang zur Weiterführung danach — und du kannst jederzeit aussteigen.",
+      "cta": "Pilotprojekt beherbergen"
+    },
+    "academics": {
+      "title": "Akademische Partner",
+      "subtitle": "Protokoll mitgestalten und die Analyse realer Daten durchführen.",
+      "body": "Wir suchen ein Universitätsteam aus Physiotherapie, Gerontologie oder Public Health, das das Protokoll mitgestaltet, die Ethikfreigabe begleitet, Instrumente auswählt und eine unabhängige Analyse durchführt.",
+      "bullet1": "Echte Daten aus 1–3 Pflegeeinrichtungen",
+      "bullet2": "Praktika innerhalb eines laufenden Pilotprojekts",
+      "bullet3": "Ein Publikationspfad für anonymisierte Erkenntnisse",
+      "cta": "Partnerschaft vorschlagen"
+    },
+    "sponsor": {
+      "title": "Sponsoren",
+      "subtitle": "Finanziere das Pilotprojekt — und teile dich die Ergebnisse, ohne die Methodik zu berühren.",
+      "body": "Sponsoren finanzieren das Pilotprojekt und teilen sich die Ergebnisse.",
+      "integrity": "Sponsoren haben keinen Einfluss auf Methoden oder Ergebnisse — genau das macht die Ergebnisse glaubwürdig.",
+      "benefits": "Jede Stufe erhält gemeinsame Reports, Anerkennung bei Launch und bei den Ergebnissen sowie eine Fallstudie auf Basis des Abschlussberichts.",
+      "tiersTitle": "Sponsoring-Stufen",
+      "tier1Name": "Title",
+      "tier1Amount": "$25.000",
+      "tier1Slots": "1 verfügbar",
+      "tier2Name": "Impact partner",
+      "tier2Amount": "$10.000",
+      "tier2Slots": "2 verfügbar",
+      "tier3Name": "Community",
+      "tier3Amount": "$5.000",
+      "tier3Slots": "1 verfügbar",
+      "tiersNote": "Alle drei Stufen zusammen finanzieren das Pilotbudget von $50.000.",
+      "cta": "Pilotprojekt sponsern"
+    },
+    "closing": {
+      "title": "Bereit, Teil davon zu sein?",
+      "body": "Therapeuten, Einrichtungen, Akademiker und Sponsoren — ein Formular erreicht das gesamte Team.",
+      "cta": "Mitmachen"
+    },
+    "media": {
+      "facilitiesAlt": "Pflegepersonal begleitet ältere Menschen durch eine sitzende Bewegungseinheit",
+      "academicsAlt": "Studierende und Dozenten der Physiotherapie bei der Zusammenarbeit in einer Forschungspartnerschaft"
     }
   },
   "lisbonPilot": {
@@ -814,5 +928,17 @@
     "title": "404",
     "message": "Hoppla! Seite nicht gefunden",
     "returnHome": "Zurück zur Startseite"
+  },
+  "news": {
+    "seoTitle": "Neuigkeiten & Ankündigungen — Partnerschaften und Presse | FreeBrain",
+    "seoDescription": "Ankündigungen und Presse von FreeBrain: klinische Partnerschaften, Community-Programme und unser Auftritt bei Web Summit Lissabon.",
+    "title": "Neuigkeiten",
+    "subtitle": "Ankündigungen, Partnerschaften und Presse von FreeBrain.",
+    "webSummit": {
+      "pill": "Pressemitteilung",
+      "title": "Als Alpha-Startup zum Web Summit Lissabon eingeladen",
+      "body1": "FreeBrain wurde als Alpha-Startup zum Web Summit Lissabon eingeladen — und bringt Bewegungstherapie für neurologische Erkrankungen auf eine der größten Technologiekonferenzen der Welt.",
+      "body2": "Am Stand zeigte das Team Live-Demos des FreeBrain-Bewegungsplans und der Bunny Challenge."
+    }
   }
 }

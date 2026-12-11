@@ -1,4 +1,3 @@
-import { useState } from "react";
 import { Helmet } from "react-helmet-async";
 import { useTranslation } from "react-i18next";
 import { Link } from "react-router-dom";
@@ -9,10 +8,7 @@ import { Button } from "@/components/ui/button";
 import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs";
 import { GridBackground } from "@/components/shared/GridBackground";
 import { StoryVideo } from "@/features/about/StoryVideo";
-import {
-  AnnouncementDialog,
-  CentroAnnouncementCard,
-} from "@/components/shared/Announcements";
+import { CentroAnnouncementCard } from "@/components/shared/Announcements";
 import { MovementPageMeta } from "@/features/movements/MovementPageMeta";
 import { FaqAccordion } from "@/components/shared/FaqAccordion";
 import { EXTERNAL_LINKS } from "@/lib/constants";
@@ -77,7 +73,6 @@ const StoryCtas = () => {
  */
 const About = () => {
   const { t } = useTranslation();
-  const [storyAnnouncementOpen, setStoryAnnouncementOpen] = useState(false);
 
   const pageTitle = t("about.title");
   const pageDescription = t("about.description");
@@ -197,15 +192,13 @@ const About = () => {
                 </TabsTrigger>
               </TabsList>
 
-              <button
-                type="button"
-                onClick={() => setStoryAnnouncementOpen(true)}
-                aria-haspopup="dialog"
+              <Link
+                to="/news"
                 className="inline-flex items-center gap-2 rounded-full border border-brand-pink/60 bg-brand-pink/10 px-4 py-2 text-sm font-semibold text-brand-pink transition-colors hover:bg-brand-pink/20"
               >
                 <HeartHandshake className="h-4 w-4" />
-                {t("announcementBanner.storyCta")}
-              </button>
+                {t("about.newsCta")}
+              </Link>
             </div>
           </div>
 
@@ -603,13 +596,6 @@ const About = () => {
             </section>
           </TabsContent>
         </Tabs>
-
-        {/* Santa Casa announcement, opened from the button across the tabs */}
-        <AnnouncementDialog
-          open={storyAnnouncementOpen}
-          onOpenChange={setStoryAnnouncementOpen}
-          variant="santaCasa"
-        />
       </main>
 
       <Footer />
