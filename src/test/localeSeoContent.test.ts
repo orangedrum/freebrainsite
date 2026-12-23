@@ -18,6 +18,17 @@ describe("localized SEO FAQ content", () => {
     });
   });
 
+  it("keeps Care Home Pilot FAQs translated and in sync across locales", () => {
+    const expectedKeys = Object.keys(en.pilotHomes.faq).sort();
+
+    Object.values(locales).forEach((locale) => {
+      expect(Object.keys(locale.pilotHomes.faq).sort()).toEqual(expectedKeys);
+      Object.values(locale.pilotHomes.faq).forEach((copy) => {
+        expect(copy.trim().length).toBeGreaterThan(0);
+      });
+    });
+  });
+
   it("keeps Exercise Finder FAQ answers complete in every locale for FAQPage markup", () => {
     const expectedKeys = Object.keys(en.movements.faq).sort();
 

@@ -425,7 +425,7 @@
       },
       "careFacilities": {
         "title": "Care Facilities",
-        "description": "We're currently offering free group sessions to care facilities.",
+        "description": "Care facilities get deeply discounted access during our pilot — and lifetime discounted access afterwards.",
         "cta": "See if yours qualifies"
       }
     }
@@ -695,11 +695,11 @@
     "facilities": {
       "title": "Care Facilities",
       "subtitle": "Your staff deliver the sessions. We bring the platform and the scaffolding.",
-      "body": "Your existing staff deliver short, video-guided movement sessions, with no extra training burden. You get free access, onboarding, a progress summary for your administrators, and first access to continued use.",
+      "body": "Your existing staff deliver short, video-guided movement sessions, with no extra training burden. You get deeply discounted access, onboarding, a progress summary for your administrators, and lifetime discounted access that continues after the pilot.",
       "bullet1": "Commit staff time, name a facility lead, and run consent processes",
-      "bullet2": "Free access during the pilot, with a progress summary for administrators",
-      "bullet3": "First access to continued use afterwards — and you can withdraw at any time",
-      "cta": "Host the pilot"
+      "bullet2": "Deeply discounted access during the pilot, with a progress summary for administrators",
+      "bullet3": "Lifetime discounted access that continues after the pilot — and you can withdraw at any time",
+      "cta": "Learn More"
     },
     "academics": {
       "title": "Academic Partners",
@@ -731,12 +731,75 @@
     },
     "closing": {
       "title": "Ready to be part of it?",
-      "body": "Therapists, facilities, academics and sponsors — one form reaches the whole team.",
+      "body": "Therapists, facilities, academics and sponsors — one call reaches the whole team.",
       "cta": "Get involved"
     },
     "media": {
       "facilitiesAlt": "Care staff guiding older adults through a seated movement session",
       "academicsAlt": "Physical therapy students and faculty collaborating on a research partnership"
+    }
+  },
+  "pilotHomes": {
+    "seoTitle": "Bring the FreeBrain Pilot to Your Care Home | FreeBrain",
+    "seoDescription": "Run a structured FreeBrain movement pilot in your care home: deeply discounted access, a progress summary for administrators and lifetime discounted access afterwards.",
+    "hero": {
+      "pill": "For care homes & facilities",
+      "title": "Bring the FreeBrain pilot to your care home",
+      "subtitle": "Deeply discounted access for pilot sites, a progress summary for your administrators — and lifetime discounted access that keeps going long after the pilot ends.",
+      "primaryCta": "Sign up your care home",
+      "secondaryCta": "Schedule a no-obligation call"
+    },
+    "intro": {
+      "title": "Movement that fits the day you already have",
+      "body": "Your staff run short, video-guided movement sessions with no extra training burden. FreeBrain brings the platform, the onboarding and the scaffolding — you bring the room and the routine. The pilot runs for 12 structured weeks and ends with a progress summary for your administrators."
+    },
+    "why": {
+      "title": "Why care homes sign up",
+      "body": "Older adults in residential and day care move less than they should — and staff rarely have time for one more programme. FreeBrain is built for the minutes you already have: short sessions, a seated option for everyone, and a clear picture of how residents are doing."
+    },
+    "offer": {
+      "title": "What your care home gets",
+      "offer1": "Deeply discounted FreeBrain access for your residents and staff for the whole pilot",
+      "offer2": "Onboarding for your team and a progress summary for your administrators",
+      "offer3": "Short, video-guided sessions your existing staff deliver — no new hires, no complex training",
+      "offer4": "Lifetime discounted access that continues after the pilot, plus an anonymized summary of results"
+    },
+    "ask": {
+      "title": "What we ask in return",
+      "ask1": "Staff time, a named facility lead, and consent processes for participants",
+      "ask2": "A short check-in after the first weeks and a brief staff survey",
+      "ask3": "Consent forms from each participant, and from anyone who is filmed",
+      "ask4": "Confirmation that your institution's liability insurance covers activities on your premises",
+      "ask5": "Optional: permission to share photos and video (with consent) and a short recommendation if you're happy"
+    },
+    "how": {
+      "title": "How it works",
+      "step1": "Book a call. We walk through your residents, spaces and schedule — no obligation, no pressure.",
+      "step2": "Sign up. Complete the short form and we confirm your place and the next steps by email.",
+      "step3": "Run the pilot. Your staff deliver the sessions, we handle onboarding, and you get a progress summary along the way."
+    },
+    "safety": {
+      "title": "Safety and consent",
+      "body": "Movement always carries some risk, so we plan for it. Your staff stay responsible for safety and medical decisions, and we adapt or stop any activity at any time. Anyone with high fall risk can sit, watch only, or sit out. Taking part is voluntary, and filming only happens with written consent. These sessions are a movement activity, not medical treatment, and they don't replace anyone's care.",
+      "note": "Either side can stop with 7 days' notice — and there is no obligation to continue after the pilot."
+    },
+    "signup": {
+      "title": "Next step",
+      "body": "Complete this short form to register your interest — or book a no-obligation call if you'd rather talk it through first. We'll email you a copy of your submission and the next steps.",
+      "callTitle": "Prefer to talk first?",
+      "callBody": "Book a no-obligation call and we'll walk through how the pilot would run in your care home.",
+      "callCta": "Schedule a no-obligation call"
+    },
+    "faq": {
+      "title": "Pilot FAQs",
+      "eligibilityQuestion": "Who is the pilot for?",
+      "eligibilityAnswer": "Care homes and day-care facilities serving older adults, including people living with neurological conditions such as Parkinson's disease.",
+      "costQuestion": "What does it cost?",
+      "costAnswer": "Pilot sites get deeply discounted access during the pilot, plus lifetime discounted access that continues afterwards. There is no obligation to continue — you can withdraw at any time.",
+      "treatmentQuestion": "Are the sessions medical treatment?",
+      "treatmentAnswer": "No. They are movement activities, not medical treatment, and they do not replace anyone's care. Your staff remain responsible for safety and medical decisions.",
+      "signupQuestion": "How does my care home sign up?",
+      "signupAnswer": "Complete the form on this page or book a no-obligation call. FreeBrain will email a copy of the submission and the next steps."
     }
   },
   "lisbonPilot": {

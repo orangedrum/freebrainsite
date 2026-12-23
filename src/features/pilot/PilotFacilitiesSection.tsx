@@ -1,5 +1,5 @@
 import { useTranslation } from "react-i18next";
-import { PilotMedia } from "./PilotMedia";
+import { PilotMedia } from "@/components/shared/PilotMedia";
 import { PilotBulletList } from "./PilotBulletList";
 import { PilotCtaButton } from "./PilotCtaButton";
 import { PilotSection } from "./PilotSection";
@@ -24,7 +24,7 @@ export const PilotFacilitiesSection = () => {
         <div className="space-y-6">
           <p className="leading-relaxed text-foreground/90">{t("pilot.facilities.body")}</p>
           <PilotBulletList items={BULLET_KEYS.map((key) => t(key))} />
-          <PilotCtaButton label={t("pilot.facilities.cta")} />
+          <PilotCtaButton label={t("pilot.facilities.cta")} to="/pilot-homes" />
         </div>
         <PilotMedia
           kind="image"

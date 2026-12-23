@@ -423,7 +423,7 @@
       },
       "careFacilities": {
         "title": "Pflegeeinrichtungen",
-        "description": "Wir bieten derzeit kostenlose Gruppensitzungen für Pflegeeinrichtungen an.",
+        "description": "Pflegeeinrichtungen erhalten stark vergünstigten Zugang während unseres Pilotprojekts — danach lebenslang vergünstigten Zugang.",
         "cta": "Prüfe, ob deine qualifiziert ist"
       }
     }
@@ -681,11 +681,11 @@
     "facilities": {
       "title": "Pflegeeinrichtungen",
       "subtitle": "Dein Personal leitet die Sitzungen. Wir bringen die Plattform und das Gerüst.",
-      "body": "Dein bestehendes Personal leitet kurze, videogeführte Bewegungseinheiten, ohne zusätzlichen Schulungsaufwand. Du erhältst kostenlosen Zugang, Einarbeitung, einen Fortschrittsbericht für deine Verwaltung und Vorzugszugang zur Weiterführung.",
+      "body": "Dein bestehendes Personal leitet kurze, videogeführte Bewegungseinheiten, ohne zusätzlichen Schulungsaufwand. Du erhältst stark vergünstigten Zugang, Einarbeitung, einen Fortschrittsbericht für deine Verwaltung und lebenslang vergünstigten Zugang, der nach dem Pilotprojekt weiterhin gilt.",
       "bullet1": "Personalzeit zusagen, eine Einrichtungsleitung benennen und Einwilligungsprozesse durchführen",
-      "bullet2": "Kostenloser Zugang während des Pilotprojekts, mit Fortschrittsbericht für die Verwaltung",
-      "bullet3": "Vorzugszugang zur Weiterführung danach — und du kannst jederzeit aussteigen.",
-      "cta": "Pilotprojekt beherbergen"
+      "bullet2": "Stark vergünstigter Zugang während des Pilotprojekts, mit Fortschrittsbericht für die Verwaltung",
+      "bullet3": "Lebenslang vergünstigter Zugang, der nach dem Pilotprojekt weiterhin gilt — und du kannst jederzeit aussteigen.",
+      "cta": "Mehr erfahren"
     },
     "academics": {
       "title": "Akademische Partner",
@@ -717,12 +717,75 @@
     },
     "closing": {
       "title": "Bereit, Teil davon zu sein?",
-      "body": "Therapeuten, Einrichtungen, Akademiker und Sponsoren — ein Formular erreicht das gesamte Team.",
+      "body": "Therapeuten, Einrichtungen, Akademiker und Sponsoren — ein einziger Anruf erreicht das gesamte Team.",
       "cta": "Mitmachen"
     },
     "media": {
       "facilitiesAlt": "Pflegepersonal begleitet ältere Menschen durch eine sitzende Bewegungseinheit",
       "academicsAlt": "Studierende und Dozenten der Physiotherapie bei der Zusammenarbeit in einer Forschungspartnerschaft"
+    }
+  },
+  "pilotHomes": {
+    "seoTitle": "Hol den FreeBrain-Pilot in dein Pflegeheim | FreeBrain",
+    "seoDescription": "Führe einen strukturierten FreeBrain-Bewegungspilot in deinem Pflegeheim durch: stark vergünstigter Zugang, Fortschrittsbericht für die Verwaltung und lebenslang vergünstigter Zugang danach.",
+    "hero": {
+      "pill": "Für Pflegeheime & Einrichtungen",
+      "title": "Hol den FreeBrain-Pilot in dein Pflegeheim",
+      "subtitle": "Stark vergünstigter Zugang für Pilotstandorte, ein Fortschrittsbericht für deine Verwaltung — und lebenslang vergünstigter Zugang, der lange nach dem Ende des Pilotprojekts weitergeht.",
+      "primaryCta": "Pflegeheim anmelden",
+      "secondaryCta": "Unverbindliches Gespräch vereinbaren"
+    },
+    "intro": {
+      "title": "Bewegung, die in deinen Alltag passt",
+      "body": "Dein Personal leitet kurze, videogeführte Bewegungseinheiten ohne zusätzlichen Schulungsaufwand. FreeBrain bringt die Plattform, die Einarbeitung und die Begleitung — du bringst den Raum und die Routine. Das Pilotprojekt läuft 12 strukturierte Wochen und endet mit einem Fortschrittsbericht für deine Verwaltung."
+    },
+    "why": {
+      "title": "Warum sich Pflegeheime anmelden",
+      "body": "Ältere Menschen in der Wohn- und Tagespflege bewegen sich weniger, als sie sollten — und das Personal hat selten Zeit für noch ein Programm. FreeBrain ist für die Minuten gemacht, die du schon hast: kurze Einheiten, eine Sitzoption für alle und ein klares Bild, wie es den Bewohnern geht."
+    },
+    "offer": {
+      "title": "Was dein Pflegeheim bekommt",
+      "offer1": "Stark vergünstigter FreeBrain-Zugang für deine Bewohner und dein Personal während des gesamten Pilotprojekts",
+      "offer2": "Einarbeitung für dein Team und einen Fortschrittsbericht für deine Verwaltung",
+      "offer3": "Kurze, videogeführte Einheiten, die dein bestehendes Personal umsetzt — keine Neueinstellungen, kein komplexes Training",
+      "offer4": "Lebenslang vergünstigter Zugang, der nach dem Pilotprojekt weitergeht, plus eine anonymisierte Zusammenfassung der Ergebnisse"
+    },
+    "ask": {
+      "title": "Was wir im Gegenzug bitten",
+      "ask1": "Zeit des Personals, eine benannte Einrichtungsleitung und Einwilligungsprozesse für Teilnehmende",
+      "ask2": "Ein kurzer Check-in nach den ersten Wochen und eine kurze Umfrage unter dem Personal",
+      "ask3": "Einwilligungsformulare von jeder teilnehmenden Person und von jedem, der gefilmt wird",
+      "ask4": "Bestätigung, dass die Haftpflichtversicherung deiner Einrichtung Aktivitäten auf deinem Gelände abdeckt",
+      "ask5": "Optional: Erlaubnis, Fotos und Videos zu teilen (mit Einwilligung) und eine kurze Empfehlung, wenn du zufrieden bist"
+    },
+    "how": {
+      "title": "So funktioniert es",
+      "step1": "Gespräch vereinbaren. Wir gehen deine Bewohner, Räume und Zeitpläne durch — ohne Verbindlichkeit, ohne Druck.",
+      "step2": "Anmelden. Fülle das kurze Formular aus; wir bestätigen deinen Platz und die nächsten Schritte per E-Mail.",
+      "step3": "Pilotprojekt durchführen. Dein Personal setzt die Einheiten um, wir übernehmen die Einarbeitung, und unterwegs bekommst du einen Fortschrittsbericht."
+    },
+    "safety": {
+      "title": "Sicherheit und Einwilligung",
+      "body": "Bewegung birgt immer ein gewisses Risiko, also planen wir dafür. Dein Personal bleibt für Sicherheit und medizinische Entscheidungen verantwortlich, und wir passen jede Aktivität jederzeit an oder stoppen sie. Wer ein hohes Sturzrisiko hat, kann sitzen, nur zuschauen oder nicht teilnehmen. Die Teilnahme ist freiwillig, und gefilmt wird nur mit schriftlicher Einwilligung. Diese Einheiten sind eine Bewegungsaktivität, keine medizinische Behandlung, und ersetzen nicht die Pflege der Betroffenen.",
+      "note": "Beide Seiten können mit 7 Tagen Frist beenden — und nach dem Pilotprojekt besteht keine Fortsetzungspflicht."
+    },
+    "signup": {
+      "title": "Nächster Schritt",
+      "body": "Fülle das kurze Formular aus, um dein Interesse zu registrieren — oder vereinbare ein unverbindliches Gespräch, wenn du vorher darüber sprechen möchtest. Wir senden dir eine Kopie deiner Anmeldung und die nächsten Schritte per E-Mail.",
+      "callTitle": "Lieber zuerst sprechen?",
+      "callBody": "Vereinbare ein unverbindliches Gespräch — wir gehen durch, wie das Pilotprojekt in deinem Pflegeheim laufen würde.",
+      "callCta": "Unverbindliches Gespräch vereinbaren"
+    },
+    "faq": {
+      "title": "Fragen zum Pilotprojekt",
+      "eligibilityQuestion": "Für wen ist das Pilotprojekt?",
+      "eligibilityAnswer": "Pflegeheime und Tagespflegeeinrichtungen für ältere Menschen, auch mit neurologischen Erkrankungen wie der Parkinson-Krankheit.",
+      "costQuestion": "Was kostet es?",
+      "costAnswer": "Pilotstandorte erhalten stark vergünstigten Zugang während des Pilotprojekts und dazu lebenslang vergünstigten Zugang, der danach weitergeht. Eine Fortsetzung ist nicht verpflichtend — du kannst jederzeit aussteigen.",
+      "treatmentQuestion": "Sind die Einheiten medizinische Behandlung?",
+      "treatmentAnswer": "Nein. Es sind Bewegungsaktivitäten, keine medizinische Behandlung, und sie ersetzen nicht die Pflege der Betroffenen. Dein Personal bleibt für Sicherheit und medizinische Entscheidungen verantwortlich.",
+      "signupQuestion": "Wie meldet sich mein Pflegeheim an?",
+      "signupAnswer": "Fülle das Formular auf dieser Seite aus oder vereinbare ein unverbindliches Gespräch. FreeBrain sendet eine Kopie der Anmeldung und die nächsten Schritte per E-Mail."
     }
   },
   "lisbonPilot": {

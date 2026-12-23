@@ -425,7 +425,7 @@
       },
       "careFacilities": {
         "title": "Centros de Cuidado",
-        "description": "Actualmente ofrecemos sesiones grupales gratuitas para centros de cuidado.",
+        "description": "Los centros de cuidado obtienen acceso con gran descuento durante nuestro piloto — y acceso con descuento de por vida después.",
         "cta": "Mira si el tuyo califica"
       }
     }
@@ -683,11 +683,11 @@
     "facilities": {
       "title": "Centros de cuidado",
       "subtitle": "Tu personal imparte las sesiones. Nosotros aportamos la plataforma y el andamiaje.",
-      "body": "Tu personal existente imparte sesiones de movimiento cortas guiadas por vídeo, sin carga adicional de formación. Recibes acceso gratuito, formación inicial, un resumen de progreso para tus administradores y acceso prioritario a un uso continuado.",
+      "body": "Tu personal existente imparte sesiones de movimiento cortas guiadas por vídeo, sin carga adicional de formación. Recibes acceso con gran descuento, formación inicial, un resumen de progreso para tus administradores y acceso con descuento de por vida que continúa después del piloto.",
       "bullet1": "Compromete tiempo del personal, nombra un líder del centro y gestiona los procesos de consentimiento",
-      "bullet2": "Acceso gratuito durante el piloto, con resumen de progreso para administradores",
-      "bullet3": "Acceso prioritario al uso continuado después — y puedes retirarte en cualquier momento",
-      "cta": "Aloja el piloto"
+      "bullet2": "Acceso con gran descuento durante el piloto, con resumen de progreso para administradores",
+      "bullet3": "Acceso con descuento de por vida que continúa después del piloto — y puedes retirarte en cualquier momento",
+      "cta": "Más información"
     },
     "academics": {
       "title": "Socios académicos",
@@ -719,12 +719,75 @@
     },
     "closing": {
       "title": "¿Listo para ser parte?",
-      "body": "Terapeutas, centros, académicos y patrocinadores — un formulario llega a todo el equipo.",
+      "body": "Terapeutas, centros, académicos y patrocinadores — una sola llamada llega a todo el equipo.",
       "cta": "Participa"
     },
     "media": {
       "facilitiesAlt": "Personal de cuidado guiando a personas mayores en una sesión de movimiento sentada",
       "academicsAlt": "Estudiantes y profesores de fisioterapia colaborando en una alianza de investigación"
+    }
+  },
+  "pilotHomes": {
+    "seoTitle": "Lleva el piloto FreeBrain a tu centro de cuidado | FreeBrain",
+    "seoDescription": "Ejecuta un piloto estructurado de movimiento FreeBrain en tu centro de cuidado: acceso con gran descuento, resumen de progreso para administradores y acceso con descuento de por vida después.",
+    "hero": {
+      "pill": "Para centros de cuidado e instalaciones",
+      "title": "Lleva el piloto FreeBrain a tu centro de cuidado",
+      "subtitle": "Acceso con gran descuento para los centros participantes, un resumen de progreso para tus administradores — y acceso con descuento de por vida que continúa mucho después de que el piloto termine.",
+      "primaryCta": "Inscribe tu centro",
+      "secondaryCta": "Agenda una llamada sin compromiso"
+    },
+    "intro": {
+      "title": "Movimiento que encaja en el día que ya tienes",
+      "body": "Tu personal imparte sesiones cortas guiadas por vídeo sin carga adicional de formación. FreeBrain aporta la plataforma, la formación inicial y el acompañamiento; tú aportas la sala y la rutina. El piloto dura 12 semanas estructuradas y termina con un resumen de progreso para tus administradores."
+    },
+    "why": {
+      "title": "Por qué los centros se inscriben",
+      "body": "Los adultos mayores en cuidado residencial y de día se mueven menos de lo que deberían — y rara vez el personal tiene tiempo para un programa más. FreeBrain está diseñado para los minutos que ya tienes: sesiones cortas, una opción sentada para todos y una imagen clara de cómo van los residentes."
+    },
+    "offer": {
+      "title": "Lo que recibe tu centro",
+      "offer1": "Acceso con gran descuento a FreeBrain para tus residentes y personal durante todo el piloto",
+      "offer2": "Formación inicial para tu equipo y un resumen de progreso para tus administradores",
+      "offer3": "Sesiones cortas guiadas por vídeo que imparte tu personal actual — sin nuevas contrataciones ni formación compleja",
+      "offer4": "Acceso con descuento de por vida que continúa después del piloto, más un resumen anónimo de resultados"
+    },
+    "ask": {
+      "title": "Lo que pedimos a cambio",
+      "ask1": "Tiempo del personal, un líder del centro designado y procesos de consentimiento para los participantes",
+      "ask2": "Una breve revisión tras las primeras semanas y una corta encuesta al personal",
+      "ask3": "Formularios de consentimiento de cada participante y de quien sea filmado",
+      "ask4": "Confirmación de que el seguro de responsabilidad civil de tu institución cubre las actividades en tus instalaciones",
+      "ask5": "Opcional: permiso para compartir fotos y vídeo (con consentimiento) y una breve recomendación si te apetece"
+    },
+    "how": {
+      "title": "Cómo funciona",
+      "step1": "Agenda una llamada. Repasamos tus residentes, espacios y horarios — sin compromiso y sin presión.",
+      "step2": "Inscríbete. Completa el breve formulario y confirmamos tu plaza y los próximos pasos por correo.",
+      "step3": "Ejecuta el piloto. Tu personal imparte las sesiones, nosotros nos encargamos de la formación inicial y recibes un resumen de progreso por el camino."
+    },
+    "safety": {
+      "title": "Seguridad y consentimiento",
+      "body": "El movimiento siempre conlleva algún riesgo, así que lo planificamos. Tu personal sigue siendo responsable de la seguridad y las decisiones médicas, y adaptamos o detenemos cualquier actividad en cualquier momento. Quien tenga alto riesgo de caída puede sentarse, solo observar o no participar. La participación es voluntaria y solo se graba con consentimiento por escrito. Estas sesiones son una actividad de movimiento, no un tratamiento médico, y no sustituyen la atención de nadie.",
+      "note": "Cualquiera de las dos partes puede detenerlo con 7 días de aviso — y no hay obligación de continuar después del piloto."
+    },
+    "signup": {
+      "title": "Próximo paso",
+      "body": "Completa este breve formulario para registrar tu interés — o agenda una llamada si prefieres hablarlo primero. Te enviaremos por correo una copia de tu solicitud y los próximos pasos.",
+      "callTitle": "¿Prefieres hablar primero?",
+      "callBody": "Agenda una llamada sin compromiso y repasaremos cómo se desarrollaría el piloto en tu centro.",
+      "callCta": "Agenda una llamada sin compromiso"
+    },
+    "faq": {
+      "title": "Preguntas frecuentes del piloto",
+      "eligibilityQuestion": "¿Para quién es el piloto?",
+      "eligibilityAnswer": "Centros de cuidado residencial y de día que atienden a adultos mayores, incluidas personas con condiciones neurológicas como la enfermedad de Parkinson.",
+      "costQuestion": "¿Cuánto cuesta?",
+      "costAnswer": "Los centros participantes obtienen acceso con gran descuento durante el piloto, además de acceso con descuento de por vida que continúa después. No hay obligación de continuar — puedes retirarte en cualquier momento.",
+      "treatmentQuestion": "¿Las sesiones son tratamiento médico?",
+      "treatmentAnswer": "No. Son actividades de movimiento, no tratamiento médico, y no sustituyen la atención de nadie. Tu personal sigue siendo responsable de la seguridad y las decisiones médicas.",
+      "signupQuestion": "¿Cómo se inscribe mi centro?",
+      "signupAnswer": "Completa el formulario de esta página o agenda una llamada sin compromiso. FreeBrain enviará por correo una copia de la solicitud y los próximos pasos."
     }
   },
   "lisbonPilot": {

@@ -425,7 +425,7 @@
       },
       "careFacilities": {
         "title": "Instalações de Cuidado",
-        "description": "Estamos atualmente oferecendo sessões gratuitas em grupo para instalações de cuidado.",
+        "description": "Os lares de cuidado recebem acesso com grande desconto durante o nosso piloto — e acesso com desconto vitalício depois.",
         "cta": "Veja se a sua se qualifica"
       }
     }
@@ -683,11 +683,11 @@
     "facilities": {
       "title": "Lares de cuidado",
       "subtitle": "Sua equipe conduz as sessões. Nós trazemos a plataforma e a estrutura.",
-      "body": "Sua equipe existente conduz sessões curtas de movimento guiadas por vídeo, sem carga extra de treinamento. Você recebe acesso gratuito, treinamento inicial, um resumo do progresso para seus administradores e acesso prioritário ao uso continuado.",
+      "body": "Sua equipe existente conduz sessões curtas de movimento guiadas por vídeo, sem carga extra de treinamento. Você recebe acesso com grande desconto, treinamento inicial, um resumo do progresso para seus administradores e acesso com desconto vitalício que continua depois do piloto.",
       "bullet1": "Dedicar tempo da equipe, nomear um líder do lar e executar os processos de consentimento",
-      "bullet2": "Acesso gratuito durante o piloto, com resumo do progresso para administradores",
-      "bullet3": "Acesso prioritário ao uso continuado depois — e você pode sair a qualquer momento",
-      "cta": "Abrir o piloto"
+      "bullet2": "Acesso com grande desconto durante o piloto, com resumo do progresso para administradores",
+      "bullet3": "Acesso com desconto vitalício que continua depois do piloto — e você pode sair a qualquer momento",
+      "cta": "Saiba mais"
     },
     "academics": {
       "title": "Parceiros acadêmicos",
@@ -719,12 +719,75 @@
     },
     "closing": {
       "title": "Pronto para fazer parte?",
-      "body": "Terapeutas, lares, acadêmicos e patrocinadores — um formulário alcança toda a equipe.",
+      "body": "Terapeutas, lares, acadêmicos e patrocinadores — uma única chamada alcança toda a equipe.",
       "cta": "Participar"
     },
     "media": {
       "facilitiesAlt": "Equipe de cuidados guiando pessoas idosas numa sessão de movimento sentada",
       "academicsAlt": "Estudantes e professores de fisioterapia a colaborar numa parceria de investigação"
+    }
+  },
+  "pilotHomes": {
+    "seoTitle": "Leve o piloto FreeBrain para o seu lar de cuidado | FreeBrain",
+    "seoDescription": "Execute um piloto estruturado de movimento FreeBrain no seu lar de cuidado: acesso com grande desconto, resumo do progresso para administradores e acesso com desconto vitalício depois.",
+    "hero": {
+      "pill": "Para lares de cuidado e instalações",
+      "title": "Leve o piloto FreeBrain para o seu lar de cuidado",
+      "subtitle": "Acesso com grande desconto para os locais participantes, um resumo do progresso para os seus administradores — e acesso com desconto vitalício que continua muito depois de o piloto terminar.",
+      "primaryCta": "Inscreva o seu lar",
+      "secondaryCta": "Agende uma chamada sem compromisso"
+    },
+    "intro": {
+      "title": "Movimento que encaixa no dia que já tem",
+      "body": "A sua equipe conduz sessões curtas guiadas por vídeo sem carga extra de treinamento. O FreeBrain traz a plataforma, o treinamento inicial e o acompanhamento — você traz a sala e a rotina. O piloto dura 12 semanas estruturadas e termina com um resumo do progresso para os seus administradores."
+    },
+    "why": {
+      "title": "Por que lares de cuidado se inscrevem",
+      "body": "Idosos no cuidado residencial e de dia se movem menos do que deveriam — e a equipe raramente tem tempo para mais um programa. O FreeBrain foi feito para os minutos que você já tem: sessões curtas, uma opção sentada para todos e uma imagem clara de como estão os residentes."
+    },
+    "offer": {
+      "title": "O que o seu lar recebe",
+      "offer1": "Acesso com grande desconto ao FreeBrain para os seus residentes e equipe durante todo o piloto",
+      "offer2": "Treinamento inicial para a sua equipe e um resumo do progresso para os seus administradores",
+      "offer3": "Sessões curtas guiadas por vídeo que a sua equipe existente conduz — sem novas contratações nem treinamento complexo",
+      "offer4": "Acesso com desconto vitalício que continua depois do piloto, além de um resumo anônimo dos resultados"
+    },
+    "ask": {
+      "title": "O que pedimos em troca",
+      "ask1": "Tempo da equipe, um líder designado para o lar e processos de consentimento dos participantes",
+      "ask2": "Uma breve verificação após as primeiras semanas e uma pesquisa curta com a equipe",
+      "ask3": "Formulários de consentimento de cada participante e de qualquer pessoa filmada",
+      "ask4": "Confirmação de que o seguro de responsabilidade civil da sua instituição cobre as atividades nas suas instalações",
+      "ask5": "Opcional: permissão para compartilhar fotos e vídeos (com consentimento) e uma breve recomendação, se ficar satisfeito"
+    },
+    "how": {
+      "title": "Como funciona",
+      "step1": "Agende uma chamada. Revisitamos os seus residentes, espaços e horários — sem compromisso, sem pressão.",
+      "step2": "Inscreva-se. Preencha o formulário breve e confirmamos a sua vaga e os próximos passos por e-mail.",
+      "step3": "Execute o piloto. A sua equipe conduz as sessões, nós cuidamos do treinamento inicial e você recebe um resumo do progresso pelo caminho."
+    },
+    "safety": {
+      "title": "Segurança e consentimento",
+      "body": "Movimento sempre envolve algum risco, então planejamos para isso. A sua equipe continua responsável pela segurança e pelas decisões médicas, e adaptamos ou paramos qualquer atividade a qualquer momento. Quem tem alto risco de queda pode sentar, apenas observar ou ficar de fora. Participar é voluntário, e gravar só acontece com consentimento por escrito. Estas sessões são uma atividade de movimento, não tratamento médico, e não substituem os cuidados de ninguém.",
+      "note": "Qualquer das partes pode encerrar com aviso de 7 dias — e não há obrigação de continuar depois do piloto."
+    },
+    "signup": {
+      "title": "Próximo passo",
+      "body": "Preencha este formulário breve para registrar o seu interesse — ou agende uma chamada se preferir conversar primeiro. Enviaremos por e-mail uma cópia da sua inscrição e os próximos passos.",
+      "callTitle": "Prefere conversar primeiro?",
+      "callBody": "Agende uma chamada sem compromisso e veremos como o piloto funcionaria no seu lar de cuidado.",
+      "callCta": "Agende uma chamada sem compromisso"
+    },
+    "faq": {
+      "title": "Perguntas frequentes sobre o piloto",
+      "eligibilityQuestion": "Para quem é o piloto?",
+      "eligibilityAnswer": "Lares de cuidado e centros de dia que atendem pessoas idosas, incluindo pessoas com condições neurológicas como a doença de Parkinson.",
+      "costQuestion": "Quanto custa?",
+      "costAnswer": "Os locais participantes recebem acesso com grande desconto durante o piloto, além de acesso com desconto vitalício que continua depois. Não há obrigação de continuar — você pode sair a qualquer momento.",
+      "treatmentQuestion": "As sessões são tratamento médico?",
+      "treatmentAnswer": "Não. São atividades de movimento, não tratamento médico, e não substituem os cuidados de ninguém. A sua equipe continua responsável pela segurança e pelas decisões médicas.",
+      "signupQuestion": "Como o meu lar se inscreve?",
+      "signupAnswer": "Preencha o formulário desta página ou agende uma chamada sem compromisso. A FreeBrain enviará por e-mail uma cópia da inscrição e os próximos passos."
     }
   },
   "lisbonPilot": {

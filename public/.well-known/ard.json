@@ -96,6 +96,24 @@
       }
     },
     {
+      "identifier": "urn:air:freethebrains.com:web:pilot-homes",
+      "displayName": "FreeBrain Care Home Pilot",
+      "type": "text/html",
+      "url": "https://www.freethebrains.com/pilot-homes",
+      "description": "A generic FreeBrain movement pilot for care homes: deeply discounted access during the pilot, a progress summary for administrators, lifetime discounted access afterwards, and a sign-up form or no-obligation call.",
+      "tags": ["research-pilot", "movement-therapy", "care-homes", "senior-care", "discount-offer"],
+      "representativeQueries": [
+        "join a movement pilot for my care home",
+        "discounted movement therapy for nursing home residents",
+        "pilot program for elderly care facilities"
+      ],
+      "updatedAt": "2026-12-22T00:00:00Z",
+      "metadata": {
+        "language": "en",
+        "schemaOrgType": "WebPage"
+      }
+    },
+    {
       "identifier": "urn:air:freethebrains.com:web:news",
       "displayName": "FreeBrain News",
       "type": "text/html",

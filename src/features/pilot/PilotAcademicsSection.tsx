@@ -1,5 +1,5 @@
 import { useTranslation } from "react-i18next";
-import { PilotMedia } from "./PilotMedia";
+import { PilotMedia } from "@/components/shared/PilotMedia";
 import { PilotBulletList } from "./PilotBulletList";
 import { PilotCtaButton } from "./PilotCtaButton";
 import { PilotSection } from "./PilotSection";
