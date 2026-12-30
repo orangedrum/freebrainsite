@@ -257,6 +257,52 @@
         "language": "en",
         "schemaOrgType": "FAQPage"
       }
+    },
+    {
+      "identifier": "urn:air:freethebrains.com:web:learn-seated-exercises-for-parkinsons",
+      "displayName": "Seated Exercises for Parkinson's: A Caregiver's Guide",
+      "type": "text/html",
+      "url": "https://www.freethebrains.com/learn/seated-exercises-for-parkinsons",
+      "description": "A complete seated exercise routine for Parkinson's: chair setup, five-minute warm-up, eight movements and how to progress — safe for any mobility level including wheelchair users.",
+      "tags": [
+        "parkinsons",
+        "seated-exercises",
+        "caregiver-guide",
+        "wheelchair-friendly"
+      ],
+      "representativeQueries": [
+        "seated exercises for Parkinson's patients",
+        "chair exercises for Parkinson's caregiver guide",
+        "safe exercises for Parkinson's in a wheelchair"
+      ],
+      "updatedAt": "2026-12-30T00:00:00Z",
+      "metadata": {
+        "language": "en",
+        "schemaOrgType": "Article"
+      }
+    },
+    {
+      "identifier": "urn:air:freethebrains.com:web:learn-stop-freezing-of-gait-at-home",
+      "displayName": "How to Stop Freezing of Gait at Home with Parkinson's",
+      "type": "text/html",
+      "url": "https://www.freethebrains.com/learn/stop-freezing-of-gait-at-home",
+      "description": "What to do when the feet stick: cueing strategies with the strongest evidence (rhythmic cues, counted steps, floor lines), a step-by-step caregiver playbook for episodes, and a freeze-friendly home setup.",
+      "tags": [
+        "parkinsons",
+        "freezing-of-gait",
+        "cueing",
+        "caregiver-guide"
+      ],
+      "representativeQueries": [
+        "how to stop Parkinson's freezing of gait at home",
+        "what to do when Parkinson's patient freezes",
+        "cueing strategies for freezing of gait"
+      ],
+      "updatedAt": "2026-12-30T00:00:00Z",
+      "metadata": {
+        "language": "en",
+        "schemaOrgType": "Article"
+      }
     }
   ]
 }

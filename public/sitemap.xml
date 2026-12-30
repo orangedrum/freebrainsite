@@ -71,6 +71,16 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://www.freethebrains.com/learn/seated-exercises-for-parkinsons</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.freethebrains.com/learn/stop-freezing-of-gait-at-home</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://www.freethebrains.com/terms</loc>
     <changefreq>yearly</changefreq>
     <priority>0.5</priority>

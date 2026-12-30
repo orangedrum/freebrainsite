@@ -14,7 +14,11 @@
     "primaryNavigation": "Hauptnavigation",
     "openMenu": "Menü öffnen",
     "closeMenu": "Menü schließen",
-    "news": "Neuigkeiten"
+    "news": "Neuigkeiten",
+    "learn": "Lernen",
+    "learnDescription": "Wissenschaftlich fundierte Leitfäden für Pflegekräfte",
+    "evidence": "Evidenz",
+    "evidenceDescription": "Jede Aussage mit dem Quellenlink"
   },
   "breadcrumb": {
     "home": "Start"
@@ -1074,6 +1078,16 @@
         "title": "Sichere Balancenübungen für Parkinson zu Hause",
         "description": "Eine Checkliste für den Raum und eine kurze Routine vom Sitzen zum Stehen — gestützt auf Cochrane-Evidenz zur Sturzprävention.",
         "cta": "Leitfaden lesen"
+      },
+      "seatedExercises": {
+        "title": "Sitzende Übungen bei Parkinson: Leitfaden für Pflegekräfte",
+        "description": "Eine vollständige Routine ab einem stabilen Stuhl — Vorbereitung, Aufwärmen, acht Bewegungen und wie Sie fortsetzen, ohne Sturzrisiko.",
+        "cta": "Leitfaden lesen"
+      },
+      "freezingOfGait": {
+        "title": "Freezing of Gait zu Hause stoppen bei Parkinson",
+        "description": "Was zu tun ist, wenn die Füße kleben bleiben: die Impulsstrategien mit der stärksten Evidenz, ein Playbook für Pflegekräfte während einer Episode und ein friedenfreundliches Zuhause.",
+        "cta": "Leitfaden lesen"
       }
     },
     "articles": {
@@ -1249,6 +1263,186 @@
         "sourcesTitle": "Quellen",
         "cta": {
           "title": "Daraus eine tägliche Planung machen",
+          "description": "Der Bewegungsplaner erstellt aus zwei Fragen eine kurze personalisierte Routine — kostenlos, ohne Anmeldung.",
+          "primary": "Bewegungsplan erstellen",
+          "secondary": "Die Forschung ansehen"
+        }
+      },
+      "seatedExercises": {
+        "seoTitle": "Sitzende Übungen bei Parkinson: Leitfaden für Pflegekräfte | FreeBrain",
+        "seoDescription": "Eine sichere sitzende Übungsroutine bei Parkinson — Stuhlvorbereitung, Aufwärmen, ein vollständiges Sitzen-Programm und wie Sie fortschreiten, auch für Patientinnen und Patienten im Rollstuhl oder mit eingeschränkter Mobilität.",
+        "title": "Sitzende Übungen bei Parkinson: Leitfaden für Pflegekräfte",
+        "intro": "Sitzende Übungen sind der sicherste Einstieg — kein Sturzrisiko, an jedem Tag machbar und tatsächlich wirksam. Dieser Leitfaden gibt Pflegekräften eine vollständige Routine ab einem stabilen Stuhl und zeigt, wie Sie fortschreiten, sobald das aktuelle Niveau leicht wird.",
+        "sections": {
+          "whySeated": {
+            "heading": "Warum im Sitzen beginnen",
+            "paragraphs": [
+              "FreeBrain-Einheiten laufen standardmäßig im Sitzen — und mit gutem Grund. Sitzende Arbeit eliminiert das Sturzrisiko vollständig, funktioniert selbst an Tagen mit starken Symptomen und trainiert trotzdem Kraft, Bewegungsumfang und Rumpfkontrolle, auf die das Steh-Gleichgewicht angewiesen ist.",
+              "Es ist auch der ehrliche Ausgangspunkt: Eine Routine, die jemand schafft, ist eine Routine, die er morgen wieder macht. Konstanz — nicht Intensität — ist es, was Studien mit erhaltener Kognition und Mobilität im Alter verbinden."
+            ]
+          },
+          "setup": {
+            "heading": "Zuerst den Stuhl vorbereiten",
+            "paragraphs": [
+              "Zwei Minuten Vorbereitung machen die ganze Routine sicherer."
+            ],
+            "bullets": [
+              "Ein stabiler Stuhl mit flachem Sitz und Rückenlehne auf rutschfester Unterfläche — keine Rollen, keine kippenden Kissen.",
+              "Füße flach am Boden, hüftbreit — ein niedriger Fußsack, wenn sie nicht reichen.",
+              "Beidseits eine Handbreit freien Platz lassen.",
+              "Wasser in Reichweite; alles entfernen, was die Ellbogen umwerfen können."
+            ]
+          },
+          "warmup": {
+            "heading": "Fünf Minuten aufwärmen",
+            "paragraphs": [
+              "Warmes Gewebe bewegt sich besser und steife Gelenke beschweren sich weniger. Langsam bewegen und atmen."
+            ],
+            "bullets": [
+              "Tiefes Atmen: einatmen durch die Nase auf vier Zählen, aus auf vier — fünfmal.",
+              "Schulterkreise: fünf nach vorne, fünf zurück.",
+              "Halsdrehungen: langsam links und rechts, fünf je Seite — vor jedem Schmerz stoppen.",
+              "Knöchelkreise: zehn in jede Richtung pro Fuß."
+            ]
+          },
+          "routine": {
+            "heading": "Die sitzende Routine",
+            "paragraphs": [
+              "Jede Bewegung langsam und kontrolliert ausführen. Ziel sind acht bis zwölf Wiederholungen — oder was ein guter Tag erlaubt. Bei Erschöpfung zu stoppen, ist Teil des Plans, kein Misserfolg."
+            ],
+            "bullets": [
+              "Sitzendes Marschieren: ein Knie heben, dann das andere, wie Gehen auf der Stelle — dreißig Sekunden.",
+              "Gewichtsverlagerungen: Gewicht von einer Hüfte zur anderen verlagern, zehnmal je Seite.",
+              "Rumpfdrehungen: Hände auf die Schultern, sanft links und rechts drehen — zehnmal.",
+              "Fersen-Zehen-Drücke: Fersen zehnmal nach unten drücken, dann Zehen zehnmal.",
+              "Brustöffner: Hände lose vor der Brust verschränken, Arme weit öffnen, zurück — achtmal.",
+              "Aufsteh-Abschluss (nur mit Freigabe zum Stehen): kontrolliert aufstehen, pausieren, hinsetzen — fünfmal."
+            ]
+          },
+          "progression": {
+            "heading": "Wie Sie fortschreiten",
+            "paragraphs": [
+              "Wenn die Routine zwei Wochen lang stabil wirkt, mache pro Schritt nur eine Sache schwerer: langsamere Zählungen, weniger Armstütze oder ein bis zwei Wiederholungen mehr.",
+              "Der nächste Schritt ist Arbeit im Stehen — nur mit Freigabe und unter direkter Aufsicht — beginnend mit der Balance-Routine in unserem Leitfaden zu sicheren Balancenübungen. Dort konzentriert sich die Sturzpräventions-Evidenz: Gleichgewichts- und FunktionsTraining senken die Sturzrate um etwa ein Viertel."
+            ]
+          },
+          "makeItStick": {
+            "heading": "Dranbleiben",
+            "paragraphs": [
+              "Gleiche Uhrzeit, gleicher Stuhl, die meisten Tage. Zehn Minuten schlagen eine Stunde einmal pro Woche.",
+              "Musik hilft mehr, als sie sollte: ein klarer Beat macht aus Wiederholungen ein Lied, und rhythmische Impulse sind selbst für Bewegung bei Parkinson evidenzbasiert. Wenn die Routine leicht wirkt, kann der Bewegungsplaner sie mit neuem Fokus neu aufsetzen."
+            ]
+          }
+        },
+        "faqTitle": "Häufige Fragen",
+        "faq": {
+          "wheelchair": {
+            "question": "Kann diese Routine jemand im Rollstuhl machen?",
+            "answer": "Ja — alle Übungen außer dem Aufsteh-Abschluss funktionieren im Rollstuhl oder auf jedem stabilen Sitz mit Rückenlehne. Fußstützen herunterlassen, wenn die Füße den Boden nicht erreichen."
+          },
+          "frequency": {
+            "question": "Wie oft sollte die Routine gemacht werden?",
+            "answer": "Die meisten Tage, etwa zehn Minuten. Kurz und häufig schlägt lang und selten — was die Forschung mit den Gewinnen verbindet, ist Konstanz, nicht Intensität."
+          },
+          "pain": {
+            "question": "Was, wenn eine Bewegung wehtut?",
+            "answer": "Stechender oder Gelenkschmerz bedeutet: diese Bewegung stoppen — Muskelkater vom Aufwand ist in Ordnung, Gelenkschmerz nicht. Wenn Schmerz wiederkehrt, notieren Sie, welche Bewegung ihn auslöst, und sagen Sie es dem behandelnden Team."
+          }
+        },
+        "sourcesTitle": "Quellen",
+        "cta": {
+          "title": "Geben Sie der Routine einen Plan dahinter",
+          "description": "Der Bewegungsplaner erstellt aus zwei Fragen ein kurzes personalisiertes Tagesrezept — kostenlos, ohne Anmeldung.",
+          "primary": "Bewegungsplan erstellen",
+          "secondary": "Die Forschung ansehen"
+        }
+      },
+      "freezingOfGait": {
+        "seoTitle": "Freezing of Gait zu Hause stoppen bei Parkinson | FreeBrain",
+        "seoDescription": "Was zu tun ist, wenn die Füße kleben bleiben: die Impulsstrategien mit der stärksten Evidenz, ein Schritt-für-Schritt-Playbook für Pflegekräfte und ein Zuhause, das Freezing vermeidet.",
+        "title": "Freezing of Gait zu Hause stoppen bei Parkinson",
+        "intro": "Freezing of Gait — die Füße, die sich plötzlich weigern zu bewegen — ist einer der häufigsten und am besten handhabbaren Teile von Parkinson. Es ist keine Schwäche und kein Zeichen von Abbau: es ist ein Signalproblem, das das Gehirn mit den richtigen Impulsen umgehen kann.",
+        "sections": {
+          "whatIsFreezing": {
+            "heading": "Was Freezing ist (und was nicht)",
+            "paragraphs": [
+              "Freezing fühlt sich an, als würden die Füße am Boden kleben, normalerweise für einige Sekunden. Es tritt an Türen, in engen Ecken, beim Drehen und wenn die Medikation nachlässt, auf. Es ist ein Ausfall des Timing-Signals im Gehirn, keine schwache Muskulatur — deshalb hilft stärkeres Drücken selten.",
+              "Es beim Namen zu nennen, nimmt ihm einen Teil seiner Macht: Fast alle Menschen mit Parkinson erleben es, und es gibt gut erprobte Strategien dafür."
+            ]
+          },
+          "cueing": {
+            "heading": "Impuls schlägt Kraft",
+            "paragraphs": [
+              "Die evidenzbasierteste Reaktion auf Freezing ist ein externer Impuls — etwas außerhalb des Gehirns, das für das fehlende Signal einspringt. Eine Metaanalyse von 18 randomisierten Studien fand, dass rhythmische Impulse Schrittlänge und Gehgeschwindigkeit erhöhen und Freezing-Episoden reduzieren, und klinische Leitlinien bewerten Impulsstrategien als Top-Empfehlung bei Freezing.",
+              "Der wirksame Impuls ist persönlich: ein Beat, ein gezähltes „Eins-zwei“, eine Stimme oder eine Linie am Boden. Testen Sie sie an guten Tagen, damit die Gewohnheit an schlechten da ist."
+            ],
+            "bullets": [
+              "Klatschen oder einen gleichmäßigen Beat tippen — etwas schneller als ihr normales Geh-Tempo.",
+              "Zählend sprechen: „Eins-zwei, Eins-zwei“ mit jedem Schritt.",
+              "Ein Stück Klebeband oder eine Zeitschrift auf den Boden legen und um einen großen Schritt darüber bitten.",
+              "Das Ziel laut benennen: „Tür, dann Stuhl“."
+            ]
+          },
+          "inTheMoment": {
+            "heading": "Während einer Episode: was zu tun ist",
+            "paragraphs": [
+              "Für die pflegende Person vor Ort — der Instinkt, sie nach vorne zu ziehen, macht es schlimmer. Tun Sie stattdessen dies:",
+              "Dann weitermachen. Aufzuzeichnen, wann und wo es passiert ist, liefert dem behandelnden Team echte Daten."
+            ],
+            "bullets": [
+              "Stoppen. Beide atmen — Spannung verschlimmert Freezing.",
+              "Einen Moment warten; die meisten Episoden enden innerhalb von Sekunden.",
+              "Einen Impuls anbieten — ein Zählen, ein Tippeln, eine Linie zum Überschreiten — und auf den Schritt warten.",
+              "Gewicht seitlich verlagern, dann mit dem festeren Fuß treten.",
+              "Wenn Drehen ein Auslöser ist, Drehungen bewusst machen: kleine Schritte um einen weiten Bogen, nie eine Pivot-Drehung."
+            ]
+          },
+          "environment": {
+            "heading": "Ein Freezing-freundliches Zuhause",
+            "paragraphs": [
+              "Das meiste Freezing passiert dort, wo Bewegung schnell entschieden werden muss. Nehmen Sie die Entscheidungen weg:"
+            ],
+            "bullets": [
+              "Freie Wege zwischen den üblichen Plätzen — Bett, Bad, Küche, Stuhl.",
+              "Lose Teppiche und Kabel entfernen; ihre Ränder fixieren.",
+              "Gänge breit genug halten, um ohne Drehung zu wenden.",
+              "Entlang der Route Sitzmöglichkeiten platzieren, falls ein Freeze länger dauert.",
+              "Gute Beleuchtung — Schatten lesen sich als Hindernisse."
+            ]
+          },
+          "timing": {
+            "heading": "Die Uhr im Blick behalten",
+            "paragraphs": [
+              "Freezing häuft sich oft, wenn die Medikation nachlässt. Notieren Sie einfach, zu welcher Tageszeit es auftritt, und nehmen Sie das Muster zum Arzt — die Medikamenteneinstellung ist deren Entscheidung, nicht unsere.",
+              "Wenn Freezing plötzlich viel schlimmer wird oder mit Stürzen oder Ohnmacht einhergeht, ist das ein Arztbesuch, kein Strategieproblem."
+            ]
+          },
+          "practice": {
+            "heading": "Den Impuls an guten Tagen üben",
+            "paragraphs": [
+              "Impulsgabe ist eine Fähigkeit: in guten Momenten geübt, ist sie in schwierigen bereit. Ein kurzer täglicher Spaziergang oder die sitzende Routine mit Musik hält den Rhythmus vertraut.",
+              "Tanzartige Bewegungspraxis ist in gepoolten Studiendaten ebenfalls mit weniger Freezing-Episoden verbunden — ein weiterer Grund, warum die Rhythmus-Aufwärmung des Planifiers zwei Minuten am Tag wert ist."
+            ]
+          }
+        },
+        "faqTitle": "Häufige Fragen",
+        "faq": {
+          "cause": {
+            "question": "Warum passiert Freezing?",
+            "answer": "Parkinson stört den inneren Rhythmus des Gehirns für den Bewegungsstart. Unter Stress, Zeitdruck oder in engen Räumen stottert das Signal — die Muskeln sind in Ordnung, der Auslöser fehlt."
+          },
+          "worse": {
+            "question": "Plötzlich viel schlimmer — ist das normal?",
+            "answer": "Nein. Ein plötzlicher Anstieg von Freezing, besonders mit Stürzen oder Ohnmacht, sollte schnell vom Arzt gesehen werden. Graduelle Muster im Zusammenhang mit dem Medikamentenzeitplan lohnen sich zu notieren und beim nächsten Termin zu besprechen."
+          },
+          "bestCue": {
+            "question": "Welcher Impuls funktioniert am besten?",
+            "answer": "Der, auf den sie reagieren — getestet an guten Tagen. Viele kommen mit einem gezählten „Eins-zwei“ oder einer Linie am Boden am besten zurecht; andere bevorzugen Musik. Ändern Sie immer nur einen Impuls."
+          }
+        },
+        "sourcesTitle": "Quellen",
+        "cta": {
+          "title": "Den Impuls in einen Plan packen",
           "description": "Der Bewegungsplaner erstellt aus zwei Fragen eine kurze personalisierte Routine — kostenlos, ohne Anmeldung.",
           "primary": "Bewegungsplan erstellen",
           "secondary": "Die Forschung ansehen"

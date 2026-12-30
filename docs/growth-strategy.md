@@ -109,9 +109,9 @@ Chest-Opening Stretch. Do this daily and you should see significant results.' CT
 > Added 2026-12-30. Addresses the documented gap: "no resources/evidence layer".
 > Dependency order follows the Future phases list above (Learn section → expert hub).
 
-**Status (2026-12-30): items 1–2 and 4–5 shipped; item 3 partially shipped (first two
-Bucket A guides live, guides 3–4 pending).** All gates green: tsc, lint (3 pre-existing
-warnings), 91/91 tests, build.
+**Status (2026-12-30): items 1–5 all shipped — all four Bucket A guides live.**
+Gates green: tsc, lint (3 pre-existing warnings), tests, build. Remaining Bucket B/C
+condition pages are explicitly out of scope for this block.
 
 **Why:** the site has tools (planner, movements) and conversion pages, but nothing
 designed to be *read, cited, or linked* — the layer that earns organic rankings and
@@ -125,9 +125,10 @@ content surface to win them.
 2. **`/learn` — hub page** ✅ listing guides, Bucket A first (the doc's declared
    #1 focus): "help a parent with Parkinson's exercise safely", "safe balance
    exercises at home".
-3. **Guide pages** under `/learn/…` — ⏳ first two live (data-driven single renderer
-   `LearnGuideArticle` + `learnGuides.ts`); remaining Bucket A guides:
-   "seated exercises caregiver guide", "freezing of gait at home".
+3. **Guide pages** under `/learn/…` ✅ all four (data-driven single renderer
+   `LearnGuideArticle` + `learnGuides.ts`): "help a parent with Parkinson's exercise
+   safely", "safe balance exercises at home", "seated exercises for Parkinson's",
+   "stop freezing of gait at home".
 4. **Internal links** ✅ — footer resources column (Learn, Evidence), home Evidence
    section → `/evidence`, guides → planner + `/evidence`, hub → `/evidence`.
 5. **Sitemap/llms.txt/ARD additions** ✅ for every new URL.

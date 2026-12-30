@@ -1,7 +1,7 @@
 import { useState } from "react";
 import { useTranslation } from "react-i18next";
 import { Link } from "react-router-dom";
-import { Activity, ChevronDown, ClipboardList } from "lucide-react";
+import { Activity, BookOpen, ChevronDown, ClipboardList, FileSearch } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import {
   NavigationMenu,
@@ -24,6 +24,18 @@ const RESOURCES = [
     icon: Activity,
     titleKey: "header.exerciseFinder",
     descriptionKey: "header.exerciseFinderDescription",
+  },
+  {
+    href: "/learn",
+    icon: BookOpen,
+    titleKey: "header.learn",
+    descriptionKey: "header.learnDescription",
+  },
+  {
+    href: "/evidence",
+    icon: FileSearch,
+    titleKey: "header.evidence",
+    descriptionKey: "header.evidenceDescription",
   },
 ];
 

@@ -40,6 +40,22 @@ export const LEARN_GUIDES: readonly LearnGuideDefinition[] = [
     faqIds: ["falls", "tooHard", "equipment"],
     sourceIds: ["sherrington2019", "sherrington2008"],
   },
+  {
+    slug: "seated-exercises-for-parkinsons",
+    cardKey: "learn.cards.seatedExercises",
+    articleKey: "learn.articles.seatedExercises",
+    sectionIds: ["whySeated", "setup", "warmup", "routine", "progression", "makeItStick"],
+    faqIds: ["wheelchair", "frequency", "pain"],
+    sourceIds: ["northey2018", "kaufman2024", "sherrington2019"],
+  },
+  {
+    slug: "stop-freezing-of-gait-at-home",
+    cardKey: "learn.cards.freezingOfGait",
+    articleKey: "learn.articles.freezingOfGait",
+    sectionIds: ["whatIsFreezing", "cueing", "inTheMoment", "environment", "timing", "practice"],
+    faqIds: ["cause", "worse", "bestCue"],
+    sourceIds: ["ye2022RAS", "rutz2020", "danceMeta2026"],
+  },
 ];
 
 /** Looks up a guide by its URL slug; undefined for unknown slugs. */

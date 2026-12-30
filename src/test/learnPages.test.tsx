@@ -60,9 +60,13 @@ describe("learn hub page", () => {
       "Research-backed guides for safer movement at home",
     );
     const guideLinks = screen.getAllByRole("link", { name: /Read the guide/i });
-    expect(guideLinks).toHaveLength(2);
-    expect(guideLinks[0]).toHaveAttribute("href", "/learn/help-a-parent-exercise-safely");
-    expect(guideLinks[1]).toHaveAttribute("href", "/learn/safe-balance-exercises-at-home");
+    expect(guideLinks).toHaveLength(4);
+    expect(guideLinks.map((link) => link.getAttribute("href"))).toEqual([
+      "/learn/help-a-parent-exercise-safely",
+      "/learn/safe-balance-exercises-at-home",
+      "/learn/seated-exercises-for-parkinsons",
+      "/learn/stop-freezing-of-gait-at-home",
+    ]);
     expect(screen.getByRole("link", { name: /research behind these guides/i })).toHaveAttribute(
       "href",
       "/evidence",
@@ -118,6 +122,42 @@ describe("learn guide pages", () => {
     expect(screen.getByRole("heading", { level: 1 })).toHaveTextContent(
       "Research-backed guides for safer movement at home",
     );
+  });
+
+  it("renders the seated exercises guide with progression and sources", async () => {
+    cleanUpHead();
+    await renderPage("/learn/seated-exercises-for-parkinsons");
+
+    expect(screen.getByRole("heading", { level: 1 })).toHaveTextContent(
+      "Seated Exercises for Parkinson's: A Caregiver's Guide",
+    );
+    expect(screen.getByRole("heading", { level: 2, name: /Why start seated/i })).toBeInTheDocument();
+    expect(screen.getByRole("heading", { level: 2, name: /How to progress/i })).toBeInTheDocument();
+    expect(screen.getByRole("heading", { level: 2, name: /Make it stick/i })).toBeInTheDocument();
+    expect(document.body).toHaveTextContent("American Journal of Lifestyle Medicine");
+    expect(screen.getByRole("link", { name: /All guides/i })).toHaveAttribute("href", "/learn");
+
+    const jsonLd = jsonLdScripts().join("");
+    expect(jsonLd).toContain("Can someone in a wheelchair do this routine?");
+  });
+
+  it("renders the freezing of gait guide with the cueing playbook", async () => {
+    cleanUpHead();
+    await renderPage("/learn/stop-freezing-of-gait-at-home");
+
+    expect(screen.getByRole("heading", { level: 1 })).toHaveTextContent(
+      "How to Stop Freezing of Gait at Home with Parkinson's",
+    );
+    expect(screen.getByRole("heading", { level: 2, name: /Cueing beats pushing/i })).toBeInTheDocument();
+    expect(
+      screen.getByRole("heading", { level: 2, name: /During an episode/i }),
+    ).toBeInTheDocument();
+    expect(document.body).toHaveTextContent("Frontiers in Neurology");
+    expect(screen.getByText("Not medical advice")).toBeInTheDocument();
+
+    const jsonLd = jsonLdScripts().join("");
+    expect(jsonLd).toContain("Why does freezing happen?");
+    expect(jsonLd).toContain('"@type":"Article"');
   });
 });
 

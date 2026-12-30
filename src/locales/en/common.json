@@ -14,7 +14,11 @@
     "tryBunnyDemo": "Try Bunny Demo ✌️👈",
     "primaryNavigation": "Primary navigation",
     "openMenu": "Open menu",
-    "closeMenu": "Close menu"
+    "closeMenu": "Close menu",
+    "learn": "Learn",
+    "learnDescription": "Research-backed guides for caregivers",
+    "evidence": "Evidence",
+    "evidenceDescription": "Every claim linked to its source"
   },
   "breadcrumb": {
     "home": "Home"
@@ -1076,6 +1080,16 @@
         "title": "Safe Balance Exercises for Parkinson's at Home",
         "description": "A room setup checklist and a short seated-to-standing routine — backed by Cochrane evidence on falls prevention.",
         "cta": "Read the guide"
+      },
+      "seatedExercises": {
+        "title": "Seated Exercises for Parkinson's: A Caregiver's Guide",
+        "description": "A complete routine from a sturdy chair — setup, warm-up, eight movements and how to progress, with no fall risk.",
+        "cta": "Read the guide"
+      },
+      "freezingOfGait": {
+        "title": "How to Stop Freezing of Gait at Home with Parkinson's",
+        "description": "What to do when the feet stick: the cueing strategies with the strongest evidence, an episode playbook for caregivers, and a freeze-friendly home setup.",
+        "cta": "Read the guide"
       }
     },
     "articles": {
@@ -1251,6 +1265,186 @@
         "sourcesTitle": "Sources",
         "cta": {
           "title": "Turn this into a daily plan",
+          "description": "The movement planner builds a short personalized routine from two questions — free, no signup.",
+          "primary": "Build a movement plan",
+          "secondary": "See the research"
+        }
+      },
+      "seatedExercises": {
+        "seoTitle": "Seated Exercises for Parkinson's: Caregiver Guide | FreeBrain",
+        "seoDescription": "A safe seated exercise routine for Parkinson's — chair setup, warm-up, a full seated program and how to progress, including for patients who use a wheelchair or have limited mobility.",
+        "title": "Seated Exercises for Parkinson's: A Caregiver's Guide",
+        "intro": "Seated exercises are the safest way to start — no fall risk, doable on any day, and genuinely effective. This guide gives caregivers a complete routine to run from a sturdy chair, plus how to progress once the current level feels easy.",
+        "sections": {
+          "whySeated": {
+            "heading": "Why start seated",
+            "paragraphs": [
+              "FreeBrain sessions are seated by default — and for good reason. Seated work removes the fall risk entirely, works even on high-symptom days, and still trains the strength, range of motion and trunk control that standing balance depends on.",
+              "It is also the honest starting point: a routine someone can finish is a routine they will do again tomorrow. Consistency — not intensity — is what research links to preserved cognition and mobility as people age."
+            ]
+          },
+          "setup": {
+            "heading": "Set up the chair first",
+            "paragraphs": [
+              "Two minutes of setup makes the whole routine safer."
+            ],
+            "bullets": [
+              "A sturdy chair with a flat seat and a back, on a non-slip surface — no wheels, no tipping cushions.",
+              "Feet flat on the floor, hip-width apart — use a low footstool if they don't reach.",
+              "Leave arm's width of clear space on both sides.",
+              "Water within reach; move anything the elbows can knock over."
+            ]
+          },
+          "warmup": {
+            "heading": "Warm up for five minutes",
+            "paragraphs": [
+              "Warm muscles move better and stiff joints complain less. Move slowly and breathe."
+            ],
+            "bullets": [
+              "Deep breathing: in through the nose for four counts, out for four — five times.",
+              "Shoulder rolls: five forward, five backward.",
+              "Neck turns: slow left and right, five each — stop before any pain.",
+              "Ankle circles: ten each direction per foot."
+            ]
+          },
+          "routine": {
+            "heading": "The seated routine",
+            "paragraphs": [
+              "Do each movement slowly, with control. Aim for eight to twelve repetitions — or whatever a good day allows. Stopping at fatigue is part of the plan, not a failure."
+            ],
+            "bullets": [
+              "Seated marches: lift one knee, then the other, as if walking in place — thirty seconds.",
+              "Weight shifts: shift weight from one hip to the other, ten times each side.",
+              "Trunk rotations: hands on shoulders, twist gently left and right — ten times.",
+              "Heel-and-toe presses: press heels down ten times, then toes ten times.",
+              "Chest opener: clasp hands loosely in front, open the arms wide, then return — eight times.",
+              "Sit-to-stand finisher (only if cleared to stand): stand with control, pause, sit — five times."
+            ]
+          },
+          "progression": {
+            "heading": "How to progress",
+            "paragraphs": [
+              "When the routine feels steady for two weeks, make one thing harder at a time: slower counts, less arm support, or one or two more repetitions.",
+              "The next step up is standing work — only with clearance and under direct supervision — starting with the balance routine in our balance exercises guide. That is where the falls-prevention evidence concentrates: balance and functional training cut the rate of falls by about a quarter."
+            ]
+          },
+          "makeItStick": {
+            "heading": "Make it stick",
+            "paragraphs": [
+              "Same time, same chair, most days. Ten minutes beats an hour once a week.",
+              "Music helps more than it should: a clear beat turns repetitions into a song, and rhythmic cueing is itself evidence-backed for movement in Parkinson's. When the routine feels easy, the movement planner can rebuild it around a new focus."
+            ]
+          }
+        },
+        "faqTitle": "Common questions",
+        "faq": {
+          "wheelchair": {
+            "question": "Can someone in a wheelchair do this routine?",
+            "answer": "Yes — every exercise except the sit-to-stand finisher works from a wheelchair or any stable seat with a back. Keep the footrests down if the feet don't reach the floor."
+          },
+          "frequency": {
+            "question": "How often should the routine be done?",
+            "answer": "Most days, about ten minutes. Little and often beats long and rare — the gains research links to are consistency, not intensity."
+          },
+          "pain": {
+            "question": "What if a movement hurts?",
+            "answer": "Sharp or joint pain means stop that movement — sore muscles from effort are fine, joint pain is not. If pain repeats, note which movement caused it and mention it to their clinician."
+          }
+        },
+        "sourcesTitle": "Sources",
+        "cta": {
+          "title": "Give the routine a plan behind it",
+          "description": "The movement planner builds a short personalized daily recipe from two questions — free, no signup.",
+          "primary": "Build a movement plan",
+          "secondary": "See the research"
+        }
+      },
+      "freezingOfGait": {
+        "seoTitle": "How to Stop Freezing of Gait at Home with Parkinson's | FreeBrain",
+        "seoDescription": "What to do when the feet stick: the cueing strategies with the strongest evidence, a step-by-step playbook for caregivers during an episode, and a freeze-friendly home setup.",
+        "title": "How to Stop Freezing of Gait at Home with Parkinson's",
+        "intro": "Freezing of gait — the feet suddenly refusing to move — is one of the most common and most manageable parts of Parkinson's. It is not weakness and it is not a sign of decline: it is a signal problem the brain can work around with the right cues.",
+        "sections": {
+          "whatIsFreezing": {
+            "heading": "What freezing is (and isn't)",
+            "paragraphs": [
+              "Freezing feels like the feet are glued to the floor, usually for a few seconds. It shows up at doorways, tight corners, when turning, and when medication is wearing off. It is a breakdown in the brain's timing signal, not weak muscles — which is why pushing harder rarely helps.",
+              "Naming it takes away some of its power: almost everyone with Parkinson's experiences it, and there are well-tested strategies for it."
+            ]
+          },
+          "cueing": {
+            "heading": "Cueing beats pushing",
+            "paragraphs": [
+              "The most evidence-backed response to freezing is an external cue — something outside the brain to stand in for the missing signal. A meta-analysis of 18 randomized trials found rhythmic cues increase stride length and gait speed and reduce freezing episodes, and clinical guidance rates cueing strategies as a top recommendation for freezing of gait.",
+              "The cue that works is personal: a beat, a counted \"one-two\", a voice, or a line on the floor. Try them on good days, so the habit is there on bad ones."
+            ],
+            "bullets": [
+              "Clap or tap a steady beat — slightly faster than their usual walking pace.",
+              "Count aloud: \"one-two, one-two\" with each step.",
+              "Put a strip of tape or a magazine on the floor and ask for one big step over it.",
+              "Name the destination out loud: \"doorway, then chair\"."
+            ]
+          },
+          "inTheMoment": {
+            "heading": "During an episode: what to do",
+            "paragraphs": [
+              "For the caregiver standing there — the instinct to pull them forward makes it worse. Do this instead:",
+              "Then move on. Writing down when and where it happened gives their clinician real data to work with."
+            ],
+            "bullets": [
+              "Stop. Both of you breathe — tension makes freezing worse.",
+              "Wait a beat; most episodes end within seconds.",
+              "Offer one cue — a count, a tap, a line to step over — and wait for the step to come.",
+              "Shift weight side to side, then step with the steadier foot.",
+              "If turning is a trigger, make turns deliberate: small steps around a wide arc, never a pivot."
+            ]
+          },
+          "environment": {
+            "heading": "Make the home freeze-friendly",
+            "paragraphs": [
+              "Most freezing happens where movement has to be decided quickly. Remove the decisions:"
+            ],
+            "bullets": [
+              "Clear paths between the usual spots — bed, bathroom, kitchen, chair.",
+              "Remove loose rugs and cords; tape down their edges.",
+              "Keep walkways wide enough to turn without pivoting.",
+              "Line the route with places to sit, in case a freeze lasts.",
+              "Good lighting — shadows read as obstacles."
+            ]
+          },
+          "timing": {
+            "heading": "Watch the clock",
+            "paragraphs": [
+              "Freezing often clusters when medication is wearing off. Keep a simple note of the time of day it happens and take the pattern to their doctor — medication timing is their call to make, not ours.",
+              "If freezing suddenly gets much worse, or comes with falls or faintness, that is a doctor visit, not a strategy problem."
+            ]
+          },
+          "practice": {
+            "heading": "Practice the cue on good days",
+            "paragraphs": [
+              "Cueing is a skill: practiced in good moments, it is ready in hard ones. A short daily walk or the seated routine with music keeps the rhythm familiar.",
+              "Dance-style movement practice is also associated with fewer freezing episodes in pooled trial data — another reason the planner's rhythm warm-up is worth two minutes a day."
+            ]
+          }
+        },
+        "faqTitle": "Common questions",
+        "faq": {
+          "cause": {
+            "question": "Why does freezing happen?",
+            "answer": "Parkinson's disrupts the brain's internal rhythm for starting movement. Under stress, time pressure or in tight spaces, the signal stutters — the muscles are fine, the trigger is missing."
+          },
+          "worse": {
+            "question": "Suddenly much worse — is that normal?",
+            "answer": "No. A sudden increase in freezing, especially with falls or faintness, should be seen by their doctor promptly. Gradual patterns tied to medication timing are worth noting and discussing at the next appointment."
+          },
+          "bestCue": {
+            "question": "Which cue works best?",
+            "answer": "The one they respond to — tested on good days. Many people do best with a counted \"one-two\" or a line on the floor; some prefer music. Change one cue at a time."
+          }
+        },
+        "sourcesTitle": "Sources",
+        "cta": {
+          "title": "Put the cue into a plan",
           "description": "The movement planner builds a short personalized routine from two questions — free, no signup.",
           "primary": "Build a movement plan",
           "secondary": "See the research"

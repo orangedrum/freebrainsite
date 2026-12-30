@@ -14,7 +14,11 @@
     "primaryNavigation": "Navegación principal",
     "openMenu": "Abrir menú",
     "closeMenu": "Cerrar menú",
-    "news": "Noticias"
+    "news": "Noticias",
+    "learn": "Aprender",
+    "learnDescription": "Guías respaldadas por evidencia para cuidadores",
+    "evidence": "Evidencia",
+    "evidenceDescription": "Cada afirmación enlazada a su fuente"
   },
   "breadcrumb": {
     "home": "Inicio"
@@ -1076,6 +1080,16 @@
         "title": "Ejercicios de equilibrio seguros para Parkinson en casa",
         "description": "Una lista para preparar la sala y una breve rutina de pie a sentado — respaldada por la evidencia Cochrane sobre la prevención de caídas.",
         "cta": "Leer la guía"
+      },
+      "seatedExercises": {
+        "title": "Ejercicios sentados para el Parkinson: guía para cuidadores",
+        "description": "Una rutina completa desde un sillón firme — preparación, calentamiento, ocho movimientos y cómo progresar, sin riesgo de caídas.",
+        "cta": "Leer la guía"
+      },
+      "freezingOfGait": {
+        "title": "Cómo detener la congelación de la marcha en casa con Parkinson",
+        "description": "Qué hacer cuando los pies se quedan pegados: las estrategias de señales con más evidencia, un manual para cuidadores durante un episodio y una casa preparada para la congelación.",
+        "cta": "Leer la guía"
       }
     },
     "articles": {
@@ -1251,6 +1265,186 @@
         "sourcesTitle": "Fuentes",
         "cta": {
           "title": "Convierte esto en un plan diario",
+          "description": "El planificador de movimiento crea una rutina breve y personalizada a partir de dos preguntas — gratis, sin registro.",
+          "primary": "Crear un plan de movimiento",
+          "secondary": "Ver la investigación"
+        }
+      },
+      "seatedExercises": {
+        "seoTitle": "Ejercicios sentados para el Parkinson: guía para cuidadores | FreeBrain",
+        "seoDescription": "Una rutina de ejercicio sentado y segura para el Parkinson — preparación de la silla, calentamiento, un programa completo sentado y cómo progresar, también para pacientes en silla de ruedas o con movilidad reducida.",
+        "title": "Ejercicios sentados para el Parkinson: guía para cuidadores",
+        "intro": "Los ejercicios sentados son la forma más segura de empezar — sin riesgo de caídas, viables cualquier día y realmente eficaces. Esta guía ofrece a los cuidadores una rutina completa desde un sillón firme y cómo progresar cuando el nivel actual se queda corto.",
+        "sections": {
+          "whySeated": {
+            "heading": "Por qué empezar sentado",
+            "paragraphs": [
+              "Las sesiones de FreeBrain son sentadas por defecto — y con razón. El trabajo sentado elimina por completo el riesgo de caída, funciona incluso en días con muchos síntomas, y entrena la fuerza, la amplitud de movimiento y el control del tronco de los que depende el equilibrio en pie.",
+              "También es el punto de partida honesto: una rutina que alguien puede terminar es una rutina que hará mañana. La consistencia — no la intensidad — es lo que la investigación relaciona con la preservación de la cognición y la movilidad al envejecer."
+            ]
+          },
+          "setup": {
+            "heading": "Prepara primero la silla",
+            "paragraphs": [
+              "Dos minutos de preparación hacen toda la rutina más segura."
+            ],
+            "bullets": [
+              "Un sillón firme con asiento plano y respaldo, sobre una superficie antideslizante — sin ruedas ni cojines que se volquen.",
+              "Pies planos en el suelo, separados al ancho de las caderas — un reposapiés bajo si no llegan.",
+              "Deja un espacio libre del ancho de un brazo a cada lado.",
+              "Agua al alcance; quita todo lo que los codos puedan derribar."
+            ]
+          },
+          "warmup": {
+            "heading": "Calienta cinco minutos",
+            "paragraphs": [
+              "Los músculos calientes se mueven mejor y las articulaciones rígidas quejan menos. Muévete despacio y respira."
+            ],
+            "bullets": [
+              "Respiración profunda: entra por la nariz contando cuatro, sale contando cuatro — cinco veces.",
+              "Círculos de hombros: cinco hacia delante, cinco hacia atrás.",
+              "Giros de cuello: despacio a izquierda y derecha, cinco cada lado — para antes de cualquier dolor.",
+              "Círculos de tobillo: diez en cada dirección por pie."
+            ]
+          },
+          "routine": {
+            "heading": "La rutina sentada",
+            "paragraphs": [
+              "Haz cada movimiento despacio y con control. Apunta a ocho a doce repeticiones — o lo que permita un buen día. Parar en la fatiga forma parte del plan, no es un fracaso."
+            ],
+            "bullets": [
+              "Marcha sentado: levanta una rodilla, luego la otra, como caminando en el sitio — treinta segundos.",
+              "Desplazamientos de peso: traslada el peso de una cadera a la otra, diez veces por lado.",
+              "Rotaciones de tronco: manos en los hombros, gira suavemente a izquierda y derecha — diez veces.",
+              "Talones y puntas: presiona talones diez veces, luego puntas diez veces.",
+              "Apertura de pecho: entrelaza las manos suavemente delante, abre los brazos ampliamente y vuelve — ocho veces.",
+              "Paso final de pie (solo con autorización para estar de pie): levántate con control, pausa, siéntate — cinco veces."
+            ]
+          },
+          "progression": {
+            "heading": "Cómo progresar",
+            "paragraphs": [
+              "Cuando la rutina se sienta estable durante dos semanas, haz una cosa más difícil cada vez: conteos más lentos, menos apoyo de brazos o una o dos repeticiones más.",
+              "El siguiente paso es el trabajo en pie — solo con autorización y bajo supervisión directa — empezando por la rutina de equilibrio de nuestra guía de ejercicios de equilibrio. Ahí se concentra la evidencia de prevención de caídas: el entrenamiento de equilibrio y funcional reduce la tasa de caídas alrededor de una cuarta parte."
+            ]
+          },
+          "makeItStick": {
+            "heading": "Haz que se mantenga",
+            "paragraphs": [
+              "Misma hora, mismo sillón, la mayoría de los días. Diez minutos vencen a una hora una vez por semana.",
+              "La música ayuda más de lo que debería: un pulso claro convierte las repeticiones en una canción, y la señal rítmica está respaldada por la evidencia para el movimiento en el Parkinson. Cuando la rutina se sienta fácil, el planificador de movimiento puede reconstruirla con un nuevo foco."
+            ]
+          }
+        },
+        "faqTitle": "Preguntas frecuentes",
+        "faq": {
+          "wheelchair": {
+            "question": "¿Puede hacer esta rutina alguien en silla de ruedas?",
+            "answer": "Sí — todos los ejercicios salvo el paso final de pie funcionan desde una silla de ruedas o cualquier asiento estable con respaldo. Mantén los reposapiés abajo si los pies no llegan al suelo."
+          },
+          "frequency": {
+            "question": "¿Con qué frecuencia se debe hacer la rutina?",
+            "answer": "La mayoría de los días, unos diez minutos. Poco y seguido vence a largo y ocasional — lo que la investigación relaciona con los beneficios es la consistencia, no la intensidad."
+          },
+          "pain": {
+            "question": "¿Y si un movimiento duele?",
+            "answer": "Un dolor agudo o articular significa parar ese movimiento — el ardor muscular por el esfuerzo está bien, el dolor articular no. Si el dolor se repite, anota qué movimiento lo causa y coméntaselo a su profesional de salud."
+          }
+        },
+        "sourcesTitle": "Fuentes",
+        "cta": {
+          "title": "Dale a la rutina un plan detrás",
+          "description": "El planificador de movimiento crea una receta diaria breve y personalizada a partir de dos preguntas — gratis, sin registro.",
+          "primary": "Crear un plan de movimiento",
+          "secondary": "Ver la investigación"
+        }
+      },
+      "freezingOfGait": {
+        "seoTitle": "Cómo detener la congelación de la marcha en casa con Parkinson | FreeBrain",
+        "seoDescription": "Qué hacer cuando los pies se quedan pegados: las estrategias de señales con más evidencia, un manual paso a paso para cuidadores durante un episodio y una casa preparada para la congelación.",
+        "title": "Cómo detener la congelación de la marcha en casa con Parkinson",
+        "intro": "La congelación de la marcha — los pies que de repente se niegan a moverse — es una de las partes más comunes y más manejables del Parkinson. No es debilidad ni un signo de deterioro: es un problema de señal que el cerebro puede resolver con las señales adecuadas.",
+        "sections": {
+          "whatIsFreezing": {
+            "heading": "Qué es la congelación (y qué no)",
+            "paragraphs": [
+              "La congelación se siente como pies pegados al suelo, normalmente unos segundos. Aparece en puertas, esquinas estrechas, al girar y cuando la medicación está perdiendo efecto. Es una avería en la señal de ritmo del cerebro, no músculos débiles — por eso forzar casi nunca ayuda.",
+              "Nombrarla le quita parte de su poder: casi todo el mundo con Parkinson lo experimenta y existen estrategias probadas para ella."
+            ]
+          },
+          "cueing": {
+            "heading": "La señal vence al esfuerzo",
+            "paragraphs": [
+              "La respuesta con más evidencia ante la congelación es una señal externa — algo fuera del cerebro que sustituya la señal que falta. Un metaanálisis de 18 ensayos aleatorizados encontró que las señales rítmicas aumentan la longitud de zancada y la velocidad de marcha y reducen los episodios de congelación, y la orientación clínica califica las estrategias de señales como recomendación de primer nivel para la congelación de la marcha.",
+              "La señal que funciona es personal: un pulso, un «uno-dos» contado, una voz o una línea en el suelo. Pruébalas en buenos días, para que el hábito esté listo en los malos."
+            ],
+            "bullets": [
+              "Da palmadas o marca un pulso constante — un poco más rápido que su ritmo habitual de marcha.",
+              "Cuenta en voz alta: «uno-dos, uno-dos» con cada paso.",
+              "Pon una cinta adhesiva o una revista en el suelo y pide un gran paso por encima.",
+              "Nombra el destino en voz alta: «puerta, luego silla»."
+            ]
+          },
+          "inTheMoment": {
+            "heading": "Durante un episodio: qué hacer",
+            "paragraphs": [
+              "Para el cuidador que está allí — el instinto de tirar hacia delante lo empeora. Haz esto en su lugar:",
+              "Después sigue adelante. Anotar cuándo y dónde ocurrió le da a su profesional de salud datos reales con los que trabajar."
+            ],
+            "bullets": [
+              "Para. Los dos respirad — la tensión empeora la congelación.",
+              "Espera un momento; la mayoría de los episodios terminan en segundos.",
+              "Ofrece una señal — una cuenta, un toque, una línea para pisar — y espera a que salga el paso.",
+              "Desplaza el peso de lado a lado y da el paso con el pie más firme.",
+              "Si girar es un detonante, haz los giros deliberados: pasos pequeños en un arco amplio, nunca un giro sobre el eje."
+            ]
+          },
+          "environment": {
+            "heading": "Haz que la casa sea amable con la congelación",
+            "paragraphs": [
+              "La mayor parte de la congelación ocurre donde el movimiento debe decidirse rápido. Elimina las decisiones:"
+            ],
+            "bullets": [
+              "Despeja los caminos entre los puntos habituales — cama, baño, cocina, sillón.",
+              "Quita alfombras sueltas y cables; pega sus bordes.",
+              "Mantén los pasillos lo bastante anchos para girar sin girar sobre el eje.",
+              "Alinea la ruta con lugares para sentarse, por si la congelación dura.",
+              "Buena iluminación — las sombras se leen como obstáculos."
+            ]
+          },
+          "timing": {
+            "heading": "Mira el reloj",
+            "paragraphs": [
+              "La congelación se agrupa a menudo cuando la medicación está perdiendo efecto. Lleva una nota simple de la hora del día en que ocurre y lleva el patrón a su médico — el horario de la medicación es su decisión, no la nuestra.",
+              "Si la congelación empeora de repente, o viene acompañada de caídas o desmayos, eso es visita al médico, no un problema de estrategia."
+            ]
+          },
+          "practice": {
+            "heading": "Practica la señal en buenos días",
+            "paragraphs": [
+              "La señal es una habilidad: practicada en buenos momentos, está lista en los difíciles. Una caminata corta diaria o la rutina sentada con música mantienen familiar el ritmo.",
+              "La práctica de movimiento estilo danza también se asocia con menos episodios de congelación en datos combinados de ensayos — otra razón por la que el calentamiento rítmico del planificador vale dos minutos al día."
+            ]
+          }
+        },
+        "faqTitle": "Preguntas frecuentes",
+        "faq": {
+          "cause": {
+            "question": "¿Por qué ocurre la congelación?",
+            "answer": "El Parkinson altera el ritmo interno del cerebro para iniciar el movimiento. Bajo estrés, presión de tiempo o en espacios estrechos, la señal se traboca — los músculos están bien, falta el detonante."
+          },
+          "worse": {
+            "question": "De repente mucho peor — ¿es normal?",
+            "answer": "No. Un aumento repentino de la congelación, especialmente con caídas o desmayos, debe verse con su médico con prontitud. Los patrones graduales ligados al horario de la medicación merecen anotarse y comentarse en la próxima cita."
+          },
+          "bestCue": {
+            "question": "¿Qué señal funciona mejor?",
+            "answer": "La que responda — probada en buenos días. Muchas personas lo hacen mejor con un «uno-dos» contado o una línea en el suelo; otras prefieren música. Cambia una señal cada vez."
+          }
+        },
+        "sourcesTitle": "Fuentes",
+        "cta": {
+          "title": "Pon la señal en un plan",
           "description": "El planificador de movimiento crea una rutina breve y personalizada a partir de dos preguntas — gratis, sin registro.",
           "primary": "Crear un plan de movimiento",
           "secondary": "Ver la investigación"
