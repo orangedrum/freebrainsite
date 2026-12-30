@@ -55,18 +55,24 @@ describe("care home pilot page", () => {
     expect(getMainText()).toMatch(/lifetime discount after completing the full 12-week pilot/i);
     expect(getMainText()).toMatch(/cancel anytime/i);
 
-    // Sign-up form plus two routes to the no-obligation call (hero and signup card).
+    // Sign-up form, the no-obligation call in the signup card, and the
+    // hero's route into /pilot for investors and academic partners.
     expect(
       screen.getByRole("button", { name: /submit pilot signup/i }),
     ).toBeTruthy();
     const callLinks = Array.from(
       document.querySelectorAll<HTMLAnchorElement>("main a"),
     ).filter((link) => link.getAttribute("href") === EXTERNAL_LINKS.calendly);
-    expect(callLinks).toHaveLength(2);
+    expect(callLinks).toHaveLength(1);
     callLinks.forEach((link) => {
       expect(link.getAttribute("target")).toBe("_blank");
       expect(link.textContent).toMatch(/no-obligation call/i);
     });
+    const partnerLinks = Array.from(
+      document.querySelectorAll<HTMLAnchorElement>("main a"),
+    ).filter((link) => link.getAttribute("href") === "/pilot");
+    expect(partnerLinks).toHaveLength(1);
+    expect(partnerLinks[0].textContent).toBe("Information for Investors & Academic Partners");
   });
 
   it("sells the free weekly session without claiming the pilot itself is free", async () => {

@@ -1,11 +1,11 @@
 import { useTranslation } from "react-i18next";
+import { Link } from "react-router-dom";
 import { Button } from "@/components/ui/button";
 import { GridBackground } from "@/components/shared/GridBackground";
 import { Pill } from "@/components/shared/Pill";
-import { EXTERNAL_LINKS } from "@/lib/constants";
 import { scrollToSection } from "@/lib/navigation";
 
-/** Hero — discount-led offer for care homes with sign-up and call actions. */
+/** Hero — discount-led offer for care homes with sign-up and partner-info actions. */
 export const PilotHomesHeroSection = () => {
   const { t } = useTranslation();
 
@@ -49,9 +49,7 @@ export const PilotHomesHeroSection = () => {
             </a>
           </Button>
           <Button asChild size="lg" variant="outline" className="h-12 bg-background/80 px-8">
-            <a href={EXTERNAL_LINKS.calendly} target="_blank" rel="noopener noreferrer">
-              {t("pilotHomes.hero.secondaryCta")}
-            </a>
+            <Link to="/pilot">{t("pilotHomes.hero.secondaryCta")}</Link>
           </Button>
         </div>
       </div>
