@@ -106,12 +106,12 @@ Renders the full `terms/master-terms.md` content from the **`terms` i18n namespa
 - Per-page `react-helmet-async` meta (title/description/canonical/og/twitter) on Index, Team, LisbonPilot, MovementPlanner, Movements, BunnyChallenge; `index.html` carries defaults + `Organization` JSON-LD.
 - JSON-LD: `Organization`+`WebSite` (home), `WebApplication`+`FAQPage` (planner, movements), `WebPage`+`FAQPage` (Lisbon pilot and bunny).
 - `public/robots.txt` → points to `https://www.freethebrains.com/sitemap.xml`; `public/sitemap.xml` lists canonical routes. Hreflang alternates are omitted because language selection currently uses browser/local storage rather than indexable language URLs.
-- Page-specific Helmet metadata is added client-side in this SPA; static social crawlers may only see the generic `index.html` metadata. Prerendering or static generation is a future SEO improvement.
+- **Prerendering (shipped)**: `npm run build` = `vite build` + `scripts/prerender.mjs`, which snapshots every sitemap route in headless Chrome (English forced, cross-origin blocked) and writes per-route `dist/<route>/index.html`. Vercel's filesystem-first rewrites serve these before the SPA fallback, so crawlers/AI agents see real per-page meta, JSON-LD and body text. `ROUTES` in the script must stay in sync with `public/sitemap.xml`.
 - ⚠️ `FaqJsonLd` must render as a **sibling after** the page `<Helmet>` (react-helmet-async forbids custom components inside `<Helmet>`; nesting crashes pages to ErrorBoundary).
 
 ## Config & deploy
 
-- Scripts: `dev` (port **8080**), `build`, `lint`, `test` (vitest run), `preview`.
+- Scripts: `dev` (port **8080**), `build` (vite build + prerender), `lint`, `test` (vitest run), `preview`.
 - Vite: `@leadconnector/vibe-tagger` dev-only; alias `@ → ./src`.
 - Branch flow (user runs all git): **`growthstrat` → `develop` → `stage` → `main`**; Vercel deploys from GitHub.
 - Media/localization constants: `src/lib/constants.ts` (`LOGO_URL`, video sources, 15 conditions, evidence data, neural nodes, social feeds).

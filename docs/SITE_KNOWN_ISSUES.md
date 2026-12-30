@@ -57,8 +57,12 @@
   components inside `<Helmet>`; nesting crashes pages to the ErrorBoundary (fixed once already).
 - Sitemap hreflang alternates are intentionally omitted until each locale has an indexable URL;
   language selection currently uses browser detection/local storage, not a `lang` query parameter.
-- Static social crawlers may only see the shared `index.html` metadata because page-specific
-  Helmet metadata is client-rendered. Prerendering or static generation remains future SEO work.
+- **Prerendering is shipped** — `npm run build` runs `scripts/prerender.mjs`, which snapshots all
+  17 sitemap routes in headless Chrome and writes per-route `dist/<route>/index.html` (root goes to
+  `dist/index.html`). Vercel serves those files before the catch-all SPA rewrite, so crawlers see
+  real per-page meta, JSON-LD and body text instead of the shared shell. The script forces English
+  via `localStorage.i18nextLng` and blocks cross-origin requests for deterministic snapshots.
+  **Keep `ROUTES` in `scripts/prerender.mjs` in sync with `public/sitemap.xml`.**
 - **`space-y-4` specificity trap** — keep top-fold content in its own `space-y-4` div; lower
   sections are siblings outside it with explicit `mt-[50px]` (otherwise the
   `> :not([hidden]) ~ :not([hidden])` selector overrides margins).
