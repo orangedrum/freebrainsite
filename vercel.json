@@ -1,6 +1,6 @@
 {
   "trailingSlash": false,
-  "installCommand": "dnf install -y nspr nss dbus-libs libdrm libxkbcommon mesa-libgbm fontconfig libX11 libxcb libXext libXrender libXfixes libXdamage libXinerama && npm install",
+  "installCommand": "dnf install -y nspr nss dbus-libs libdrm libxkbcommon mesa-libgbm fontconfig libX11 libxcb libXext libXrender libXfixes libXdamage libXinerama && npm install && npx puppeteer browsers install chrome",
   "redirects": [
     { "source": "/index.html", "destination": "/", "permanent": true }
   ],
