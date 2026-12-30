@@ -2,7 +2,6 @@ import { useTranslation } from "react-i18next";
 import { Button } from "@/components/ui/button";
 import { GridBackground } from "@/components/shared/GridBackground";
 import { Pill } from "@/components/shared/Pill";
-import { SectionHeading } from "@/components/shared/SectionHeading";
 import { EXTERNAL_LINKS } from "@/lib/constants";
 import { scrollToSection } from "@/lib/navigation";
 
@@ -24,12 +23,15 @@ export const PilotHomesHeroSection = () => {
         <div className="mb-4 flex justify-center">
           <Pill>{t("pilotHomes.hero.pill")}</Pill>
         </div>
-        <SectionHeading
-          title={t("pilotHomes.hero.title")}
-          subtitle={t("pilotHomes.hero.subtitle")}
-          headingLevel={1}
-          className="!mb-8"
-        />
+        <div className="mb-8 text-center">
+          <h1 className="text-3xl font-bold tracking-tight text-foreground sm:text-4xl md:text-5xl">
+            <span className="text-brand-pink">{t("pilotHomes.hero.titleLead")}</span>{" "}
+            {t("pilotHomes.hero.titleRest")}
+          </h1>
+          <p className="mt-4 block text-lg font-semibold text-muted-foreground sm:text-xl md:text-2xl">
+            {t("pilotHomes.hero.subtitle")}
+          </p>
+        </div>
         <div className="-mt-2 flex flex-wrap items-center justify-center gap-4">
           <Button
             asChild

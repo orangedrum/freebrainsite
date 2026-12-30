@@ -43,10 +43,17 @@ describe("care home pilot page", () => {
     await renderPilotHomes();
 
     expect(screen.getByRole("heading", { level: 1 })).toHaveTextContent(
-      "Bring the FreeBrain pilot to your care home",
+      "FREE Movement Therapy",
+    );
+    // The accent word is its own pink span, exactly like the home hero.
+    expect(document.querySelector("h1 .text-brand-pink")?.textContent).toBe("FREE");
+    expect(screen.getByRole("heading", { level: 1 }).parentElement).toHaveTextContent(
+      "Free in-person movement therapy session for every week your facility participates in the FreeBrain pilot.",
     );
     expect(getMainText()).toMatch(/Deeply discounted/i);
-    expect(getMainText()).toMatch(/Lifetime discounted/i);
+    expect(getMainText()).toMatch(/lifetime discount/i);
+    expect(getMainText()).toMatch(/lifetime discount after completing the full 12-week pilot/i);
+    expect(getMainText()).toMatch(/cancel anytime/i);
 
     // Sign-up form plus two routes to the no-obligation call (hero and signup card).
     expect(
@@ -62,10 +69,13 @@ describe("care home pilot page", () => {
     });
   });
 
-  it("never tells readers the pilot is free", async () => {
+  it("sells the free weekly session without claiming the pilot itself is free", async () => {
     await renderPilotHomes();
 
-    expect(getMainText()).not.toMatch(/\bfree\b/i);
+    // The hook: a free 1-hour in-person session every week.
+    expect(getMainText()).toMatch(/free 1-hour in-person/i);
+    // But the pilot/platform is never billed as free.
+    expect(getMainText()).not.toMatch(/free (pilot|access|platform)\b|pilot is free/i);
   });
 
   it("exposes WebPage and FAQPage JSON-LD with the canonical URL", async () => {

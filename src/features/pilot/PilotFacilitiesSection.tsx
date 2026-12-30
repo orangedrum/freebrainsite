@@ -8,6 +8,7 @@ const BULLET_KEYS = [
   "pilot.facilities.bullet1",
   "pilot.facilities.bullet2",
   "pilot.facilities.bullet3",
+  "pilot.facilities.bullet4",
 ] as const;
 
 /** Audience section — what care facilities contribute and get from the pilot. */

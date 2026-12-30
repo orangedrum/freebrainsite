@@ -600,16 +600,15 @@
     "cta": "Veja-nos no Web Summit"
   },
   "pilotBanner": {
-    "pill": "O Piloto FreeBrain · Medellín",
-    "title": "12 semanas. Instalações reais. Resultados reais.",
-    "description": "O nosso piloto do Q1 2027 em Medellín está abrindo as portas — para fisioterapeutas, lares de cuidado, parceiros acadêmicos e patrocinadores prontos para testar se o FreeBrain ajuda os residentes a se moverem mais e a se sentirem melhor.",
+    "pill": "O Piloto FreeBrain",
+    "subLink": "Informações gerais sobre o piloto",
     "cta": "Explorar o piloto"
   },
   "pilot": {
-    "seoTitle": "O Piloto FreeBrain — Medellín, Q1 2027 | FreeBrain",
-    "seoDescription": "Um piloto de 12 semanas em 1–3 lares de cuidado em Medellín, Colômbia — o que estamos testando, como funciona e como fisioterapeutas, lares de cuidado, parceiros acadêmicos e patrocinadores podem participar.",
+    "seoTitle": "O Piloto FreeBrain — Q1 2027 | FreeBrain",
+    "seoDescription": "Um piloto de 12 semanas em 1–3 lares de cuidado — o que estamos testando, como funciona e como fisioterapeutas, lares de cuidado, parceiros acadêmicos e patrocinadores podem participar.",
     "hero": {
-      "pill": "Q1 2027 · Medellín, Colômbia",
+      "pill": "Q1 2027 · Piloto de 12 semanas",
       "title": "Um piloto que você pode ver por dentro",
       "subtitle": "Doze semanas, um trimestre, um relatório independente — e um lugar para todos que querem moldá-lo: fisioterapeutas, lares de cuidado, parceiros acadêmicos e patrocinadores.",
       "primaryCta": "Participar",
@@ -630,7 +629,7 @@
       "objectiveLabel": "Objetivo",
       "objective": "Testar se o FreeBrain ajuda a equipe de cuidado existente a oferecer movimento de forma consistente e se os residentes se movem mais e se sentem melhor.",
       "whereLabel": "Onde",
-      "where": "Medellín, Colômbia — 1–3 lares de cuidado.",
+      "where": "Na sua comunidade — 1–3 lares de cuidado participam.",
       "whoLabel": "Quem",
       "who": "Pessoas idosas em cuidado residencial e de dia, incluindo pessoas com condições neurológicas.",
       "budgetLabel": "Orçamento",
@@ -685,8 +684,9 @@
       "subtitle": "Sua equipe conduz as sessões. Nós trazemos a plataforma e a estrutura.",
       "body": "Sua equipe existente conduz sessões curtas de movimento guiadas por vídeo, sem carga extra de treinamento. Você recebe acesso com grande desconto, treinamento inicial, um resumo do progresso para seus administradores e acesso com desconto vitalício que continua depois do piloto.",
       "bullet1": "Dedicar tempo da equipe, nomear um líder do lar e executar os processos de consentimento",
-      "bullet2": "Acesso com grande desconto durante o piloto, com resumo do progresso para administradores",
-      "bullet3": "Acesso com desconto vitalício que continua depois do piloto — e você pode sair a qualquer momento",
+      "bullet2": "Relatórios para a direção que mostram a atividade da sua comunidade",
+      "bullet3": "Acesso com desconto vitalício que continua depois do piloto",
+      "bullet4": "Cancele a qualquer momento!",
       "cta": "Saiba mais"
     },
     "academics": {
@@ -728,43 +728,45 @@
     }
   },
   "pilotHomes": {
-    "seoTitle": "Leve o piloto FreeBrain para o seu lar de cuidado | FreeBrain",
-    "seoDescription": "Execute um piloto estruturado de movimento FreeBrain no seu lar de cuidado: acesso com grande desconto, resumo do progresso para administradores e acesso com desconto vitalício depois.",
+    "seoTitle": "Sessões de movimento gratuitas todas as semanas para o seu lar de idosos | FreeBrain",
+    "seoDescription": "Piloto FreeBrain de 12 semanas para lares de cuidado: uma sessão presencial de 1 hora gratuita todas as semanas, acesso à plataforma com grande desconto, relatórios para a direção — e um desconto vitalício para lares que completam as 12 semanas. Cancele a qualquer momento.",
     "hero": {
-      "pill": "Para lares de cuidado e instalações",
-      "title": "Leve o piloto FreeBrain para o seu lar de cuidado",
-      "subtitle": "Acesso com grande desconto para os locais participantes, um resumo do progresso para os seus administradores — e acesso com desconto vitalício que continua muito depois de o piloto terminar.",
-      "primaryCta": "Inscreva o seu lar",
+      "pill": "Piloto de 12 semanas · Sessão semanal grátis",
+      "titleLead": "GRÁTIS",
+      "titleRest": "Terapia de movimento",
+      "subtitle": "Sessão de terapia de movimento presencial gratuita por cada semana em que o seu lar participa no piloto FreeBrain.",
+      "primaryCta": "Reserve a sua sessão semanal grátis",
       "secondaryCta": "Agende uma chamada sem compromisso"
     },
     "intro": {
-      "title": "Movimento que encaixa no dia que já tem",
-      "body": "A sua equipe conduz sessões curtas guiadas por vídeo sem carga extra de treinamento. O FreeBrain traz a plataforma, o treinamento inicial e o acompanhamento — você traz a sala e a rotina. O piloto dura 12 semanas estruturadas e termina com um resumo do progresso para os seus administradores."
+      "title": "O que o seu lar se compromete a fazer",
+      "body": "Doze semanas, um compromisso: todas as semanas um terapeuta do FreeBrain conduz uma sessão presencial de movimento de 1 hora com os seus residentes. A sua equipa pode acrescentar sessões curtas guiadas por vídeo entre visitas através da plataforma, a sua direção recebe um relatório da atividade da comunidade — e quando as 12 semanas terminarem, o seu lar mantém um desconto vitalício."
     },
     "why": {
-      "title": "Por que lares de cuidado se inscrevem",
-      "body": "Idosos no cuidado residencial e de dia se movem menos do que deveriam — e a equipe raramente tem tempo para mais um programa. O FreeBrain foi feito para os minutos que você já tem: sessões curtas, uma opção sentada para todos e uma imagem clara de como estão os residentes."
+      "title": "Porque as direções dizem sim",
+      "body": "Você já viu programas de bem-estar que morrem no primeiro mês. Este se sustenta sozinho: nós trazemos o terapeuta, nada para instalar ou comprar e sem novas contratações — a sua equipa mantém a rotina que já tem. Os residentes ganham movimento estruturado, as famílias têm mais uma razão para visitar, e você tem evidências a mostrar."
     },
     "offer": {
       "title": "O que o seu lar recebe",
-      "offer1": "Acesso com grande desconto ao FreeBrain para os seus residentes e equipe durante todo o piloto",
-      "offer2": "Treinamento inicial para a sua equipe e um resumo do progresso para os seus administradores",
-      "offer3": "Sessões curtas guiadas por vídeo que a sua equipe existente conduz — sem novas contratações nem treinamento complexo",
-      "offer4": "Acesso com desconto vitalício que continua depois do piloto, além de um resumo anônimo dos resultados"
+      "offer1": "Sessão de terapia de movimento presencial grátis de 1 hora para residentes, todas as semanas",
+      "offer2": "Acesso com grande desconto à plataforma do FreeBrain com relatórios para a direção",
+      "offer3": "Sessões guiadas por vídeo conduzidas pela sua equipa — sem contratar nem treino",
+      "offer4": "Desconto vitalício ao completar o piloto completo de 12 semanas",
+      "offer5": "Cancele a qualquer momento — sem penalização"
     },
     "ask": {
       "title": "O que pedimos em troca",
-      "ask1": "Tempo da equipe, um líder designado para o lar e processos de consentimento dos participantes",
-      "ask2": "Uma breve verificação após as primeiras semanas e uma pesquisa curta com a equipe",
-      "ask3": "Formulários de consentimento de cada participante e de qualquer pessoa filmada",
-      "ask4": "Confirmação de que o seguro de responsabilidade civil da sua instituição cobre as atividades nas suas instalações",
-      "ask5": "Opcional: permissão para compartilhar fotos e vídeos (com consentimento) e uma breve recomendação, se ficar satisfeito"
+      "ask1": "Tempo da equipa e um responsável pelo lar",
+      "ask2": "Um breve acompanhamento e uma pesquisa à equipa",
+      "ask3": "Formulários de consentimento dos participantes e de quem aparecer em vídeo",
+      "ask4": "Seguro de responsabilidade que cubra as atividades no lar",
+      "ask5": "Opcional: permissão para fotos e vídeos e uma recomendação"
     },
     "how": {
       "title": "Como funciona",
       "step1": "Agende uma chamada. Revisitamos os seus residentes, espaços e horários — sem compromisso, sem pressão.",
       "step2": "Inscreva-se. Preencha o formulário breve e confirmamos a sua vaga e os próximos passos por e-mail.",
-      "step3": "Execute o piloto. A sua equipe conduz as sessões, nós cuidamos do treinamento inicial e você recebe um resumo do progresso pelo caminho."
+      "step3": "Execute o piloto. Um terapeuta do FreeBrain visita todas as semanas para a sessão de 1 hora, a sua equipa pode conduzir sessões curtas guiadas por vídeo adicionais e a direção recebe relatórios de progresso ao longo do caminho."
     },
     "safety": {
       "title": "Segurança e consentimento",
@@ -773,7 +775,7 @@
     },
     "signup": {
       "title": "Próximo passo",
-      "body": "Preencha este formulário breve para registrar o seu interesse — ou agende uma chamada se preferir conversar primeiro. Enviaremos por e-mail uma cópia da sua inscrição e os próximos passos.",
+      "body": "Preencha este formulário breve para reservar as suas sessões semanais grátis — ou marque uma chamada sem compromisso se preferir conversar primeiro. Enviaremos por e-mail uma cópia da sua submissão e os próximos passos.",
       "callTitle": "Prefere conversar primeiro?",
       "callBody": "Agende uma chamada sem compromisso e veremos como o piloto funcionaria no seu lar de cuidado.",
       "callCta": "Agende uma chamada sem compromisso"
@@ -783,11 +785,11 @@
       "eligibilityQuestion": "Para quem é o piloto?",
       "eligibilityAnswer": "Lares de cuidado e centros de dia que atendem pessoas idosas, incluindo pessoas com condições neurológicas como a doença de Parkinson.",
       "costQuestion": "Quanto custa?",
-      "costAnswer": "Os locais participantes recebem acesso com grande desconto durante o piloto, além de acesso com desconto vitalício que continua depois. Não há obrigação de continuar — você pode sair a qualquer momento.",
+      "costAnswer": "A sessão presencial de 1 hora é gratuita por cada semana que o seu lar participa. O acesso à plataforma durante o piloto tem grande desconto, e os lares que completam as 12 semanas mantêm um desconto vitalício. Cancele a qualquer momento — sem fidelização nem penalização.",
       "treatmentQuestion": "As sessões são tratamento médico?",
       "treatmentAnswer": "Não. São atividades de movimento, não tratamento médico, e não substituem os cuidados de ninguém. A sua equipe continua responsável pela segurança e pelas decisões médicas.",
       "signupQuestion": "Como o meu lar se inscreve?",
-      "signupAnswer": "Preencha o formulário desta página ou agende uma chamada sem compromisso. A FreeBrain enviará por e-mail uma cópia da inscrição e os próximos passos."
+      "signupAnswer": "Preencha o formulário nesta página para reservar as suas sessões semanais grátis, ou marque uma chamada sem compromisso. O FreeBrain enviará por e-mail uma cópia da submissão e os próximos passos."
     }
   },
   "lisbonPilot": {

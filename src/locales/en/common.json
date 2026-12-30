@@ -612,16 +612,15 @@
     }
   },
   "pilotBanner": {
-    "pill": "The FreeBrain Pilot · Medellín",
-    "title": "12 weeks. Real facilities. Real results.",
-    "description": "Our Q1 2027 pilot in Medellín is opening its doors — to physical therapists, care facilities, academic partners and sponsors ready to test whether FreeBrain helps residents move more and feel better.",
+    "pill": "The FreeBrain Pilot",
+    "subLink": "General pilot information",
     "cta": "Explore the pilot"
   },
   "pilot": {
-    "seoTitle": "The FreeBrain Pilot — Medellín, Q1 2027 | FreeBrain",
-    "seoDescription": "A 12-week pilot across 1–3 care facilities in Medellín, Colombia — what we're testing, how it runs, and how physical therapists, care facilities, academic partners and sponsors can take part.",
+    "seoTitle": "The FreeBrain Pilot — Q1 2027 | FreeBrain",
+    "seoDescription": "A 12-week pilot across 1–3 care facilities — what we're testing, how it runs, and how physical therapists, care facilities, academic partners and sponsors can take part.",
     "hero": {
-      "pill": "Q1 2027 · Medellín, Colombia",
+      "pill": "Q1 2027 · 12-Week Pilot",
       "title": "A pilot you can actually see inside",
       "subtitle": "Twelve weeks, one quarter, an independent report — and a place for everyone who wants to shape it: physical therapists, care facilities, academic partners and sponsors.",
       "primaryCta": "Get involved",
@@ -642,7 +641,7 @@
       "objectiveLabel": "Objective",
       "objective": "Test whether FreeBrain helps existing care staff deliver movement consistently, and whether residents move more and feel better.",
       "whereLabel": "Where",
-      "where": "Medellín, Colombia — 1–3 care facilities.",
+      "where": "In your community — 1–3 care facilities take part.",
       "whoLabel": "Who",
       "who": "Older adults in residential and day care, including people living with neurological conditions.",
       "budgetLabel": "Budget",
@@ -697,8 +696,9 @@
       "subtitle": "Your staff deliver the sessions. We bring the platform and the scaffolding.",
       "body": "Your existing staff deliver short, video-guided movement sessions, with no extra training burden. You get deeply discounted access, onboarding, a progress summary for your administrators, and lifetime discounted access that continues after the pilot.",
       "bullet1": "Commit staff time, name a facility lead, and run consent processes",
-      "bullet2": "Deeply discounted access during the pilot, with a progress summary for administrators",
-      "bullet3": "Lifetime discounted access that continues after the pilot — and you can withdraw at any time",
+      "bullet2": "Director reports showing your community's activity",
+      "bullet3": "Lifetime discounted access that continues after the pilot",
+      "bullet4": "Cancel anytime!",
       "cta": "Learn More"
     },
     "academics": {
@@ -740,43 +740,45 @@
     }
   },
   "pilotHomes": {
-    "seoTitle": "Bring the FreeBrain Pilot to Your Care Home | FreeBrain",
-    "seoDescription": "Run a structured FreeBrain movement pilot in your care home: deeply discounted access, a progress summary for administrators and lifetime discounted access afterwards.",
+    "seoTitle": "Free Weekly Movement Sessions for Your Care Home | FreeBrain",
+    "seoDescription": "12-week FreeBrain pilot for care homes: a free 1-hour in-person session every week, deeply discounted platform access, director reports — and a lifetime discount for facilities that complete all 12 weeks. Cancel anytime.",
     "hero": {
-      "pill": "For care homes & facilities",
-      "title": "Bring the FreeBrain pilot to your care home",
-      "subtitle": "Deeply discounted access for pilot sites, a progress summary for your administrators — and lifetime discounted access that keeps going long after the pilot ends.",
-      "primaryCta": "Sign up your care home",
+      "pill": "12-Week Pilot · Free weekly session",
+      "titleLead": "FREE",
+      "titleRest": "Movement Therapy",
+      "subtitle": "Free in-person movement therapy session for every week your facility participates in the FreeBrain pilot.",
+      "primaryCta": "Claim your free weekly session",
       "secondaryCta": "Schedule a no-obligation call"
     },
     "intro": {
-      "title": "Movement that fits the day you already have",
-      "body": "Your staff run short, video-guided movement sessions with no extra training burden. FreeBrain brings the platform, the onboarding and the scaffolding — you bring the room and the routine. The pilot runs for 12 structured weeks and ends with a progress summary for your administrators."
+      "title": "What your facility signs up for",
+      "body": "Twelve weeks, one commitment: every week a FreeBrain therapist runs a 1-hour in-person movement session with your residents. Your staff can add short video-guided sessions between visits through the platform, your directors get a report on how the community is doing — and when week 12 is done, your facility keeps a discount for life."
     },
     "why": {
-      "title": "Why care homes sign up",
-      "body": "Older adults in residential and day care move less than they should — and staff rarely have time for one more programme. FreeBrain is built for the minutes you already have: short sessions, a seated option for everyone, and a clear picture of how residents are doing."
+      "title": "Why directors say yes",
+      "body": "You have seen wellness programmes die after month one. This one runs itself: we bring the therapist, there is nothing to install or buy, and no new hires — your staff keep the routine they already have. Residents get structured movement, families get a reason to visit, and you get the evidence to show for it."
     },
     "offer": {
       "title": "What your care home gets",
-      "offer1": "Deeply discounted FreeBrain access for your residents and staff for the whole pilot",
-      "offer2": "Onboarding for your team and a progress summary for your administrators",
-      "offer3": "Short, video-guided sessions your existing staff deliver — no new hires, no complex training",
-      "offer4": "Lifetime discounted access that continues after the pilot, plus an anonymized summary of results"
+      "offer1": "Free 1-hour in-person movement therapy session for residents, every week",
+      "offer2": "Deeply discounted FreeBrain platform access with director reports",
+      "offer3": "Video-guided sessions your staff deliver — no new hires, no training",
+      "offer4": "Lifetime discount after completing the full 12-week pilot",
+      "offer5": "Cancel anytime — no penalty"
     },
     "ask": {
       "title": "What we ask in return",
-      "ask1": "Staff time, a named facility lead, and consent processes for participants",
-      "ask2": "A short check-in after the first weeks and a brief staff survey",
-      "ask3": "Consent forms from each participant, and from anyone who is filmed",
-      "ask4": "Confirmation that your institution's liability insurance covers activities on your premises",
-      "ask5": "Optional: permission to share photos and video (with consent) and a short recommendation if you're happy"
+      "ask1": "Staff time and a named facility lead",
+      "ask2": "Short check-ins and staff surveys",
+      "ask3": "Consent forms from participants and anyone filmed",
+      "ask4": "Liability insurance covering on-site activities",
+      "ask5": "Optional: photo/video permission and a recommendation"
     },
     "how": {
       "title": "How it works",
       "step1": "Book a call. We walk through your residents, spaces and schedule — no obligation, no pressure.",
       "step2": "Sign up. Complete the short form and we confirm your place and the next steps by email.",
-      "step3": "Run the pilot. Your staff deliver the sessions, we handle onboarding, and you get a progress summary along the way."
+      "step3": "Run the pilot. A FreeBrain therapist visits every week for the 1-hour session, your staff can deliver extra video-guided sessions, and directors get progress reports along the way."
     },
     "safety": {
       "title": "Safety and consent",
@@ -785,7 +787,7 @@
     },
     "signup": {
       "title": "Next step",
-      "body": "Complete this short form to register your interest — or book a no-obligation call if you'd rather talk it through first. We'll email you a copy of your submission and the next steps.",
+      "body": "Complete this short form to claim your free weekly sessions — or book a no-obligation call if you'd rather talk it through first. We'll email you a copy of your submission and the next steps.",
       "callTitle": "Prefer to talk first?",
       "callBody": "Book a no-obligation call and we'll walk through how the pilot would run in your care home.",
       "callCta": "Schedule a no-obligation call"
@@ -795,11 +797,11 @@
       "eligibilityQuestion": "Who is the pilot for?",
       "eligibilityAnswer": "Care homes and day-care facilities serving older adults, including people living with neurological conditions such as Parkinson's disease.",
       "costQuestion": "What does it cost?",
-      "costAnswer": "Pilot sites get deeply discounted access during the pilot, plus lifetime discounted access that continues afterwards. There is no obligation to continue — you can withdraw at any time.",
+      "costAnswer": "The 1-hour in-person session is free for every week your facility participates. Platform access during the pilot is deeply discounted, and facilities that complete the full 12 weeks keep a discount for life. Cancel anytime — no lock-in, no penalty.",
       "treatmentQuestion": "Are the sessions medical treatment?",
       "treatmentAnswer": "No. They are movement activities, not medical treatment, and they do not replace anyone's care. Your staff remain responsible for safety and medical decisions.",
       "signupQuestion": "How does my care home sign up?",
-      "signupAnswer": "Complete the form on this page or book a no-obligation call. FreeBrain will email a copy of the submission and the next steps."
+      "signupAnswer": "Complete the form on this page to claim your free weekly sessions, or book a no-obligation call. FreeBrain will email a copy of the submission and the next steps."
     }
   },
   "lisbonPilot": {

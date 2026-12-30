@@ -1,6 +1,6 @@
 import { useTranslation } from "react-i18next";
 
-const OFFER_KEYS = ["offer1", "offer2", "offer3", "offer4"] as const;
+const OFFER_KEYS = ["offer1", "offer2", "offer3", "offer4", "offer5"] as const;
 const ASK_KEYS = ["ask1", "ask2", "ask3", "ask4", "ask5"] as const;
 
 /** Deal sheet — what the care home gets from the pilot, and what we ask in return. */
