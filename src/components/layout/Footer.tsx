@@ -153,6 +153,22 @@ export const Footer = () => {
                 {t("header.sampleExercises")}
               </Link>
             </li>
+            <li>
+              <Link
+                to="/learn"
+                className="text-muted-foreground hover:text-foreground transition-colors"
+              >
+                {t("footer.links.learn")}
+              </Link>
+            </li>
+            <li>
+              <Link
+                to="/evidence"
+                className="text-muted-foreground hover:text-foreground transition-colors"
+              >
+                {t("footer.links.evidence")}
+              </Link>
+            </li>
             <li className="flex items-center gap-2 text-muted-foreground">
               {t("footer.podcast")}
               <span className="rounded-full border border-brand-accent bg-foreground/10 px-2 py-0.5 text-[10px] font-medium text-foreground">

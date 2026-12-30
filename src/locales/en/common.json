@@ -928,7 +928,54 @@
       "3": "NeuLife Rehab",
       "4": "NCBI",
       "5": "Cleveland Clinic"
-    }
+    },
+    "seoTitle": "The Evidence Behind Movement Therapy | FreeBrain",
+    "seoDescription": "Every movement therapy claim on FreeBrain, linked to peer-reviewed research: dance and Parkinson's, balance exercise and falls, rhythmic cueing, and exercise and the aging brain.",
+    "hero": {
+      "pill": "Evidence & Sources",
+      "title": "What the research actually shows",
+      "description": "Movement therapy makes strong claims. Here is ours — each one linked to the study behind it, so you can check for yourself."
+    },
+    "claimsTitle": "The claims, and their sources",
+    "claims": {
+      "dance": {
+        "claim": "Dance improves balance and motor scores in Parkinson's.",
+        "summary": "Two meta-analyses — a 2014 review of randomized trials and a 2026 synthesis of 30 trials with 887 participants — found dance practice improved balance and motor scores, with about 92% adherence and no serious adverse events reported."
+      },
+      "balance": {
+        "claim": "Regular balance exercise cuts falls by about a quarter.",
+        "summary": "A Cochrane review of 108 trials — high-certainty evidence — found exercise reduces the rate of falls by 23%, and balance and functional exercises specifically reduce it by 24%."
+      },
+      "cueing": {
+        "claim": "Rhythmic cues improve walking and reduce freezing.",
+        "summary": "A meta-analysis of 18 randomized trials with 774 people found rhythmic auditory stimulation increased stride length and gait speed and reduced freezing episodes; clinical guidance rates cueing strategies as a top recommendation for freezing of gait."
+      },
+      "brain": {
+        "claim": "Exercise supports cognition as we age.",
+        "summary": "A meta-analysis of 39 trials found physical exercise improved cognitive function in adults over 50 regardless of baseline status — with benefits that fade when training stops, which is why consistency matters more than intensity."
+      }
+    },
+    "faqTitle": "Questions about the evidence",
+    "faq": {
+      "advice": {
+        "question": "Is this medical advice?",
+        "answer": "No. FreeBrain is not a licensed healthcare provider: this page summarizes published research for general information. Nothing here is medical advice, diagnosis, or treatment — talk to your doctor or physiotherapist before starting anything new."
+      },
+      "selection": {
+        "question": "How are the sources chosen?",
+        "answer": "We prioritize systematic reviews and meta-analyses — studies that pool many trials — and link each claim directly to its source so you can read it yourself. Where the evidence is mixed, we say so."
+      },
+      "promises": {
+        "question": "Does FreeBrain promise these results?",
+        "answer": "No. Our terms state that the site and program are provided \"as is\", with no promise of clinical outcomes. This research is about movement interventions in general — individual results may differ."
+      },
+      "tools": {
+        "question": "Can I try the tools myself?",
+        "answer": "Yes. The movement planner builds a short personalized routine in two questions, and the movements library shows each exercise on video. Both are free to use."
+      }
+    },
+    "sourcesTitle": "All sources",
+    "viewPage": "Explore all the evidence"
   },
   "socialFeeds": {
     "title": "Follow Us",
@@ -956,7 +1003,9 @@
     "links": {
       "home": "Home",
       "lisbonPilot": "Lisbon Pilot",
-      "terms": "Terms & Services"
+      "terms": "Terms & Services",
+      "learn": "Learn",
+      "evidence": "Evidence"
     },
     "resources": "Resources",
     "podcast": "Podcast",
@@ -1007,5 +1056,215 @@
     "title": "404",
     "message": "Oops! Page not found",
     "returnHome": "Return to Home"
+  },
+  "learn": {
+    "seoTitle": "Parkinson's Exercise Guides for Caregivers | FreeBrain Learn",
+    "seoDescription": "Free, research-backed guides for caregivers: how to help a parent with Parkinson's exercise safely, and safe balance exercises to do at home. Every claim linked to its source.",
+    "hero": {
+      "pill": "FreeBrain Learn",
+      "title": "Research-backed guides for safer movement at home",
+      "description": "Practical, plain-language guides for caregivers — written around the evidence, with every claim linked to the study behind it."
+    },
+    "guidesTitle": "Guides",
+    "cards": {
+      "safelyExercise": {
+        "title": "How to Help a Parent with Parkinson's Exercise Safely",
+        "description": "Clearance, medication timing, seated-first routines, and the stop signs every caregiver should know — before the first session.",
+        "cta": "Read the guide"
+      },
+      "balanceExercises": {
+        "title": "Safe Balance Exercises for Parkinson's at Home",
+        "description": "A room setup checklist and a short seated-to-standing routine — backed by Cochrane evidence on falls prevention.",
+        "cta": "Read the guide"
+      }
+    },
+    "articles": {
+      "safelyExercise": {
+        "seoTitle": "How to Help a Parent with Parkinson's Exercise Safely | FreeBrain",
+        "seoDescription": "A caregiver's guide to safe exercise with Parkinson's: medical clearance, medication timing, seated-first routines, stop signs, and rhythm cues that help freezing of gait.",
+        "title": "How to Help a Parent with Parkinson's Exercise Safely",
+        "intro": "Movement is one of the most powerful things a family can do for a parent with Parkinson's — and the safest way to start is slowly, with clearance and a few ground rules. This guide walks you through it, step by step.",
+        "sections": {
+          "clearance": {
+            "heading": "Start with clearance, not with exercises",
+            "paragraphs": [
+              "Before any new routine, get medical clearance from your parent's doctor or physiotherapist — especially if they have balance problems, freezing of gait, osteoporosis, or a heart condition. Clearance is not a formality: it tells you which movements are safe and which to avoid.",
+              "Ask two specific questions: \"Is standing exercise cleared?\" and \"Which movements should we avoid?\" The answers decide whether your sessions stay seated or include supervised standing."
+            ]
+          },
+          "timing": {
+            "heading": "Work with the medication cycle",
+            "paragraphs": [
+              "Parkinson's medication works in cycles. Movement is usually easiest during \"ON\" periods — when the medication is working and tremor and stiffness are lightest. Schedule exercise then, not as the next dose wears off.",
+              "If freezing or stiffness suddenly worsens, pause and resume when they are fresh rather than pushing through. A short session on a good day beats a long session on a bad one."
+            ]
+          },
+          "seatedFirst": {
+            "heading": "Seated by default, standing only with supervision",
+            "paragraphs": [
+              "FreeBrain sessions are seated by default for exactly this reason. Standing or walking segments happen only for people who have been cleared, and only under direct supervision. Follow the same rule at home."
+            ],
+            "bullets": [
+              "Use a sturdy chair with a back, on a non-slip surface — never a chair with wheels.",
+              "Keep water within reach and the phone nearby.",
+              "Clear the floor: no loose rugs, cords, or socks on smooth floors.",
+              "Stay within arm's reach of a counter, rail, or another person during standing work."
+            ]
+          },
+          "warningSigns": {
+            "heading": "Know the stop signs",
+            "paragraphs": [
+              "Physical activity carries real risks, including falls. Stopping early is not quitting — it is the plan working.",
+              "If any of these appear, stop the session. If symptoms persist or feel serious, contact a doctor."
+            ],
+            "bullets": [
+              "Chest pain or pressure",
+              "Dizziness or light-headedness",
+              "Unusual shortness of breath",
+              "New or sharp pain in joints, back, or limbs",
+              "A loss of balance they cannot recover from"
+            ]
+          },
+          "rhythm": {
+            "heading": "Use rhythm instead of force",
+            "paragraphs": [
+              "Repeating \"walk!\" or \"stand up!\" rarely works when the brain is searching for the movement. Rhythmic cues — a steady beat, clapping, or music they love — improve walking speed and stride length and reduce freezing episodes in people with Parkinson's.",
+              "Try it: put on a song with a clear beat, clap two counts, then ask for two steps. When the beat leads, the body often follows."
+            ]
+          },
+          "routine": {
+            "heading": "Make it small and daily",
+            "paragraphs": [
+              "Ten minutes a day, most days, works better than an hour once a week. Consistency — not intensity — is what research links to preserved cognition and mobility as people age.",
+              "FreeBrain's movement planner turns two questions — mobility and movement focus — into a short personalized routine, and the movements library shows each exercise on video."
+            ]
+          }
+        },
+        "faqTitle": "Common questions",
+        "faq": {
+          "clearance": {
+            "question": "Can my parent exercise without seeing a doctor first?",
+            "answer": "Not with a new routine. FreeBrain is not a healthcare provider, and responsibility for clearance and supervision rests with you or their clinician. Start with clearance — it usually takes one conversation."
+          },
+          "frequency": {
+            "question": "How often should they exercise?",
+            "answer": "Short and frequent wins: about ten minutes on most days. Programs that challenge balance regularly, usually several times a week, are the ones research links to fewer falls."
+          },
+          "freezing": {
+            "question": "What do we do if they freeze mid-walk?",
+            "answer": "Don't rush them or pull them forward. Cue a rhythm instead — tap a beat, count \"one-two\", or ask them to step over a line on the floor. Cueing strategies have the strongest evidence for freezing of gait."
+          }
+        },
+        "sourcesTitle": "Sources",
+        "cta": {
+          "title": "Build their routine in two questions",
+          "description": "The movement planner turns mobility and movement focus into a short personalized plan — free, no signup.",
+          "primary": "Build a movement plan",
+          "secondary": "See the research"
+        }
+      },
+      "balanceExercises": {
+        "seoTitle": "Safe Balance Exercises for Parkinson's at Home | FreeBrain",
+        "seoDescription": "A safe home setup and a short seated-to-standing balance routine for Parkinson's, backed by Cochrane evidence: exercise cuts the rate of falls by about 23%.",
+        "title": "Safe Balance Exercises for Parkinson's at Home",
+        "intro": "Balance is one of the first skills Parkinson's erodes — and one of the best protected by training. This guide gives you a safe room setup and a short routine you can do at home, seated first and standing only when cleared.",
+        "sections": {
+          "whyBalance": {
+            "heading": "Why balance training comes first",
+            "paragraphs": [
+              "Falls are one of the biggest risks in Parkinson's — and exercise is the most reliable way to reduce them. A Cochrane review of 108 trials found exercise cuts the rate of falls by 23%, with balance and functional exercises specifically cutting it by 24% — high-certainty evidence.",
+              "The effects compound: programs with more total hours of challenging balance work showed the largest reductions in falls."
+            ]
+          },
+          "setup": {
+            "heading": "Set the room up before you start",
+            "paragraphs": [
+              "Standing exercises are only for people cleared for standing work and under direct supervision — the same rule FreeBrain sessions follow."
+            ],
+            "bullets": [
+              "A sturdy chair with a back, placed against a wall.",
+              "A clear, non-slip floor — remove loose rugs, and no socks on smooth surfaces.",
+              "Sturdy, closed-back shoes with good grip.",
+              "Support at arm's reach: a kitchen counter, grab rail, or another person.",
+              "Phone within reach, and a partner nearby if fall risk is high."
+            ]
+          },
+          "seatedExercises": {
+            "heading": "Seated exercises — everyone can do these",
+            "paragraphs": [
+              "Move slowly and breathe. The goal is control, not speed."
+            ],
+            "bullets": [
+              "Weight shifts: sit tall, shift weight slowly from one hip to the other, ten times each side.",
+              "Heel raises: press both heels into the floor, hold five seconds, relax — ten times.",
+              "Ankle circles: lift one foot slightly, circle the ankle ten times each direction.",
+              "Trunk rotations: hands on shoulders, twist gently left and right, ten times."
+            ]
+          },
+          "standingExercises": {
+            "heading": "Standing exercises — only when cleared",
+            "paragraphs": [
+              "Stay within arm's reach of support the whole time, and stop the set if balance wobbles more than usual."
+            ],
+            "bullets": [
+              "Sit-to-stand: from the chair, stand with control, pause, sit back down — five to ten times.",
+              "Weight shifts standing: holding support, shift weight side to side, then forward and back.",
+              "Heel-to-toe stance: holding support, place one foot directly in front of the other, hold five seconds, switch.",
+              "Marching in place: holding support, lift knees slowly, ten per side."
+            ]
+          },
+          "dose": {
+            "heading": "How often — and how hard",
+            "paragraphs": [
+              "Effective programs are regular — often two to three sessions a week or more — and get gradually harder: less hand support, slower movements, or a narrower stance. Progress only when the current level feels steady for two weeks.",
+              "Challenge without fear: the balance exercises that reduced falls were the ones that gently challenged stability, always with support ready."
+            ]
+          },
+          "stopSigns": {
+            "heading": "When to stop",
+            "paragraphs": [
+              "Falls are a real risk of any balance work. Stop, note what happened, and review it with their clinician before the next session."
+            ],
+            "bullets": [
+              "Chest pain, dizziness, or unusual shortness of breath",
+              "New pain in joints or back",
+              "Repeated loss of balance within a single session",
+              "Unusual fatigue that does not clear with rest"
+            ]
+          }
+        },
+        "faqTitle": "Common questions",
+        "faq": {
+          "falls": {
+            "question": "Is balance training safe if they have already fallen?",
+            "answer": "Often yes — but start with clearance and supervision. A history of falls is exactly why clinicians prescribe it. Begin seated, progress to standing only when cleared, and keep support within reach."
+          },
+          "tooHard": {
+            "question": "How do I know if it is too hard?",
+            "answer": "Steady at the current level for two weeks is the green light to progress. If they cannot finish a set without wobbling, holding their breath, or gripping support white-knuckled, step back an easier level."
+          },
+          "equipment": {
+            "question": "Do we need any equipment?",
+            "answer": "No — a sturdy chair and a clear floor are enough for the whole routine. A resistance band and a music or metronome app are optional extras."
+          }
+        },
+        "sourcesTitle": "Sources",
+        "cta": {
+          "title": "Turn this into a daily plan",
+          "description": "The movement planner builds a short personalized routine from two questions — free, no signup.",
+          "primary": "Build a movement plan",
+          "secondary": "See the research"
+        }
+      }
+    },
+    "shared": {
+      "backToLearn": "All guides",
+      "viewEvidence": "See the research behind these guides"
+    }
+  },
+  "healthDisclaimer": {
+    "title": "Not medical advice",
+    "body": "FreeBrain is not a licensed healthcare provider. This page is general information about movement and wellness — not medical advice, diagnosis, or treatment — and it never replaces care from your doctor or physiotherapist. Deciding to participate, supervising activity, and obtaining medical clearance stay with the responsible parent, guardian, or institution.",
+    "link": "Read our terms"
   }
 }

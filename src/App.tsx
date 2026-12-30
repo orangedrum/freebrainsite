@@ -19,6 +19,9 @@ const News = lazy(() => import("./pages/News"));
 const MovementPlanner = lazy(() => import("./pages/MovementPlanner"));
 const Movements = lazy(() => import("./pages/Movements"));
 const BunnyChallenge = lazy(() => import("./pages/BunnyChallenge"));
+const Learn = lazy(() => import("./pages/Learn"));
+const LearnGuide = lazy(() => import("./pages/LearnGuide"));
+const Evidence = lazy(() => import("./pages/Evidence"));
 const Terms = lazy(() => import("./pages/Terms"));
 const NotFound = lazy(() => import("./pages/NotFound"));
 
@@ -54,6 +57,9 @@ const App = () => (
             <Route path="/movement-planner" element={<MovementPlanner />} />
             <Route path="/movements" element={<Movements />} />
             <Route path="/bunny-challenge" element={<BunnyChallenge />} />
+            <Route path="/learn" element={<Learn />} />
+            <Route path="/learn/:slug" element={<LearnGuide />} />
+            <Route path="/evidence" element={<Evidence />} />
             <Route path="/terms" element={<Terms />} />
             <Route path="/terms-and-privacy" element={<Navigate to="/terms" replace />} />
             {/* ADD ALL CUSTOM ROUTES ABOVE THE CATCH-ALL "*" ROUTE */}

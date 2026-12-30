@@ -15,8 +15,12 @@ We do not provide medical diagnosis or treatment. Always consult a qualified cli
 - [Team](https://www.freethebrains.com/team): Founders, advisors and partners behind FreeBrain.
 - [News](https://www.freethebrains.com/news): Announcements and press — partnerships with Santa Casa da Misericórdia de Lisboa and Centro de Fisioterapia de Lisboa, plus FreeBrain's Web Summit Lisbon appearance.
 - [Pilot](https://www.freethebrains.com/pilot): The Q1 2027 FreeBrain pilot — mandate, plan, and how physical therapists, care facilities, academic partners and sponsors take part.
-- [Care Home Pilot](https://www.freethebrains.com/pilot-homes): Bring the FreeBrain movement pilot to your care home — deeply discounted access during the pilot, a progress summary for administrators, and lifetime discounted access afterwards; sign up or book a no-obligation call.
+- [Care Home Pilot](https://www.freethebrains.com/pilot-homes): Bring the FreeBrain movement pilot to your care home — a free weekly 1-hour in-person movement therapy session for residents during the 12-week pilot, plus a lifetime discount once the pilot is completed; sign up or book a no-obligation call.
 - [About](https://www.freethebrains.com/about): Jean's story — from a Focal Dystonia diagnosis to movement therapy for neurological conditions — with answers on how to keep a parent with Parkinson's active at home, exercise as medicine, and why movement rewires the brain.
+- [Learn](https://www.freethebrains.com/learn): Research-backed caregiver guides — helping a parent with Parkinson's exercise safely, and safe balance exercises at home, each claim linked to its source.
+- [Safe Exercise Guide](https://www.freethebrains.com/learn/help-a-parent-exercise-safely): How to help a parent with Parkinson's exercise safely at home — medical clearance, medication timing, seated-first routines and the stop signs.
+- [Balance Exercises Guide](https://www.freethebrains.com/learn/safe-balance-exercises-at-home): Safe balance exercises for Parkinson's at home — room setup, a seated-to-standing routine, backed by Cochrane falls-prevention evidence.
+- [Evidence & Sources](https://www.freethebrains.com/evidence): Every FreeBrain movement-therapy claim linked to peer-reviewed research — dance, balance exercise, rhythmic cueing and exercise and the aging brain.
 - [Terms & Services](https://www.freethebrains.com/terms): Terms of service, privacy and medical disclaimer.
 
 ## Optional

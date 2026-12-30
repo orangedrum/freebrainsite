@@ -916,7 +916,54 @@
       "3": "NeuLife Rehab",
       "4": "NCBI",
       "5": "Clínica Cleveland"
-    }
+    },
+    "seoTitle": "A evidência por trás da terapia de movimento | FreeBrain",
+    "seoDescription": "Cada afirmação sobre terapia de movimento no FreeBrain, ligada a investigação revista por pares: dança e Parkinson, exercício de equilíbrio e quedas, sinais rítmicos e exercício e o cérebro envelhecido.",
+    "hero": {
+      "pill": "Evidência e fontes",
+      "title": "O que a investigação realmente mostra",
+      "description": "A terapia de movimento faz afirmações fortes. Aqui está a nossa — cada uma ligada ao estudo que a sustenta, para que possa verificar por si mesmo."
+    },
+    "claimsTitle": "As afirmações e as suas fontes",
+    "claims": {
+      "dance": {
+        "claim": "A dança melhora o equilíbrio e as pontuações motoras no Parkinson.",
+        "summary": "Duas meta-análises — uma revisão de ensaios aleatórios de 2014 e uma síntese de 2026 de 30 ensaios com 887 participantes — constataram que a prática de dança melhorou o equilíbrio e as pontuações motoras, com adesão de cerca de 92% e sem eventos adversos graves."
+      },
+      "balance": {
+        "claim": "O exercício regular de equilíbrio reduz as quedas em cerca de um quarto.",
+        "summary": "Uma revisão Cochrane de 108 ensaios — evidência de alta certeza — constatou que o exercício reduz a taxa de quedas em 23%, e os exercícios de equilíbrio e funcionais especificamente em 24%."
+      },
+      "cueing": {
+        "claim": "Os sinais rítmicos melhoram a marcha e reduzem a congelação.",
+        "summary": "Uma meta-análise de 18 ensaios aleatórios com 774 pessoas constatou que a estimulação auditiva rítmica aumentou o comprimento do passo e a velocidade da marcha e reduziu episódios de congelação; a orientação clínica classifica as estratégias de sinalização como recomendação de primeira linha para a congelação da marcha."
+      },
+      "brain": {
+        "claim": "O exercício sustenta a cognição à medida que envelhecemos.",
+        "summary": "Uma meta-análise de 39 ensaios constatou que o exercício físico melhorou a função cognitiva em adultos com mais de 50 anos independentemente do estado inicial — com benefícios que desvanecem quando o treino pára, razão pela qual a consistência importa mais do que a intensidade."
+      }
+    },
+    "faqTitle": "Perguntas sobre a evidência",
+    "faq": {
+      "advice": {
+        "question": "Isto é aconselhamento médico?",
+        "answer": "Não. O FreeBrain não é um prestador de cuidados de saúde licenciado: esta página resume investigação publicada para informação geral. Nada aqui é aconselhamento médico, diagnóstico nem tratamento — fale com o seu médico ou fisioterapeuta antes de começar qualquer coisa nova."
+      },
+      "selection": {
+        "question": "Como são escolhidas as fontes?",
+        "answer": "Priorizamos revisões sistemáticas e meta-análises — estudos que reúnem muitos ensaios — e ligamos cada afirmação diretamente à sua fonte para que possa ler por si mesmo. Quando a evidência é mista, dizemo-lo."
+      },
+      "promises": {
+        "question": "O FreeBrain promete estes resultados?",
+        "answer": "Não. Os nossos termos indicam que o site e o programa são fornecidos «como estão», sem promessa de resultados clínicos. Esta investigação trata de intervenções de movimento em geral — os resultados individuais podem variar."
+      },
+      "tools": {
+        "question": "Posso experimentar as ferramentas?",
+        "answer": "Sim. O planeador de movimento cria uma rotina breve e personalizada em duas perguntas, e a biblioteca de movimentos mostra cada exercício em vídeo. Ambos são de uso gratuito."
+      }
+    },
+    "sourcesTitle": "Todas as fontes",
+    "viewPage": "Explorar toda a evidência"
   },
   "socialFeeds": {
     "title": "Siga-nos",
@@ -944,7 +991,9 @@
     "links": {
       "home": "Início",
       "lisbonPilot": "Piloto de Lisboa",
-      "terms": "Termos e Serviços"
+      "terms": "Termos e Serviços",
+      "learn": "Aprender",
+      "evidence": "Evidência"
     },
     "resources": "Recursos",
     "podcast": "Podcast",
@@ -1007,5 +1056,215 @@
       "body1": "O FreeBrain foi convidado para a Web Summit Lisboa como startup alpha — levando a terapia de movimento para condições neurológicas a uma das maiores conferências de tecnologia do mundo.",
       "body2": "Na bancada, a equipe fez demonstrações ao vivo do planeador de movimento e do desafio Bunny do FreeBrain."
     }
+  },
+  "learn": {
+    "seoTitle": "Guias de exercícios para cuidadores de Parkinson | FreeBrain Learn",
+    "seoDescription": "Guias gratuitos e baseados em evidências para cuidadores: como ajudar um pai com Parkinson a fazer exercício com segurança e exercícios de equilíbrio seguros em casa. Cada afirmação tem ligação à sua fonte.",
+    "hero": {
+      "pill": "FreeBrain Learn",
+      "title": "Guias respaldados por evidências para mais segurança em casa",
+      "description": "Guias práticos e em linguagem simples para cuidadores — escritos a partir da evidência, com cada afirmação ligada ao estudo que a sustenta."
+    },
+    "guidesTitle": "Guias",
+    "cards": {
+      "safelyExercise": {
+        "title": "Como ajudar um pai com Parkinson a fazer exercício com segurança",
+        "description": "Autorização médica, horário da medicação, rotinas sentado primeiro e os sinais de paragem que todo cuidador deve conhecer — antes da primeira sessão.",
+        "cta": "Ler o guia"
+      },
+      "balanceExercises": {
+        "title": "Exercícios de equilíbrio seguros para Parkinson em casa",
+        "description": "Uma lista de preparação da sala e uma breve rotina de sentado para em pé — respaldada pela evidência Cochrane sobre prevenção de quedas.",
+        "cta": "Ler o guia"
+      }
+    },
+    "articles": {
+      "safelyExercise": {
+        "seoTitle": "Como ajudar um pai com Parkinson a fazer exercício com segurança | FreeBrain",
+        "seoDescription": "Guia para cuidadores sobre exercício seguro com Parkinson: autorização médica, horário da medicação, rotinas sentado primeiro, sinais de paragem e ritmos que ajudam na congelação da marcha.",
+        "title": "Como ajudar um pai com Parkinson a fazer exercício com segurança",
+        "intro": "Mover-se é uma das coisas mais poderosas que uma família pode fazer por um pai com Parkinson — e a forma mais segura de começar é devagar, com autorização e algumas regras. Este guia acompanha-o passo a passo.",
+        "sections": {
+          "clearance": {
+            "heading": "Comece pela autorização, não pelos exercícios",
+            "paragraphs": [
+              "Antes de qualquer rotina nova, obtenha a autorização médica do médico ou fisioterapeuta do seu pai — especialmente se houver problemas de equilíbrio, congelação da marcha, osteoporose ou uma condição cardíaca. A autorização não é formalismo: diz-lhe quais movimentos são seguros e quais a evitar.",
+              "Faça duas perguntas concretas: «O exercício em pé está autorizado?» e «Quais movimentos devemos evitar?». As respostas decidem se as sessões ficam sentadas ou incluem pé supervisionado."
+            ]
+          },
+          "timing": {
+            "heading": "Trabalhe com o ciclo da medicação",
+            "paragraphs": [
+              "A medicação do Parkinson atua em ciclos. O movimento costuma ser mais fácil durante os períodos «ON» — quando a medicação faz efeito e o tremor e a rigidez estão mais leves. Programe o exercício então, não quando a próxima dose estiver a perder efeito.",
+              "Se a congelação ou a rigidez piorarem de repente, faça uma pausa e retome quando a pessoa estiver descansada em vez de forçar. Uma sessão curta num bom dia vale mais que uma longa num mau dia."
+            ]
+          },
+          "seatedFirst": {
+            "heading": "Sentado por omissão, em pé só com supervisão",
+            "paragraphs": [
+              "As sessões do FreeBrain são sentadas por omissão precisamente por este motivo. Trechos em pé ou de marcha ocorrem apenas para pessoas autorizadas e apenas sob supervisão direta. Siga a mesma regra em casa."
+            ],
+            "bullets": [
+              "Use uma cadeira firme com encosto, sobre uma superfície antideslizante — nunca uma cadeira com rodas.",
+              "Mantenha água ao alcance e o telefone por perto.",
+              "Desobstrua o chão: sem tapetes soltos, cabos nem meias em superfícies lisas.",
+              "Fique ao alcance do braço de uma bancada, barra ou outra pessoa durante o trabalho em pé."
+            ]
+          },
+          "warningSigns": {
+            "heading": "Conheça os sinais de paragem",
+            "paragraphs": [
+              "A atividade física traz riscos reais, incluindo quedas. Parar a tempo não é desistir — é o plano a funcionar.",
+              "Se aparecer algum destes sinais, pare a sessão. Se os sintomas persistirem ou parecerem graves, contacte um médico."
+            ],
+            "bullets": [
+              "Dor ou pressão no peito",
+              "Tonturas ou sensação de desmaio",
+              "Falta de ar incomum",
+              "Dor nova ou aguda em articulações, costas ou membros",
+              "Uma perda de equilíbrio da qual não consiga recuperar"
+            ]
+          },
+          "rhythm": {
+            "heading": "Use o ritmo em vez da força",
+            "paragraphs": [
+              "Repetir «anda!» ou «levanta-te!» raramente funciona quando o cérebro procura o movimento. Os sinais rítmicos — um compasso firme, palmas ou a música de que eles gostam — melhoram a velocidade e o comprimento do passo e reduzem episódios de congelação em pessoas com Parkinson.",
+              "Experimente: ponha uma música com um compasso claro, conte dois tempos e peça dois passos. Quando o ritmo lidera, o corpo costuma seguir."
+            ]
+          },
+          "routine": {
+            "heading": "Faça-o curto e diário",
+            "paragraphs": [
+              "Dez minutos na maioria dos dias funciona melhor que uma hora uma vez por semana. A consistência — não a intensidade — é o que a investigação liga à preservação da cognição e da mobilidade com o envelhecimento.",
+              "O planeador de movimento do FreeBrain transforma duas perguntas — mobilidade e foco de movimento — numa rotina breve e personalizada, e a biblioteca de movimentos mostra cada exercício em vídeo."
+            ]
+          }
+        },
+        "faqTitle": "Perguntas frequentes",
+        "faq": {
+          "clearance": {
+            "question": "O meu pai pode fazer exercício sem primeiro ver um médico?",
+            "answer": "Não com uma rotina nova. O FreeBrain não é um prestador de cuidados de saúde, e a responsabilidade pela autorização e supervisão cabe a consigo ou à sua equipa clínica. Comece pela autorização — normalmente basta uma conversa."
+          },
+          "frequency": {
+            "question": "Com que frequência devem fazer exercício?",
+            "answer": "Ganha o curto e frequente: cerca de dez minutos na maioria dos dias. Os programas que desafiam o equilíbrio regularmente, geralmente várias vezes por semana, são os que a investigação associa a menos quedas."
+          },
+          "freezing": {
+            "question": "O que fazemos se ele congelar a meio da marcha?",
+            "answer": "Não apresse nem puxe para a frente. Ditue um ritmo em vez disso: bata um compasso, conte «um-dois» ou peça que passe por cima de uma linha no chão. As estratégias de sinalização têm a evidência mais forte para a congelação da marcha."
+          }
+        },
+        "sourcesTitle": "Fontes",
+        "cta": {
+          "title": "Crie a rotina dele em duas perguntas",
+          "description": "O planeador de movimento transforma mobilidade e foco de movimento num plano breve e personalizado — grátis, sem registo.",
+          "primary": "Criar um plano de movimento",
+          "secondary": "Ver a investigação"
+        }
+      },
+      "balanceExercises": {
+        "seoTitle": "Exercícios de equilíbrio seguros para Parkinson em casa | FreeBrain",
+        "seoDescription": "Uma preparação segura da casa e uma breve rotina de equilíbrio de sentado para em pé no Parkinson, respaldada pela evidência Cochrane: o exercício reduz a taxa de quedas em cerca de 23%.",
+        "title": "Exercícios de equilíbrio seguros para Parkinson em casa",
+        "intro": "O equilíbrio é uma das primeiras habilidades que o Parkinson erosiona — e uma das melhor protegidas pelo treino. Este guia dá-lhe uma preparação segura da sala e uma breve rotina para fazer em casa, primeiro sentado e em pé só quando autorizado.",
+        "sections": {
+          "whyBalance": {
+            "heading": "Porque o equilíbrio vem primeiro",
+            "paragraphs": [
+              "As quedas são um dos maiores riscos do Parkinson — e o exercício é a forma mais fiável de as reduzir. Uma revisão Cochrane de 108 ensaios constatou que o exercício reduz a taxa de quedas em 23%, e os exercícios de equilíbrio e funcionais especificamente em 24% — evidência de alta certeza.",
+              "Os efeitos acumulam-se: os programas com mais horas totais de trabalho de equilíbrio desafiante mostraram as maiores reduções de quedas."
+            ]
+          },
+          "setup": {
+            "heading": "Prepare a sala antes de começar",
+            "paragraphs": [
+              "Os exercícios em pé são apenas para pessoas autorizadas para trabalho em pé e sob supervisão direta — a mesma regra que seguem as sessões do FreeBrain."
+            ],
+            "bullets": [
+              "Uma cadeira firme com encosto, apoiada numa parede.",
+              "Um chão desobstruído e antideslizante — remova tapetes soltos e nada de meias em superfícies lisas.",
+              "Sapatos firmes e fechados com boa aderência.",
+              "Apoio ao alcance do braço: uma bancada de cozinha, uma barra de apoio ou outra pessoa.",
+              "Telemóvel ao alcance e um acompanhante por perto se o risco de queda for alto."
+            ]
+          },
+          "seatedExercises": {
+            "heading": "Exercícios sentado — todos podem fazer",
+            "paragraphs": [
+              "Mova-se devagar e respire. O objetivo é o controlo, não a velocidade."
+            ],
+            "bullets": [
+              "Deslocamentos de peso: sente-se direito, desloque o peso devagar de uma anca para a outra, dez vezes de cada lado.",
+              "Elevações de calcanhares: pressione ambos os calcanhares no chão, mantenha cinco segundos, relaxe — dez vezes.",
+              "Círculos de tornozelo: levante ligeiramente um pé, rode o tornozelo dez vezes em cada direção.",
+              "Rotações do tronco: mãos nos ombros, gire suavemente para a esquerda e direita, dez vezes."
+            ]
+          },
+          "standingExercises": {
+            "heading": "Exercícios em pé — só com autorização",
+            "paragraphs": [
+              "Mantenha-se ao alcance do apoio durante todo o tempo e pare a série se o equilíbrio oscilar mais do que o habitual."
+            ],
+            "bullets": [
+              "Sentar e levantar: da cadeira, levante-se com controlo, pause, sente-se de novo — cinco a dez vezes.",
+              "Deslocamentos de peso em pé: agarrado, desloque o peso de lado a lado e depois para a frente e para trás.",
+              "Postura calcanhar-ponta: agarrado, coloque um pé diretamente à frente do outro, mantenha cinco segundos, troque.",
+              "Marcha no sítio: agarrado, levante os joelhos devagar, dez de cada lado."
+            ]
+          },
+          "dose": {
+            "heading": "Com que frequência — e com que intensidade",
+            "paragraphs": [
+              "Os programas eficazes são regulares — geralmente duas a três sessões por semana ou mais — e tornam-se gradualmente mais difíceis: menos apoio das mãos, movimentos mais lentos ou uma base mais estreita. Progrida apenas quando o nível atual se sentir estável durante duas semanas.",
+              "Desafie sem receio: os exercícios de equilíbrio que reduziram as quedas foram os que desafiavam suavemente a estabilidade, sempre com o apoio preparado."
+            ]
+          },
+          "stopSigns": {
+            "heading": "Quando parar",
+            "paragraphs": [
+              "As quedas são um risco real em qualquer trabalho de equilíbrio. Pare, anote o que aconteceu e reveja com a equipa clínica antes da próxima sessão."
+            ],
+            "bullets": [
+              "Dor no peito, tonturas ou falta de ar incomum",
+              "Dor nova em articulações ou costas",
+              "Perdas repetidas de equilíbrio numa única sessão",
+              "Fadiga incomum que não cede com o descanso"
+            ]
+          }
+        },
+        "faqTitle": "Perguntas frequentes",
+        "faq": {
+          "falls": {
+            "question": "O treino de equilíbrio é seguro se já houve quedas?",
+            "answer": "Muitas vezes sim — mas comece com autorização e supervisão. Um histórico de quedas é exatamente porquê os clínicos o prescrevem. Comece sentado, passe a pé só quando autorizado e mantenha o apoio ao alcance."
+          },
+          "tooHard": {
+            "question": "Como sei se é demasiado difícil?",
+            "answer": "Estável no nível atual durante duas semanas é a luz verde para progredir. Se não conseguir terminar uma série sem oscilar, prender a respiração ou agarrar o apoio com os nós dos dedos brancos, regresse a um nível mais fácil."
+          },
+          "equipment": {
+            "question": "Precisamos de algum material?",
+            "answer": "Não — uma cadeira firme e um chão desobstruído chegam para a rotina inteira. Uma banda de resistência e uma aplicação de música ou metrónomo são extras opcionais."
+          }
+        },
+        "sourcesTitle": "Fontes",
+        "cta": {
+          "title": "Transforme isto num plano diário",
+          "description": "O planeador de movimento cria uma rotina breve e personalizada a partir de duas perguntas — grátis, sem registo.",
+          "primary": "Criar um plano de movimento",
+          "secondary": "Ver a investigação"
+        }
+      }
+    },
+    "shared": {
+      "backToLearn": "Todos os guias",
+      "viewEvidence": "Ver a investigação atrás destes guias"
+    }
+  },
+  "healthDisclaimer": {
+    "title": "Não é aconselhamento médico",
+    "body": "O FreeBrain não é um prestador de cuidados de saúde licenciado. Esta página é informação geral sobre movimento e bem-estar — não é aconselhamento médico, diagnóstico nem tratamento — e nunca substitui os cuidados do seu médico ou fisioterapeuta. A decisão de participar, a supervisão da atividade e a obtenção da autorização médica continuam a ser da responsabilidade do pai, tutor ou instituição competente.",
+    "link": "Ler os nossos termos"
   }
 }

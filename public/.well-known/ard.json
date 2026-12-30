@@ -13,7 +13,13 @@
       "type": "text/html",
       "url": "https://www.freethebrains.com/movement-planner",
       "description": "Free personalized movement planner for neurological conditions. Choose a condition and mobility level to generate a guided 10-minute movement plan with safety tiers and research citations.",
-      "tags": ["movement-therapy", "parkinsons", "multiple-sclerosis", "stroke-recovery", "exercise"],
+      "tags": [
+        "movement-therapy",
+        "parkinsons",
+        "multiple-sclerosis",
+        "stroke-recovery",
+        "exercise"
+      ],
       "representativeQueries": [
         "build a movement plan for Parkinson's disease",
         "free exercise planner for multiple sclerosis fatigue",
@@ -31,7 +37,12 @@
       "type": "text/html",
       "url": "https://www.freethebrains.com/movements",
       "description": "Searchable library of guided movements with demonstration videos, filters for mobility level and session length, and safety tier labels.",
-      "tags": ["movement-library", "exercise-videos", "rehabilitation", "physiotherapy"],
+      "tags": [
+        "movement-library",
+        "exercise-videos",
+        "rehabilitation",
+        "physiotherapy"
+      ],
       "representativeQueries": [
         "show seated exercises for limited mobility",
         "find a 5 minute balance exercise video",
@@ -49,7 +60,12 @@
       "type": "text/html",
       "url": "https://www.freethebrains.com/bunny-challenge",
       "description": "Camera-based movement game that turns hand and arm exercises into a short daily challenge for people with neurological conditions. Includes shareable results.",
-      "tags": ["movement-game", "gamification", "hand-exercises", "daily-challenge"],
+      "tags": [
+        "movement-game",
+        "gamification",
+        "hand-exercises",
+        "daily-challenge"
+      ],
       "representativeQueries": [
         "play a movement game for hand exercises",
         "gamified arm exercise challenge for Parkinson's"
@@ -66,7 +82,12 @@
       "type": "text/html",
       "url": "https://www.freethebrains.com/lisbon-pilot",
       "description": "Information of a movement therapy research pilot in Lisbon: who can take part, what sessions involve, and how to register interest.",
-      "tags": ["research-pilot", "clinical-study", "lisbon", "movement-therapy"],
+      "tags": [
+        "research-pilot",
+        "clinical-study",
+        "lisbon",
+        "movement-therapy"
+      ],
       "representativeQueries": [
         "join a movement therapy study in Lisbon",
         "clinical pilot for Parkinson's exercise in Portugal"
@@ -83,7 +104,12 @@
       "type": "text/html",
       "url": "https://www.freethebrains.com/pilot",
       "description": "The FreeBrain Q1 2027 pilot across 1–3 care facilities: mandate, plan, and how physical therapists, care facilities, academic partners and sponsors take part.",
-      "tags": ["research-pilot", "movement-therapy", "care-facilities", "sponsorship"],
+      "tags": [
+        "research-pilot",
+        "movement-therapy",
+        "care-facilities",
+        "sponsorship"
+      ],
       "representativeQueries": [
         "join a movement therapy pilot for my care facility",
         "sponsor a neurological care pilot",
@@ -100,14 +126,20 @@
       "displayName": "FreeBrain Care Home Pilot",
       "type": "text/html",
       "url": "https://www.freethebrains.com/pilot-homes",
-      "description": "A generic FreeBrain movement pilot for care homes: deeply discounted access during the pilot, a progress summary for administrators, lifetime discounted access afterwards, and a sign-up form or no-obligation call.",
-      "tags": ["research-pilot", "movement-therapy", "care-homes", "senior-care", "discount-offer"],
+      "description": "A generic FreeBrain movement pilot for care homes: a free weekly 1-hour in-person movement therapy session for residents during the 12-week pilot, a lifetime discount once the pilot is completed, and a sign-up form or no-obligation call.",
+      "tags": [
+        "research-pilot",
+        "movement-therapy",
+        "care-homes",
+        "senior-care",
+        "discount-offer"
+      ],
       "representativeQueries": [
         "join a movement pilot for my care home",
         "discounted movement therapy for nursing home residents",
         "pilot program for elderly care facilities"
       ],
-      "updatedAt": "2026-12-22T00:00:00Z",
+      "updatedAt": "2026-12-30T00:00:00Z",
       "metadata": {
         "language": "en",
         "schemaOrgType": "WebPage"
@@ -119,7 +151,12 @@
       "type": "text/html",
       "url": "https://www.freethebrains.com/news",
       "description": "Announcements and press from FreeBrain: clinical partnerships, community programs and conference appearances.",
-      "tags": ["news", "announcements", "press", "partnerships"],
+      "tags": [
+        "news",
+        "announcements",
+        "press",
+        "partnerships"
+      ],
       "representativeQueries": [
         "FreeBrain announcements and partnerships",
         "FreeBrain press and news"
@@ -128,6 +165,97 @@
       "metadata": {
         "language": "en",
         "schemaOrgType": "CollectionPage"
+      }
+    },
+    {
+      "identifier": "urn:air:freethebrains.com:web:learn",
+      "displayName": "FreeBrain Learn",
+      "type": "text/html",
+      "url": "https://www.freethebrains.com/learn",
+      "description": "Hub of research-backed caregiver guides for safer movement at home: helping a parent with Parkinson's exercise safely and safe balance exercises, each claim linked to its published source.",
+      "tags": [
+        "caregiver-guides",
+        "parkinsons",
+        "exercise-safety",
+        "balance",
+        "educational-content"
+      ],
+      "representativeQueries": [
+        "safe exercises for a parent with Parkinson's",
+        "caregiver guide to exercise with Parkinson's",
+        "balance exercises for Parkinson's at home"
+      ],
+      "updatedAt": "2026-12-30T00:00:00Z",
+      "metadata": {
+        "language": "en",
+        "schemaOrgType": "CollectionPage"
+      }
+    },
+    {
+      "identifier": "urn:air:freethebrains.com:web:learn-help-a-parent-exercise-safely",
+      "displayName": "How to Help a Parent with Parkinson's Exercise Safely",
+      "type": "text/html",
+      "url": "https://www.freethebrains.com/learn/help-a-parent-exercise-safely",
+      "description": "Caregiver guide: medical clearance, medication timing, seated-first routines, stop signs and rhythm cues — how to help a parent with Parkinson's exercise safely at home.",
+      "tags": [
+        "parkinsons",
+        "exercise-safety",
+        "caregiver-guide",
+        "freezing-of-gait"
+      ],
+      "representativeQueries": [
+        "how to help a parent with Parkinson's exercise safely",
+        "is it safe for a Parkinson's patient to exercise at home"
+      ],
+      "updatedAt": "2026-12-30T00:00:00Z",
+      "metadata": {
+        "language": "en",
+        "schemaOrgType": "Article"
+      }
+    },
+    {
+      "identifier": "urn:air:freethebrains.com:web:learn-safe-balance-exercises-at-home",
+      "displayName": "Safe Balance Exercises for Parkinson's at Home",
+      "type": "text/html",
+      "url": "https://www.freethebrains.com/learn/safe-balance-exercises-at-home",
+      "description": "Caregiver guide: room setup and a short seated-to-standing balance routine for Parkinson's, backed by Cochrane evidence that exercise reduces falls by about 23%.",
+      "tags": [
+        "parkinsons",
+        "balance-exercises",
+        "falls-prevention",
+        "caregiver-guide"
+      ],
+      "representativeQueries": [
+        "safe balance exercises for Parkinson's at home",
+        "how to prevent falls in Parkinson's at home"
+      ],
+      "updatedAt": "2026-12-30T00:00:00Z",
+      "metadata": {
+        "language": "en",
+        "schemaOrgType": "Article"
+      }
+    },
+    {
+      "identifier": "urn:air:freethebrains.com:web:evidence",
+      "displayName": "FreeBrain Evidence & Sources",
+      "type": "text/html",
+      "url": "https://www.freethebrains.com/evidence",
+      "description": "Every FreeBrain movement-therapy claim linked to peer-reviewed research: dance and Parkinson's, balance exercise and falls, rhythmic cueing and gait, exercise and cognition — with an FAQ on how sources are chosen.",
+      "tags": [
+        "research-evidence",
+        "citations",
+        "movement-therapy",
+        "systematic-reviews"
+      ],
+      "representativeQueries": [
+        "evidence for movement therapy in Parkinson's",
+        "research behind dance for Parkinson's",
+        "does exercise prevent falls in older adults"
+      ],
+      "updatedAt": "2026-12-30T00:00:00Z",
+      "metadata": {
+        "language": "en",
+        "schemaOrgType": "FAQPage"
       }
     }
   ]

@@ -97,9 +97,43 @@ Chest-Opening Stretch. Do this daily and you should see significant results.' CT
 
 ## Current status
 
-- Branch: `growthstrat` (vite/tsc errors being fixed for the two new pages were surfaced; build passes via vite).
-- Not yet shipped to production.
-- Following this: ship `growthstrat` → `develop` → `stage` → `main`.
+- Shipped: `growthstrat` → `develop` (v1 planner, movement library, pre-flight safety
+  check, and conversion flow are live in production).
+- Sitemap covers all indexable routes; llms.txt + ARD catalog published (AEO layer v1).
+- Pending: the Learn section / evidence layer plan block below has not been started.
+
+---
+
+## Plan block — Learn hub & evidence layer (resources/evidence)
+
+> Added 2026-12-30. Addresses the documented gap: "no resources/evidence layer".
+> Dependency order follows the Future phases list above (Learn section → expert hub).
+
+**Status (2026-12-30): items 1–2 and 4–5 shipped; item 3 partially shipped (first two
+Bucket A guides live, guides 3–4 pending).** All gates green: tsc, lint (3 pre-existing
+warnings), 91/91 tests, build.
+
+**Why:** the site has tools (planner, movements) and conversion pages, but nothing
+designed to be *read, cited, or linked* — the layer that earns organic rankings and
+AI-engine citations. Bucket A keywords (home safety & exercise modification) have no
+content surface to win them.
+
+1. **`/evidence` — evidence & sources page.** ✅ Every movement-therapy claim the site
+   makes, backed by citable research (dance for Parkinson's, balance/falls, rhythmic
+   cueing, exercise & cognition) in `src/lib/researchSources.ts`. FAQPage JSON-LD +
+   health disclaimer aligned with `terms/master-terms.md` §3.
+2. **`/learn` — hub page** ✅ listing guides, Bucket A first (the doc's declared
+   #1 focus): "help a parent with Parkinson's exercise safely", "safe balance
+   exercises at home".
+3. **Guide pages** under `/learn/…` — ⏳ first two live (data-driven single renderer
+   `LearnGuideArticle` + `learnGuides.ts`); remaining Bucket A guides:
+   "seated exercises caregiver guide", "freezing of gait at home".
+4. **Internal links** ✅ — footer resources column (Learn, Evidence), home Evidence
+   section → `/evidence`, guides → planner + `/evidence`, hub → `/evidence`.
+5. **Sitemap/llms.txt/ARD additions** ✅ for every new URL.
+
+**Out of scope for this block:** Buckets B/C condition pages, expert hub,
+per-locale content URLs.
 
 ---
 

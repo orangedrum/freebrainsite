@@ -1,3 +1,4 @@
+import { Link } from "react-router-dom";
 import { useTranslation } from "react-i18next";
 import { NeuralPathways } from "./NeuralPathways";
 
@@ -18,6 +19,14 @@ export const SupportingEvidenceSection = () => {
             </p>
           </div>
           <NeuralPathways />
+          <div className="mt-4 text-center">
+            <Link
+              to="/evidence"
+              className="text-sm font-medium text-primary underline underline-offset-4 hover:text-primary/80"
+            >
+              {t("evidence.viewPage")}
+            </Link>
+          </div>
         </div>
       </div>
     </section>

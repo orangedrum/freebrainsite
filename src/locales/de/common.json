@@ -914,7 +914,54 @@
       "3": "NeuLife Rehab",
       "4": "NCBI",
       "5": "Cleveland Clinic"
-    }
+    },
+    "seoTitle": "Die Evidenz hinter Bewegungstherapie | FreeBrain",
+    "seoDescription": "Jede Aussage zur Bewegungstherapie bei FreeBrain, verlinkt mit peer-reviewter Forschung: Tanz und Parkinson, Gleichgewichtsübung und Stürze, rhythmische Impulse sowie Übungen und das alternde Gehirn.",
+    "hero": {
+      "pill": "Evidenz & Quellen",
+      "title": "Was die Forschung tatsächlich zeigt",
+      "description": "Bewegungstherapie macht starke Behauptungen. Hier ist unsere — jede verlinkt mit der Studie dahinter, damit Sie selbst nachprüfen können."
+    },
+    "claimsTitle": "Die Behauptungen und ihre Quellen",
+    "claims": {
+      "dance": {
+        "claim": "Tanz verbessert Gleichgewicht und Motorikwerte bei Parkinson.",
+        "summary": "Zwei Metaanalysen — eine Überprüfung randomisierter Studien von 2014 und eine Synthese von 2026 mit 30 Studien und 887 Teilnehmenden — fanden, dass Tanzpraxis Gleichgewicht und Motorikwerte verbesserte, mit etwa 92% Adhärenz und ohne schwerwiegende unerwünschte Ereignisse."
+      },
+      "balance": {
+        "claim": "Regelmäßige Gleichgewichtsübung senkt Stürze um etwa ein Viertel.",
+        "summary": "Eine Cochrane-Übersichtsarbeit über 108 Studien — Evidenz hoher Sicherheit — fand, dass Üben die Sturzrate um 23% senkt, wobei Gleichgewichts- und Funktionsübungen sie speziell um 24% senken."
+      },
+      "cueing": {
+        "claim": "Rhythmische Impulse verbessern das Gehen und reduzieren Freezing.",
+        "summary": "Eine Metaanalyse von 18 randomisierten Studien mit 774 Menschen fand, dass rhythmische akustische Stimulation Schrittlänge und Gehgeschwindigkeit erhöhte und Freezing-Episoden reduzierte; klinische Leitlinien bewerten Impulsstrategien als Top-Empfehlung bei Freezing."
+      },
+      "brain": {
+        "claim": "Üben unterstützt die Kognition mit dem Alter.",
+        "summary": "Eine Metaanalyse von 39 Studien fand, dass körperliches Üben die kognitive Funktion bei Erwachsenen über 50 unabhängig vom Ausgangszustand verbesserte — mit Effekten, die nachlassendem Training verblassen, weshalb Konstanz mehr zählt als Intensität."
+      }
+    },
+    "faqTitle": "Fragen zur Evidenz",
+    "faq": {
+      "advice": {
+        "question": "Ist das medizinische Beratung?",
+        "answer": "Nein. FreeBrain ist kein lizenzierter Gesundheitsdienstleister: Diese Seite fasst veröffentlichte Forschung zu allgemeinen Zwecken zusammen. Nichts hier ist medizinische Beratung, Diagnose oder Behandlung — sprechen Sie vor dem Start von etwas Neuem mit Ihrem Arzt oder Physiotherapeuten."
+      },
+      "selection": {
+        "question": "Wie werden die Quellen ausgewählt?",
+        "answer": "Wir priorisieren systematische Übersichtsarbeiten und Metaanalysen — Studien, die viele Einzelstudien bündeln — und verlinken jede Behauptung direkt mit ihrer Quelle, damit Sie selbst nachlesen können. Wo die Evidenz gemischt ist, sagen wir das auch."
+      },
+      "promises": {
+        "question": "Verspricht FreeBrain diese Ergebnisse?",
+        "answer": "Nein. Unsere Bedingungen besagen, dass Website und Programm „wie besehen“ bereitgestellt werden, ohne Versprechen klinischer Ergebnisse. Diese Forschung behandelt Bewegungsinterventionen allgemein — individuelle Ergebnisse können abweichen."
+      },
+      "tools": {
+        "question": "Kann ich die Tools selbst ausprobieren?",
+        "answer": "Ja. Der Bewegungsplaner erstellt in zwei Fragen eine kurze personalisierte Routine, und die Bewegungsbibliothek zeigt jede Übung als Video. Beides ist kostenlos."
+      }
+    },
+    "sourcesTitle": "Alle Quellen",
+    "viewPage": "Alle Evidenz ansehen"
   },
   "socialFeeds": {
     "title": "Folge uns",
@@ -942,7 +989,9 @@
     "links": {
       "home": "Start",
       "lisbonPilot": "Lissabon-Pilot",
-      "terms": "Nutzungsbedingungen"
+      "terms": "Nutzungsbedingungen",
+      "learn": "Lernen",
+      "evidence": "Evidenz"
     },
     "resources": "Ressourcen",
     "podcast": "Podcast",
@@ -1005,5 +1054,215 @@
       "body1": "FreeBrain wurde als Alpha-Startup zum Web Summit Lissabon eingeladen — und bringt Bewegungstherapie für neurologische Erkrankungen auf eine der größten Technologiekonferenzen der Welt.",
       "body2": "Am Stand zeigte das Team Live-Demos des FreeBrain-Bewegungsplans und der Bunny Challenge."
     }
+  },
+  "learn": {
+    "seoTitle": "Übungsleitfäden für Parkinson-Pflegekräfte | FreeBrain Learn",
+    "seoDescription": "Kostenlose, wissenschaftlich fundierte Leitfäden für Pflegekräfte: Eltern mit Parkinson sicher beim Üben helfen und sichere Balancenübungen zu Hause. Jede Aussage ist mit ihrer Quelle verlinkt.",
+    "hero": {
+      "pill": "FreeBrain Learn",
+      "title": "Wissenschaftlich fundierte Leitfäden für sichereres Bewegen zu Hause",
+      "description": "Praxisnahe Leitfäden in einfacher Sprache für Pflegekräfte — geschrieben auf Basis der Evidenz, mit jedem Beleg mit dem Studienlink dahinter."
+    },
+    "guidesTitle": "Leitfäden",
+    "cards": {
+      "safelyExercise": {
+        "title": "Eltern mit Parkinson sicher beim Üben helfen",
+        "description": "Freigabe, Medikamentenzyklus, Übungen im Sitzen zuerst und die Warnsignale, die jede Pflegekraft kennen sollte — vor der ersten Einheit.",
+        "cta": "Leitfaden lesen"
+      },
+      "balanceExercises": {
+        "title": "Sichere Balancenübungen für Parkinson zu Hause",
+        "description": "Eine Checkliste für den Raum und eine kurze Routine vom Sitzen zum Stehen — gestützt auf Cochrane-Evidenz zur Sturzprävention.",
+        "cta": "Leitfaden lesen"
+      }
+    },
+    "articles": {
+      "safelyExercise": {
+        "seoTitle": "Eltern mit Parkinson sicher beim Üben helfen | FreeBrain",
+        "seoDescription": "Leitfaden für Pflegekräfte: sicheres Üben bei Parkinson — medizinische Freigabe, Medikamentenzyklus, Übungen im Sitzen zuerst, Warnsignale und Rhythmusimpulse bei Freezing.",
+        "title": "Eltern mit Parkinson sicher beim Üben helfen",
+        "intro": "Bewegung ist eines der wirkungsvollsten Dinge, die eine Familie für einen Elternteil mit Parkinson tun kann — und der sicherste Einstieg ist langsam, mit Freigabe und ein paar Grundregeln. Dieser Leitfaden führt Sie Schritt für Schritt durch alles.",
+        "sections": {
+          "clearance": {
+            "heading": "Zuerst die Freigabe, nicht die Übungen",
+            "paragraphs": [
+              "Vor jeder neuen Routine holen Sie die medizinische Freigabe beim Arzt oder Physiotherapeuten Ihres Elternteils ein — besonders bei Gleichgewichtsproblemen, Freezing, Osteoporose oder einer Herzerkrankung. Die Freigabe ist keine Formalität: Sie sagt Ihnen, welche Bewegungen sicher sind und welche zu vermeiden sind.",
+              "Stellen Sie zwei konkrete Fragen: „Ist Üben im Stehen freigegeben?“ und „Welche Bewegungen sollten wir vermeiden?“ Die Antworten entscheiden, ob die Einheiten im Sitzen bleiben oder betreutes Stehen beinhalten."
+            ]
+          },
+          "timing": {
+            "heading": "Mit dem Medikamentenzyklus arbeiten",
+            "paragraphs": [
+              "Parkinson-Medikamente wirken in Zyklen. Bewegung fällt meist in den „ON“-Phasen am leichtesten — wenn das Medikament wirkt und Zittern und Steifigkeit am schwächsten sind. Planen Sie das Üben dann ein, nicht wenn die nächste Dosis nachlässt.",
+              "Wenn Freezing oder Steifigkeit plötzlich stärker werden, machen Sie eine Pause und setzen Sie fort, wenn die Person ausgeruht ist, statt durchzuziehen. Eine kurze Einheit an einem guten Tag schlägt eine lange an einem schlechten."
+            ]
+          },
+          "seatedFirst": {
+            "heading": "Standardmäßig im Sitzen, im Stehen nur unter Aufsicht",
+            "paragraphs": [
+              "FreeBrain-Einheiten laufen aus genau diesem Grund standardmäßig im Sitzen. Steh- oder Gehabschnitte gibt es nur für freigegebene Personen und nur unter direkter Aufsicht. Befolgen Sie dieselbe Regel zu Hause."
+            ],
+            "bullets": [
+              "Ein stabiler Stuhl mit Rückenlehne auf rutschfester Unterfläche — niemals ein Stuhl mit Rollen.",
+              "Wasser in Reichweite und das Telefon in der Nähe halten.",
+              "Den Boden frei machen: keine lose Teppiche, Kabel oder Socken auf glatten Böden.",
+              "Während der Arbeit im Stehen in Armlänge an einer Arbeitsfläche, Stange oder einer anderen Person bleiben."
+            ]
+          },
+          "warningSigns": {
+            "heading": "Die Stopp-Signale kennen",
+            "paragraphs": [
+              "Körperliche Aktivität birgt echte Risiken, einschließlich Stürze. Das frühe Beenden ist kein Aufgeben — es ist der Plan, der funktioniert.",
+              "Wenn eines dieser Signale auftritt, beenden Sie die Einheit. Wenn die Symptome anhalten oder ernst wirken, kontaktieren Sie einen Arzt."
+            ],
+            "bullets": [
+              "Brustschmerzen oder Engegefühl",
+              "Schwindel oder Benommenheit",
+              "Ungewöhnliche Atemnot",
+              "Neuer oder stechender Schmerz in Gelenken, Rücken oder Gliedmaßen",
+              "Ein Gleichgewichtsverlust, aus dem sich die Person nicht mehr fangen kann"
+            ]
+          },
+          "rhythm": {
+            "heading": "Rhythmus statt Kraft einsetzen",
+            "paragraphs": [
+              "„Geh!“ oder „Steh auf!“ zu wiederholen funktioniert selten, wenn das Gehirn nach der Bewegung sucht. Rhythmische Impulse — ein gleichmäßiger Beat, Klatschen oder ihre Lieblingsmusik — verbessern Gehgeschwindigkeit und Schrittlänge und reduzieren Freezing-Episoden bei Parkinson.",
+              "Probieren Sie es: Legen Sie einen Song mit klarem Beat auf, klatschen Sie zwei Zählzeiten und bitten Sie um zwei Schritte. Wenn der Rhythmus vorgibt, folgt der Körper oft."
+            ]
+          },
+          "routine": {
+            "heading": "Klein und täglich halten",
+            "paragraphs": [
+              "Zehn Minuten an den meisten Tagen wirken besser als eine Stunde einmal pro Woche. Konstanz — nicht Intensität — ist es, was Studien mit erhaltener Kognition und Mobilität im Alter verbinden.",
+              "FreeBrains Bewegungsplaner macht aus zwei Fragen — Mobilität und Bewegungsfokus — eine kurze personalisierte Routine, und die Bewegungsbibliothek zeigt jede Übung als Video."
+            ]
+          }
+        },
+        "faqTitle": "Häufige Fragen",
+        "faq": {
+          "clearance": {
+            "question": "Kann mein Elternteil üben, ohne vorher einen Arzt zu sehen?",
+            "answer": "Nicht mit einer neuen Routine. FreeBrain ist kein Gesundheitsdienstleister, und die Verantwortung für Freigabe und Aufsicht liegt bei Ihnen oder beim behandelnden Team. Beginnen Sie mit der Freigabe — meist genügt ein Gespräch."
+          },
+          "frequency": {
+            "question": "Wie oft sollten sie üben?",
+            "answer": "Kurz und häufig gewinnt: etwa zehn Minuten an den meisten Tagen. Programme, die das Gleichgewicht regelmäßig fordern — meist mehrmals pro Woche —, sind es, die Studien mit weniger Stürzen in Verbindung bringen."
+          },
+          "freezing": {
+            "question": "Was tun, wenn sie mitten im Gehen einfrieren?",
+            "answer": "Nicht hetzen und nicht nach vorne ziehen. Geben Sie stattdessen einen Rhythmus vor: einen Beat tippen, „eins-zwei“ zählen oder um eine Linie am Boden bitten. Impulsstrategien haben die stärkste Evidenz bei Freezing."
+          }
+        },
+        "sourcesTitle": "Quellen",
+        "cta": {
+          "title": "Ihre Routine in zwei Fragen erstellen",
+          "description": "Der Bewegungsplaner macht aus Mobilität und Bewegungsfokus einen kurzen personalisierten Plan — kostenlos, ohne Anmeldung.",
+          "primary": "Bewegungsplan erstellen",
+          "secondary": "Die Forschung ansehen"
+        }
+      },
+      "balanceExercises": {
+        "seoTitle": "Sichere Balancenübungen für Parkinson zu Hause | FreeBrain",
+        "seoDescription": "Sichere Raumvorbereitung und eine kurze Routine vom Sitzen zum Stehen bei Parkinson, gestützt auf Cochrane-Evidenz: Üben senkt die Sturzrate um etwa 23%.",
+        "title": "Sichere Balancenübungen für Parkinson zu Hause",
+        "intro": "Das Gleichgewicht ist eine der ersten Fähigkeiten, die Parkinson schwächt — und eine der besten, die Training schützt. Dieser Leitfaden gibt Ihnen eine sichere Raumeinrichtung und eine kurze Routine für zu Hause: zuerst im Sitzen, im Stehen nur mit Freigabe.",
+        "sections": {
+          "whyBalance": {
+            "heading": "Warum zuerst das Gleichgewicht",
+            "paragraphs": [
+              "Stürze sind eines der größten Risiken bei Parkinson — und Üben ist der zuverlässigste Weg, sie zu senken. Eine Cochrane-Übersichtsarbeit über 108 Studien fand, dass Üben die Sturzrate um 23% senkt, wobei Gleichgewichts- und Funktionsübungen sie speziell um 24% senken — Evidenz hoher Sicherheit.",
+              "Die Effekte summieren sich: Programme mit mehr Gesamtstunden an fordernder Gleichgewichtsarbeiten zeigten die größten Sturzreduktionen."
+            ]
+          },
+          "setup": {
+            "heading": "Raum vor dem Start vorbereiten",
+            "paragraphs": [
+              "Stehübungen gibt es nur für freigegebene Personen und unter direkter Aufsicht — dieselbe Regel wie bei FreeBrain-Einheiten."
+            ],
+            "bullets": [
+              "Ein stabiler Stuhl mit Rückenlehne, an eine Wand gestellt.",
+              "Ein freier, rutschfester Boden — lose Teppiche entfernen, keine Socken auf glatten Flächen.",
+              "Feste, geschlossene Schuhe mit gutem Halt.",
+              "Halt in Armlänge: eine Küchenarbeitsfläche, ein Haltegriff oder eine andere Person.",
+              "Telefon in Reichweite und eine Begleitperson in der Nähe, wenn das Sturzrisiko hoch ist."
+            ]
+          },
+          "seatedExercises": {
+            "heading": "Übungen im Sitzen — das kann jeder",
+            "paragraphs": [
+              "Langsam bewegen und atmen. Es geht um Kontrolle, nicht um Tempo."
+            ],
+            "bullets": [
+              "Gewichtsverlagerungen: gerade sitzen, Gewicht langsam von einer Hüfte zur anderen verlagern, zehnmal pro Seite.",
+              "Fersenerhebungen: beide Fersen in den Boden drücken, fünf Sekunden halten, entspannen — zehnmal.",
+              "Knöchelkreise: einen Fuß leicht anheben, den Knöchel zehnmal in jede Richtung kreisen.",
+              "Rumpfdrehungen: Hände auf die Schultern, sanft nach links und rechts drehen, zehnmal."
+            ]
+          },
+          "standingExercises": {
+            "heading": "Übungen im Stehen — nur mit Freigabe",
+            "paragraphs": [
+              "Bleiben Sie die ganze Zeit in Armlänge vom Halt entfernt und beenden Sie die Serie, wenn das Gleichgewicht stärker wackelt als sonst."
+            ],
+            "bullets": [
+              "Aufstehen vom Stuhl: kontrolliert aufstehen, kurz pausieren, wieder hinsetzen — fünf- bis zehnmal.",
+              "Gewichtsverlagerungen im Stehen: am Halt halten, Gewicht seitlich, dann vor-zurück verlagern.",
+              "Ferse-Zehe-Stellung: am Halt halten, ein Fuß direkt vor den anderen stellen, fünf Sekunden halten, wechseln.",
+              "Marschieren auf der Stelle: am Halt halten, Knie langsam heben, zehnmal pro Seite."
+            ]
+          },
+          "dose": {
+            "heading": "Wie oft — und wie schwer",
+            "paragraphs": [
+              "Wirksame Programme sind regelmäßig — oft zwei- bis dreimal pro Woche oder mehr — und werden allmählich schwieriger: weniger Handstütze, langsamere Bewegungen oder ein schmalerer Stand. Steigen Sie nur auf, wenn sich das aktuelle Niveau zwei Wochen lang stabil anfühlt.",
+              "Fordern Sie ohne Angst: Die Gleichgewichtsübungen, die Stürze reduzierten, waren die, die die Stabilität sanft forderten — immer mit bereitem Halt."
+            ]
+          },
+          "stopSigns": {
+            "heading": "Wann aufhören",
+            "paragraphs": [
+              "Stürze sind ein echtes Risiko bei jeder Gleichgewichtsarbeit. Hören Sie auf, notieren Sie, was passiert ist, und besprechen Sie es vor der nächsten Einheit mit dem behandelnden Team."
+            ],
+            "bullets": [
+              "Brustschmerzen, Schwindel oder ungewöhnliche Atemnot",
+              "Neuer Schmerz in Gelenken oder Rücken",
+              "Wiederholte Gleichgewichtsverluste innerhalb einer Einheit",
+              "Ungewöhnliche Erschöpfung, die mit Ruhe nicht nachlässt"
+            ]
+          }
+        },
+        "faqTitle": "Häufige Fragen",
+        "faq": {
+          "falls": {
+            "question": "Ist Gleichgewichtstraining sicher, wenn es schon Stürze gab?",
+            "answer": "Oft ja — aber beginnen Sie mit Freigabe und Aufsicht. Ein Sturzverlauf ist genau der Grund, warum Ärzte es verschreiben. Beginnen Sie im Sitzen, gehen Sie nur mit Freigabe zum Stehen und halten Sie den Halt in Reichweite."
+          },
+          "tooHard": {
+            "question": "Wann ist es zu schwer?",
+            "answer": "Zwei Wochen lang stabil auf dem aktuellen Niveau ist das grüne Licht für mehr. Wenn die Person eine Serie nicht ohne Wackeln, Atemanhalten oder weiße Knuckle am Halt schafft, gehen Sie ein leichteres Niveau zurück."
+          },
+          "equipment": {
+            "question": "Brauchen wir Ausrüstung?",
+            "answer": "Nein — ein stabiler Stuhl und ein freier Boden reichen für die ganze Routine. Ein Widerstandsband und eine Musik- oder Metronom-App sind optionale Extras."
+          }
+        },
+        "sourcesTitle": "Quellen",
+        "cta": {
+          "title": "Daraus eine tägliche Planung machen",
+          "description": "Der Bewegungsplaner erstellt aus zwei Fragen eine kurze personalisierte Routine — kostenlos, ohne Anmeldung.",
+          "primary": "Bewegungsplan erstellen",
+          "secondary": "Die Forschung ansehen"
+        }
+      }
+    },
+    "shared": {
+      "backToLearn": "Alle Leitfäden",
+      "viewEvidence": "Die Forschung hinter diesen Leitfäden ansehen"
+    }
+  },
+  "healthDisclaimer": {
+    "title": "Keine medizinische Beratung",
+    "body": "FreeBrain ist kein lizenziierter Gesundheitsdienstleister. Diese Seite ist allgemeine Information über Bewegen und Wohlbefinden — keine medizinische Beratung, Diagnose oder Behandlung — und ersetzt niemals die Betreuung durch Ihren Arzt oder Physiotherapeuten. Die Entscheidung zur Teilnahme, die Aufsicht bei der Aktivität und das Einholen der medizinischen Freigabe bleiben beim zuständigen Elternteil, Vormund oder der zuständigen Einrichtung.",
+    "link": "Unsere Bedingungen lesen"
   }
 }
