@@ -175,12 +175,6 @@ export const Footer = () => {
                 {t("footer.soon")}
               </span>
             </li>
-            <li className="flex items-center gap-2 text-muted-foreground">
-              {t("footer.resourceCenter")}
-              <span className="rounded-full border border-brand-accent bg-foreground/10 px-2 py-0.5 text-[10px] font-medium text-foreground">
-                {t("footer.soon")}
-              </span>
-            </li>
           </ul>
         </div>
       </div>

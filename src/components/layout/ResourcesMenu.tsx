@@ -1,7 +1,7 @@
 import { useState } from "react";
 import { useTranslation } from "react-i18next";
 import { Link } from "react-router-dom";
-import { Activity, BookOpen, ChevronDown, ClipboardList, FileSearch } from "lucide-react";
+import { ChevronDown } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import {
   NavigationMenu,
@@ -11,54 +11,8 @@ import {
   NavigationMenuList,
   NavigationMenuTrigger,
 } from "@/components/ui/navigation-menu";
-
-const RESOURCES = [
-  {
-    href: "/movement-planner",
-    icon: ClipboardList,
-    titleKey: "header.movementPlanner",
-    descriptionKey: "header.movementPlannerDescription",
-  },
-  {
-    href: "/movements",
-    icon: Activity,
-    titleKey: "header.exerciseFinder",
-    descriptionKey: "header.exerciseFinderDescription",
-  },
-  {
-    href: "/learn",
-    icon: BookOpen,
-    titleKey: "header.learn",
-    descriptionKey: "header.learnDescription",
-  },
-  {
-    href: "/evidence",
-    icon: FileSearch,
-    titleKey: "header.evidence",
-    descriptionKey: "header.evidenceDescription",
-  },
-];
-
-const ResourceLinkContent = ({
-  resource,
-}: {
-  resource: (typeof RESOURCES)[number];
-}) => {
-  const { t } = useTranslation();
-  const Icon = resource.icon;
-
-  return (
-    <>
-      <Icon className="mt-0.5 h-5 w-5 shrink-0 text-primary" aria-hidden="true" />
-      <span className="min-w-0">
-        <span className="block text-foreground">{t(resource.titleKey)}</span>
-        <span className="mt-1 block text-xs leading-snug text-muted-foreground">
-          {t(resource.descriptionKey)}
-        </span>
-      </span>
-    </>
-  );
-};
+import { RESOURCES } from "@/lib/resources";
+import { ResourceCardContent } from "@/components/shared/ResourceCardContent";
 
 export const ResourcesMenu = () => {
   const { t } = useTranslation();
@@ -81,7 +35,7 @@ export const ResourcesMenu = () => {
                         to={resource.href}
                         className="flex gap-3 rounded-md border border-transparent p-3 transition-colors hover:border-foreground/20 hover:bg-background"
                       >
-                        <ResourceLinkContent resource={resource} />
+                        <ResourceCardContent resource={resource} />
                       </Link>
                     </NavigationMenuLink>
                   </li>
@@ -114,7 +68,7 @@ export const ResourcesMenu = () => {
                 className="flex gap-3 rounded-md border border-transparent p-3 transition-colors hover:border-foreground/20 hover:bg-background"
                 onClick={() => setIsMobileExpanded(false)}
               >
-                <ResourceLinkContent resource={resource} />
+                <ResourceCardContent resource={resource} />
               </Link>
             ))}
           </div>

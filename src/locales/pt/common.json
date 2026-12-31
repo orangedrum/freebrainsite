@@ -7,9 +7,9 @@
     "movementPlanner": "Planejador de Movimento",
     "sampleExercises": "Localizador de exercícios",
     "resources": "Recursos",
-    "movementPlannerDescription": "Crie um plano de movimento personalizado para suas necessidades e objetivos.",
+    "movementPlannerDescription": "Plano de movimento personalizado em torno de necessidades e objetivos",
     "exerciseFinder": "Localizador de exercícios",
-    "exerciseFinderDescription": "Explore vídeos de movimento e exercícios para diferentes capacidades.",
+    "exerciseFinderDescription": "Vídeos e exercícios de movimento para diferentes capacidades",
     "tryBunnyDemo": "Experimente o demo do coelho ✌️👈",
     "primaryNavigation": "Navegação principal",
     "openMenu": "Abrir menu",
@@ -372,7 +372,8 @@
     "headlineDescriptor": "Terapia de Movimento para Condições Neurológicas",
     "subheadline": "A startup que permite a qualquer condição neurológica em qualquer lugar viciar-se no movimento que os trata melhor do que apenas comprimidos",
     "learnMore": "Saber Mais",
-    "joinPilot": "Entrar no Piloto"
+    "joinPilot": "Entrar no Piloto",
+    "joinWaitlist": "Entre na Lista de Espera do App"
   },
   "conditions": {
     "title": "Você é um FreeBrainer?",
@@ -1001,7 +1002,6 @@
     },
     "resources": "Recursos",
     "podcast": "Podcast",
-    "resourceCenter": "Central de Recursos",
     "soon": "Em breve",
     "backToTop": "Voltar ao topo",
     "webSummitLabel": "Participação como startup ALPHA no Web Summit Lisboa",

@@ -53,6 +53,7 @@ const Index = () => {
         <HeroSection onOpenModal={openModal} />
         <PilotBannerSection />
         <ConditionsMarquee />
+        <SupportingEvidenceSection />
 
         <section id="platform" className="relative scroll-mt-24 overflow-hidden py-20 md:py-32 z-0">
           <GridBackground />
@@ -69,7 +70,6 @@ const Index = () => {
         </section>
 
         <GetInvolvedSection onOpenModal={openModal} />
-        <SupportingEvidenceSection />
         <SocialFeedsSection />
       </main>
 

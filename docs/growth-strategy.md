@@ -100,7 +100,14 @@ Chest-Opening Stretch. Do this daily and you should see significant results.' CT
 - Shipped: `growthstrat` → `develop` (v1 planner, movement library, pre-flight safety
   check, and conversion flow are live in production).
 - Sitemap covers all indexable routes; llms.txt + ARD catalog published (AEO layer v1).
-- Pending: the Learn section / evidence layer plan block below has not been started.
+- ✅ **Learn/evidence plan block below shipped (2026-12-30)** — all four Bucket A guides,
+  `/evidence`, internal links, SEO artifacts.
+- ✅ **Prerendering shipped (2026-12-30)** — all 17 sitemap routes snapshotted at build
+  time (`scripts/prerender.mjs`), so crawlers/AI agents see per-page meta, JSON-LD and
+  body text instead of the shared SPA shell.
+- **SEO/AEO build work in this document is complete.** Remaining items are either
+  prod-time (Search Console submission, sitemap resubmit, prerender verification) or
+  future plan blocks (Buckets B/C, expert hub — see "Out of scope" notes).
 
 ---
 

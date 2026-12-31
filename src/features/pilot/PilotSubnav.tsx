@@ -45,7 +45,7 @@ export const PilotSubnav = () => {
       className="sticky top-16 z-40 border-b border-foreground/10 bg-background/95 backdrop-blur"
     >
       <div className="container mx-auto max-w-5xl px-4 md:px-6">
-        <ul className="flex gap-2 overflow-x-auto py-3">
+        <ul className="flex flex-wrap justify-center gap-2 py-3">
           {SECTIONS.map(({ id, labelKey }) => {
             const isActive = activeId === id;
             return (

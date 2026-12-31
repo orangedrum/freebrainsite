@@ -32,7 +32,7 @@ export const PilotHomesHeroSection = () => {
             {t("pilotHomes.hero.subtitle")}
           </p>
         </div>
-        <div className="-mt-2 flex flex-wrap items-center justify-center gap-4">
+        <div className="-mt-2 flex flex-col items-center gap-3">
           <Button
             asChild
             size="lg"
@@ -48,9 +48,12 @@ export const PilotHomesHeroSection = () => {
               {t("pilotHomes.hero.primaryCta")}
             </a>
           </Button>
-          <Button asChild size="lg" variant="outline" className="h-12 bg-background/80 px-8">
-            <Link to="/pilot">{t("pilotHomes.hero.secondaryCta")}</Link>
-          </Button>
+          <Link
+            to="/pilot"
+            className="text-sm font-medium text-primary underline underline-offset-4 hover:text-primary/80"
+          >
+            {t("pilotHomes.hero.secondaryCta")}
+          </Link>
         </div>
       </div>
     </section>

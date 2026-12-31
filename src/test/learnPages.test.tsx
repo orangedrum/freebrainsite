@@ -52,16 +52,18 @@ const cleanUpHead = () => {
 };
 
 describe("learn hub page", () => {
-  it("leads with the research-backed promise and links both guides", async () => {
+  it("leads with the research-backed promise and links every guide", async () => {
     cleanUpHead();
     await renderPage("/learn");
 
     expect(screen.getByRole("heading", { level: 1 })).toHaveTextContent(
       "Research-backed guides for safer movement at home",
     );
+    // Featured safety-guide promo card above the grid, then the four grid cards.
     const guideLinks = screen.getAllByRole("link", { name: /Read the guide/i });
-    expect(guideLinks).toHaveLength(4);
+    expect(guideLinks).toHaveLength(5);
     expect(guideLinks.map((link) => link.getAttribute("href"))).toEqual([
+      "/learn/help-a-parent-exercise-safely",
       "/learn/help-a-parent-exercise-safely",
       "/learn/safe-balance-exercises-at-home",
       "/learn/seated-exercises-for-parkinsons",

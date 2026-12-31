@@ -15,6 +15,7 @@ import { FaqJsonLd } from "@/components/shared/FaqJsonLd";
 import { BenefitsOfMovement } from "@/components/shared/BenefitsOfMovement";
 import { MovementByCondition } from "@/components/shared/MovementByCondition";
 import { MovementPlannerPromoCard } from "@/components/shared/MovementPlannerPromoCard";
+import { LearnGuidePromoCard } from "@/components/shared/LearnGuidePromoCard";
 import { useModalState } from "@/hooks/useModalState";
 import { Users } from "lucide-react";
 import { EXTERNAL_LINKS } from "@/lib/constants";
@@ -238,6 +239,9 @@ export const Movements = () => {
                 <li>{t("movements.howToStep2")}</li>
                 <li>{t("movements.howToStep3")}</li>
               </ol>
+            </div>
+            <div className="mt-[50px]">
+              <LearnGuidePromoCard />
             </div>
             <div className="mt-[50px]">
               <BenefitsOfMovement />

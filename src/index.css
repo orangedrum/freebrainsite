@@ -11,6 +11,9 @@ All colors MUST be HSL.
     --background: 241.2 64.5% 53.5%;
     --foreground: 0 0% 100%;
 
+    /* Solid elevated surface (cards/panels) — one step lighter than the page. */
+    --surface: 241.2 64.5% 57%;
+
     --card: 241.2 64.5% 45%;
     --card-foreground: 0 0% 100%;
 
@@ -74,6 +77,9 @@ All colors MUST be HSL.
   .dark {
     --background: 241.2 64.5% 53.5%;
     --foreground: 0 0% 100%;
+
+    /* Solid elevated surface (cards/panels) — one step lighter than the page. */
+    --surface: 241.2 64.5% 57%;
 
     --card: 241.2 64.5% 45%;
     --card-foreground: 0 0% 100%;
@@ -151,5 +157,22 @@ All colors MUST be HSL.
     hsl(var(--brand-primary)) 55%,
     hsl(241.2 64.5% 66%) 100%
   );
+}
+
+/* ── Organic float ────────────────────────────────────────────────────────
+   Gentle drift shared by the Supporting Evidence nodes and the home hero's
+   floating icons, so every "floating" element moves identically. */
+@keyframes organic-float {
+  0%,
+  100% {
+    transform: translate(0px, 0px);
+  }
+  50% {
+    transform: translate(4px, -15px);
+  }
+}
+
+.animate-organic-float {
+  animation: organic-float 4s ease-in-out infinite;
 }
 

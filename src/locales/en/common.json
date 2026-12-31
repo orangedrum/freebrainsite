@@ -8,9 +8,9 @@
     "movementPlanner": "Movement Planner",
     "sampleExercises": "Exercise Finder",
     "resources": "Resources",
-    "movementPlannerDescription": "Build a personalized movement plan around your needs and goals.",
+    "movementPlannerDescription": "Plan around needs and goals",
     "exerciseFinder": "Exercise Finder",
-    "exerciseFinderDescription": "Explore movement videos and exercises for different abilities.",
+    "exerciseFinderDescription": "Movement videos & exercises for different abilities",
     "tryBunnyDemo": "Try Bunny Demo ✌️👈",
     "primaryNavigation": "Primary navigation",
     "openMenu": "Open menu",
@@ -370,9 +370,10 @@
     "headlinePre": "Free The",
     "headlineHighlight": "Brains",
     "headlineDescriptor": "Movement Therapy for Neurological Conditions",
-    "subheadline": "The startup enabling any neuro condition anywhere to get addicted to the movement that treats them better than pills alone",
-    "learnMore": "Learn More",
-    "joinPilot": "Join Pilot"
+    "subheadline": "The startup enabling any neuro condition anywhere to use movement as medicine by making the people around them their best therapy",
+    "learnMore": "Learn More About FreeBrain",
+    "joinPilot": "Join Pilot",
+    "joinWaitlist": "Join App Waitlist"
   },
   "conditions": {
     "title": "Are you a FreeBrainer?",
@@ -915,7 +916,7 @@
   },
   "evidence": {
     "title": "Supporting Evidence",
-    "subtitle": "Explore the research and clinical studies that form the foundation of our movement therapy approach.",
+    "subtitle": "Explore the research behind our movement therapy approach.",
     "viewEvidence": "View Evidence",
     "readOn": "Read on {{source}}",
     "close": "Close",
@@ -1013,7 +1014,6 @@
     },
     "resources": "Resources",
     "podcast": "Podcast",
-    "resourceCenter": "Resource Center",
     "soon": "Soon",
     "backToTop": "Back to top",
     "webSummitLabel": "Invited as an alpha startup at Web Summit Lisbon",

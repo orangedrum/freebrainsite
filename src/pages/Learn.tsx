@@ -4,6 +4,7 @@ import { Footer } from "@/components/layout/Footer";
 import { Header } from "@/components/layout/Header";
 import { LearnGuideListSection } from "@/features/learn/LearnGuideListSection";
 import { LearnHeroSection } from "@/features/learn/LearnHeroSection";
+import { LearnGuidePromoCard } from "@/components/shared/LearnGuidePromoCard";
 
 /** Learn hub — hero plus the guide card grid (one card per guide). */
 const Learn = () => {
@@ -27,6 +28,9 @@ const Learn = () => {
       <Header />
       <main className="flex-1">
         <LearnHeroSection />
+        <div className="container mx-auto max-w-4xl px-4 pb-12 md:px-6">
+          <LearnGuidePromoCard />
+        </div>
         <LearnGuideListSection />
       </main>
       <Footer />

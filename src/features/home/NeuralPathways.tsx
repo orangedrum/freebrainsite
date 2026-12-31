@@ -41,15 +41,6 @@ export const NeuralPathways = () => {
       onMouseMove={handleMouseMove}
       onMouseLeave={handleMouseLeave}
     >
-      <style>{`
-        @keyframes organic-float {
-          0%, 100% { transform: translate(0px, 0px); }
-          50% { transform: translate(4px, -15px); }
-        }
-        .animate-float {
-          animation: organic-float 4s ease-in-out infinite;
-        }
-      `}</style>
       <div
         className="absolute inset-0 bg-cover bg-center opacity-40 mix-blend-screen pointer-events-none"
         style={{ backgroundImage: `url(${NEURAL_BACKGROUND_URL})` }}
@@ -72,7 +63,7 @@ export const NeuralPathways = () => {
           return (
             <g
               key={node.id}
-              className="cursor-pointer transition-all duration-300 animate-float"
+              className="cursor-pointer transition-all duration-300 animate-organic-float"
               style={{ animationDelay: `${node.id * -0.7}s` }}
               onClick={() => setSelectedEvidence(evidenceData[node.id - 1])}
             >
@@ -114,7 +105,7 @@ export const NeuralPathways = () => {
         return (
           <div
             key={`overlay-${node.id}`}
-            className="absolute animate-float pointer-events-none z-10"
+            className="absolute animate-organic-float pointer-events-none z-10"
             style={{
               left: `${node.cx}%`,
               top: `calc(${node.cy}% - 40px)`,
@@ -155,7 +146,7 @@ export const NeuralPathways = () => {
 
         return (
           <div
-            className="absolute z-20 animate-float"
+            className="absolute z-20 animate-organic-float"
             style={{
               left: !isLeft ? `calc(${node.cx}% + 24px)` : "auto",
               right: isLeft ? `calc(${100 - node.cx}% + 24px)` : "auto",

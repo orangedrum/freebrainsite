@@ -19,6 +19,7 @@ export default {
         ring: "hsl(var(--ring))",
         background: "hsl(var(--background))",
         foreground: "hsl(var(--foreground))",
+        surface: "hsl(var(--surface))",
         brand: {
           DEFAULT: "hsl(var(--brand-primary))",
           hover: "hsl(var(--brand-primary-hover))",

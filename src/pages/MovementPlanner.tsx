@@ -1,15 +1,15 @@
 import { useState, useEffect } from "react";
 import { Helmet } from "react-helmet-async";
 import { useTranslation } from "react-i18next";
-import { X, Star, Users, Home, Brain, Rocket, Building2, ArrowRight } from "lucide-react";
-import { EXTERNAL_LINKS } from "@/lib/constants";
+import { Star, Users, Home, Brain, Rocket, Building2, ArrowRight } from "lucide-react";import { EXTERNAL_LINKS } from "@/lib/constants";
 import { Link, useNavigate } from "react-router-dom";
 import { Breadcrumb, BreadcrumbList, BreadcrumbItem, BreadcrumbLink, BreadcrumbPage, BreadcrumbSeparator } from "@/components/ui/breadcrumb";
 import { Header } from "@/components/layout/Header";
 import { Footer } from "@/components/layout/Footer";
 import { Modal } from "@/components/shared/Modal";
 import { Button } from "@/components/ui/button";
-import { Alert, AlertDescription } from "@/components/ui/alert";
+import { MedicalDisclaimerBanner } from "@/components/shared/MedicalDisclaimerBanner";
+import { LearnGuidePromoCard } from "@/components/shared/LearnGuidePromoCard";
 import { ResearchCitation } from "@/components/shared/ResearchCitation";
 import { FaqAccordion } from "@/components/shared/FaqAccordion";
 import { FaqJsonLd } from "@/components/shared/FaqJsonLd";
@@ -94,29 +94,7 @@ export const MovementPlanner = () => {
                 </BreadcrumbList>
               </Breadcrumb>
               {!isAlertDismissed && (
-                <div className="relative">
-                  <Alert className="border-warning bg-background shadow-md">
-                    <AlertDescription className="text-sm text-foreground/90 pr-10">
-                      <div className="flex flex-wrap items-baseline gap-x-2">
-                        <p>{t("movementPlanner.disclaimer")}</p>
-                        <Link
-                          to="/terms"
-                          className="relative z-10 font-medium text-[0.7em] text-muted-foreground underline underline-offset-4 hover:text-foreground ml-auto"
-                        >
-                          {t("movementPlanner.disclaimerFull")}
-                        </Link>
-                      </div>
-                    </AlertDescription>
-                  </Alert>
-                  <button
-                    type="button"
-                    onClick={() => setIsAlertDismissed(true)}
-                    aria-label={t("movementPlanner.alert.close")}
-                    className="absolute right-3 top-3 rounded-full p-1 text-foreground transition-colors hover:bg-foreground/10"
-                  >
-                    <X className="h-4 w-4" />
-                  </button>
-                </div>
+                <MedicalDisclaimerBanner onDismiss={() => setIsAlertDismissed(true)} />
               )}
               <ResearchCitation />
               <div className="space-y-2">
@@ -215,7 +193,7 @@ export const MovementPlanner = () => {
                   </>
                 }
               />
-            </div>
+          </div>
               <>
                 <h3 className="mt-[50px] text-xl font-bold text-foreground">{t("movementPlanner.whatIsTitle")}</h3>
                 <SegmentedBody baseKey="movementPlanner.whatIsBody" parts={5} className="mt-2 text-foreground/90" />
@@ -244,6 +222,9 @@ export const MovementPlanner = () => {
                   </li>
                 </ol>
               </>
+              <div className="mt-[50px]">
+                <LearnGuidePromoCard />
+              </div>
               <div className="mt-[50px]">
                 <ExercisesForCondition />
               </div>
