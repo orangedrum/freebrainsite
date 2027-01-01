@@ -27,7 +27,7 @@
     "title": "Hand-Koordinationsspiel: Der Hase entkommt",
     "subtitle": "Eine spielerische Neuro-Übung für beide Hände: Sorge dafür, dass beide Hände frei sind, und probiere die Herausforderung aus.",
     "metaTitle": "Hand-Koordinationsspiel: Der Hase entkommt | FreeBrain",
-    "metaDescription": "Probiere FreeBrains spielerische Neuro-Übung für beide Hände aus. Halte beide Hände frei, wechsle zwischen zwei Handposen und sieh deine selbst angegebene Zeit.",
+    "metaDescription": "Probiere FreeBrains spielerische Neuro-Übung für beide Hände: halte beide frei, wechsle zwei Handposen, wenn das Tempo steigt, und sieh deine Zeit.",
     "prepareTitle": "Mach dich bereit",
     "handsStepTitle": "Du brauchst deine Hände",
     "mobileSetup": "Lege dein Smartphone mit dem Bildschirm zu dir auf, damit du mitmachen kannst.",
@@ -611,7 +611,7 @@
   },
   "pilot": {
     "seoTitle": "Das FreeBrain-Pilotprojekt — Q1 2027 | FreeBrain",
-    "seoDescription": "Ein 12-wöchiges Pilotprojekt in 1–3 Pflegeeinrichtungen — was wir testen, wie es abläuft und wie Physiotherapeuten, Pflegeeinrichtungen, akademische Partner und Sponsoren teilnehmen können.",
+    "seoDescription": "12-wöchiges Pilot in 1–3 Pflegeeinrichtungen: was wir testen, wie es läuft und wie Physiotherapeuten, Einrichtungen, Wissenschaftler und Sponsoren teilnehmen.",
     "hero": {
       "pill": "Q1 2027 · 12-Wochen-Pilot",
       "title": "Ein Pilotprojekt, in das du hineinschauen kannst",
@@ -733,8 +733,8 @@
     }
   },
   "pilotHomes": {
-    "seoTitle": "Kostenlose Bewegungssessions jede Woche für dein Pflegeheim | FreeBrain",
-    "seoDescription": "12-wöchiges FreeBrain-Pilotprojekt für Pflegeheim: eine kostenlose 1-Stunden-Session vor Ort jede Woche, stark vergünstigter Plattformzugang, Berichte für die Leitung — und ein lebenslanger Rabatt für Einrichtungen, die alle 12 Wochen abschließen. Jederzeit kündbar.",
+    "seoTitle": "Kostenlose Bewegungssessions für dein Pflegeheim | FreeBrain",
+    "seoDescription": "12-wöchiges FreeBrain-Pilot für Pflegeheim: kostenlose 1-Stunden-Session wöchentlich, vergünstigter Zugang, Berichte für die Leitung und lebenslanger Rabatt.",
     "hero": {
       "pill": "12-Wochen-Pilot · Kostenlose Wochensession",
       "titleLead": "KOSTENLOS",
@@ -798,7 +798,7 @@
     }
   },
   "lisbonPilot": {
-    "seoTitle": "Kostenloses Tango-Bewegungsprogramm in Lissabon für Pflegeeinrichtungen | FreeBrain",
+    "seoTitle": "Tango-Programm in Lissabon für Pflegeeinrichtungen | FreeBrain",
     "seoDescription": "Kostenlose wöchentliche Tango-Workshops (45 Min.) für Lissabonner Pflegeeinrichtungen, mit Personalaufsicht. Anmeldung bis 30. November 2026.",
     "heroTitle": "Lissabon-Pilot",
     "heroSubtitle": "Neurogesundheit, Bewegung und Innovation in Lissabon",
@@ -923,7 +923,7 @@
       "5": "Cleveland Clinic"
     },
     "seoTitle": "Die Evidenz hinter Bewegungstherapie | FreeBrain",
-    "seoDescription": "Jede Aussage zur Bewegungstherapie bei FreeBrain, verlinkt mit peer-reviewter Forschung: Tanz und Parkinson, Gleichgewichtsübung und Stürze, rhythmische Impulse sowie Übungen und das alternde Gehirn.",
+    "seoDescription": "Jede Aussage von FreeBrain zur Bewegungstherapie, verlinkt mit peer-reviewter Forschung: Tanz und Parkinson, Gleichgewicht und Stürze, rhythmische Impulse.",
     "hero": {
       "pill": "Evidenz & Quellen",
       "title": "Was die Forschung tatsächlich zeigt",
@@ -1050,7 +1050,7 @@
     "returnHome": "Zurück zur Startseite"
   },
   "news": {
-    "seoTitle": "Neuigkeiten & Ankündigungen — Partnerschaften und Presse | FreeBrain",
+    "seoTitle": "Neuigkeiten, Partnerschaften & Presse | FreeBrain",
     "seoDescription": "Ankündigungen und Presse von FreeBrain: klinische Partnerschaften, Community-Programme und unser Auftritt bei Web Summit Lissabon.",
     "title": "Neuigkeiten",
     "subtitle": "Ankündigungen, Partnerschaften und Presse von FreeBrain.",
@@ -1063,7 +1063,7 @@
   },
   "learn": {
     "seoTitle": "Übungsleitfäden für Parkinson-Pflegekräfte | FreeBrain Learn",
-    "seoDescription": "Kostenlose, wissenschaftlich fundierte Leitfäden für Pflegekräfte: Eltern mit Parkinson sicher beim Üben helfen und sichere Balancenübungen zu Hause. Jede Aussage ist mit ihrer Quelle verlinkt.",
+    "seoDescription": "Kostenlose, wissenschaftlich fundierte Pflegeleitfäden: sicher üben bei Parkinson, Balancenübung zu Hause — jede Aussage mit Quellenlink.",
     "hero": {
       "pill": "FreeBrain Learn",
       "title": "Wissenschaftlich fundierte Leitfäden für sichereres Bewegen zu Hause",
@@ -1095,7 +1095,7 @@
     "articles": {
       "safelyExercise": {
         "seoTitle": "Eltern mit Parkinson sicher beim Üben helfen | FreeBrain",
-        "seoDescription": "Leitfaden für Pflegekräfte: sicheres Üben bei Parkinson — medizinische Freigabe, Medikamentenzyklus, Übungen im Sitzen zuerst, Warnsignale und Rhythmusimpulse bei Freezing.",
+        "seoDescription": "Leitfaden für Pflegekräfte: sicheres Üben bei Parkinson — medizinische Freigabe, Medikamentenzyklus, Sitzen zuerst, Warnsignale und Rhythmus.",
         "title": "Eltern mit Parkinson sicher beim Üben helfen",
         "intro": "Bewegung ist eines der wirkungsvollsten Dinge, die eine Familie für einen Elternteil mit Parkinson tun kann — und der sicherste Einstieg ist langsam, mit Freigabe und ein paar Grundregeln. Dieser Leitfaden führt Sie Schritt für Schritt durch alles.",
         "sections": {
@@ -1179,7 +1179,7 @@
       },
       "balanceExercises": {
         "seoTitle": "Sichere Balancenübungen für Parkinson zu Hause | FreeBrain",
-        "seoDescription": "Sichere Raumvorbereitung und eine kurze Routine vom Sitzen zum Stehen bei Parkinson, gestützt auf Cochrane-Evidenz: Üben senkt die Sturzrate um etwa 23%.",
+        "seoDescription": "Sichere Raumvorbereitung und kurze Routine vom Sitzen zum Stehen bei Parkinson, mit Cochrane-Evidenz: Üben senkt Stürze um etwa 23%.",
         "title": "Sichere Balancenübungen für Parkinson zu Hause",
         "intro": "Das Gleichgewicht ist eine der ersten Fähigkeiten, die Parkinson schwächt — und eine der besten, die Training schützt. Dieser Leitfaden gibt Ihnen eine sichere Raumeinrichtung und eine kurze Routine für zu Hause: zuerst im Sitzen, im Stehen nur mit Freigabe.",
         "sections": {
@@ -1271,8 +1271,8 @@
         }
       },
       "seatedExercises": {
-        "seoTitle": "Sitzende Übungen bei Parkinson: Leitfaden für Pflegekräfte | FreeBrain",
-        "seoDescription": "Eine sichere sitzende Übungsroutine bei Parkinson — Stuhlvorbereitung, Aufwärmen, ein vollständiges Sitzen-Programm und wie Sie fortschreiten, auch für Patientinnen und Patienten im Rollstuhl oder mit eingeschränkter Mobilität.",
+        "seoTitle": "Sitzende Übungen bei Parkinson — Pflegeleitfaden | FreeBrain",
+        "seoDescription": "Sichere sitzende Übungsroutine bei Parkinson: Stuhl, Aufwärmen, vollständiges Programm und Fortschritt — auch für Rollstuhlfahrer.",
         "title": "Sitzende Übungen bei Parkinson: Leitfaden für Pflegekräfte",
         "intro": "Sitzende Übungen sind der sicherste Einstieg — kein Sturzrisiko, an jedem Tag machbar und tatsächlich wirksam. Dieser Leitfaden gibt Pflegekräften eine vollständige Routine ab einem stabilen Stuhl und zeigt, wie Sie fortschreiten, sobald das aktuelle Niveau leicht wird.",
         "sections": {
@@ -1361,7 +1361,7 @@
       },
       "freezingOfGait": {
         "seoTitle": "Freezing of Gait zu Hause stoppen bei Parkinson | FreeBrain",
-        "seoDescription": "Was zu tun ist, wenn die Füße kleben bleiben: die Impulsstrategien mit der stärksten Evidenz, ein Schritt-für-Schritt-Playbook für Pflegekräfte und ein Zuhause, das Freezing vermeidet.",
+        "seoDescription": "Wenn die Füße kleben: evidenzbasierte Impulsstrategien, ein Playbook für Pflegekräfte und ein Freezing-freundliches Zuhause.",
         "title": "Freezing of Gait zu Hause stoppen bei Parkinson",
         "intro": "Freezing of Gait — die Füße, die sich plötzlich weigern zu bewegen — ist einer der häufigsten und am besten handhabbaren Teile von Parkinson. Es ist keine Schwäche und kein Zeichen von Abbau: es ist ein Signalproblem, das das Gehirn mit den richtigen Impulsen umgehen kann.",
         "sections": {

@@ -27,7 +27,7 @@
     "title": "Desafío de coordinación: el conejo escapa",
     "subtitle": "Un divertido neuroejercicio para las dos manos: asegúrate de tener ambas manos libres y prueba este desafío.",
     "metaTitle": "Desafío de coordinación: el conejo escapa | FreeBrain",
-    "metaDescription": "Prueba el divertido neuroejercicio para dos manos de FreeBrain. Mantén ambas manos libres, alterna dos posiciones ilustradas mientras acelera el ritmo y consulta tu tiempo autodeclarado.",
+    "metaDescription": "Prueba el neuroejercicio divertido de dos manos de FreeBrain: mantén ambas libres, alterna dos posiciones ilustradas con el ritmo acelerado y mira tu tiempo.",
     "prepareTitle": "Prepárate",
     "handsStepTitle": "Necesitarás las manos",
     "mobileSetup": "Coloca el teléfono con la pantalla frente a ti para seguir el desafío.",
@@ -611,7 +611,7 @@
   },
   "pilot": {
     "seoTitle": "El Piloto FreeBrain — Q1 2027 | FreeBrain",
-    "seoDescription": "Un piloto de 12 semanas en 1–3 centros de cuidado — qué estamos probando, cómo funciona y cómo pueden participar fisioterapeutas, centros de cuidado, socios académicos y patrocinadores.",
+    "seoDescription": "Piloto de 12 semanas en 1–3 centros de cuidado: qué probamos, cómo funciona y cómo participan fisioterapeutas, centros, académicos y patrocinadores.",
     "hero": {
       "pill": "Q1 2027 · Piloto de 12 semanas",
       "title": "Un piloto que puedes ver por dentro",
@@ -733,8 +733,8 @@
     }
   },
   "pilotHomes": {
-    "seoTitle": "Sesiones de movimiento gratuitas cada semana para su centro de cuidado | FreeBrain",
-    "seoDescription": "Piloto FreeBrain de 12 semanas para centros de cuidado: una sesión presencial de 1 hora gratis cada semana, acceso a la plataforma con gran descuento, informes para directores — y un descuento de por vida para los centros que completen las 12 semanas. Cancela cuando quieras.",
+    "seoTitle": "Sesiones de movimiento gratuitas para su centro | FreeBrain",
+    "seoDescription": "Piloto FreeBrain de 12 semanas para centros de cuidado: sesión gratuita de 1 hora semanal, acceso con gran descuento, informes y descuento de por vida.",
     "hero": {
       "pill": "Piloto de 12 semanas · Sesión semanal gratis",
       "titleLead": "GRATIS",
@@ -798,8 +798,8 @@
     }
   },
   "lisbonPilot": {
-    "seoTitle": "Piloto gratuito de movimiento con tango en Lisboa para centros de cuidado | FreeBrain",
-    "seoDescription": "Talleres gratuitos semanales de tango, de 45 minutos, para centros de cuidado de Lisboa. Supervisados por personal; inscripción hasta el 30 de noviembre de 2026.",
+    "seoTitle": "Tango gratis en Lisboa para centros de cuidado | FreeBrain",
+    "seoDescription": "Talleres gratuitos semanales de tango (45 min) para centros de cuidado de Lisboa. Con supervisión de personal. Inscripción hasta el 30 nov 2026.",
     "heroTitle": "Piloto de Lisboa",
     "heroSubtitle": "Neurosalud, movimiento e innovación en Lisboa",
     "signUp": "Inscribirse",
@@ -923,7 +923,7 @@
       "5": "Clínica Cleveland"
     },
     "seoTitle": "La evidencia detrás de la terapia de movimiento | FreeBrain",
-    "seoDescription": "Cada afirmación sobre la terapia de movimiento en FreeBrain, enlazada a investigación revisada por pares: danza y Parkinson, ejercicio de equilibrio y caídas, señales rítmicas y ejercicio y el cerebro envejecido.",
+    "seoDescription": "Cada afirmación de FreeBrain sobre terapia de movimiento, enlazada a investigación revisada por pares: danza y Parkinson, equilibrio y caídas, señales rítmicas.",
     "hero": {
       "pill": "Evidencia y fuentes",
       "title": "Lo que de verdad muestra la investigación",
@@ -1063,7 +1063,7 @@
   },
   "learn": {
     "seoTitle": "Guías de ejercicio para cuidadores de Parkinson | FreeBrain Learn",
-    "seoDescription": "Guías gratuitas y basadas en evidencia para cuidadores: cómo ayudar a un padre con Parkinson a hacer ejercicio de forma segura, y ejercicios de equilibrio seguros para hacer en casa. Cada afirmación enlaza a su fuente.",
+    "seoDescription": "Guías gratuitas para cuidadores basadas en evidencia: ejercicio seguro con Parkinson, equilibrio en casa — cada afirmación enlaza a su fuente.",
     "hero": {
       "pill": "FreeBrain Learn",
       "title": "Guías respaldadas por la evidencia para moverte mejor en casa",
@@ -1094,8 +1094,8 @@
     },
     "articles": {
       "safelyExercise": {
-        "seoTitle": "Cómo ayudar a tu padre con Parkinson a hacer ejercicio de forma segura | FreeBrain",
-        "seoDescription": "Guía para cuidadores sobre ejercicio seguro con Parkinson: autorización médica, horario de la medicación, rutinas sentado primero, señales de alarma y ritmos que ayudan ante la congelación de la marcha.",
+        "seoTitle": "Cómo ayudar a tu padre con Parkinson a ejercitarse | FreeBrain",
+        "seoDescription": "Guía para cuidadores: ejercicio seguro con Parkinson — autorización médica, horario de la medicación, rutinas sentado, señales de alarma y ritmos.",
         "title": "Cómo ayudar a tu padre con Parkinson a hacer ejercicio de forma segura",
         "intro": "Moverse es una de las cosas más poderosas que una familia puede hacer por un padre con Parkinson — y la forma más segura de empezar es despacio, con autorización y unas pocas reglas. Esta guía te acompaña paso a paso.",
         "sections": {
@@ -1178,8 +1178,8 @@
         }
       },
       "balanceExercises": {
-        "seoTitle": "Ejercicios de equilibrio seguros para Parkinson en casa | FreeBrain",
-        "seoDescription": "Una preparación segura del hogar y una breve rutina de equilibrio de sentado a pie para el Parkinson, respaldada por la evidencia Cochrane: el ejercicio reduce la tasa de caídas alrededor de un 23%.",
+        "seoTitle": "Ejercicios de equilibrio para Parkinson en casa | FreeBrain",
+        "seoDescription": "Preparación segura del hogar y breve rutina de equilibrio de sentado a pie para el Parkinson, con evidencia Cochrane: el ejercicio reduce las caídas un 23%.",
         "title": "Ejercicios de equilibrio seguros para Parkinson en casa",
         "intro": "El equilibrio es una de las primeras habilidades que el Parkinson erosiona — y una de las mejor protegidas por el entrenamiento. Esta guía te da una preparación segura de la sala y una rutina breve para hacer en casa, primero sentado y en pie solo cuando esté autorizado.",
         "sections": {
@@ -1271,8 +1271,8 @@
         }
       },
       "seatedExercises": {
-        "seoTitle": "Ejercicios sentados para el Parkinson: guía para cuidadores | FreeBrain",
-        "seoDescription": "Una rutina de ejercicio sentado y segura para el Parkinson — preparación de la silla, calentamiento, un programa completo sentado y cómo progresar, también para pacientes en silla de ruedas o con movilidad reducida.",
+        "seoTitle": "Ejercicios sentados para Parkinson y cuidadores | FreeBrain",
+        "seoDescription": "Rutina segura de ejercicio sentado para el Parkinson: preparar la silla, calentar, programa completo y cómo progresar — también en silla de ruedas.",
         "title": "Ejercicios sentados para el Parkinson: guía para cuidadores",
         "intro": "Los ejercicios sentados son la forma más segura de empezar — sin riesgo de caídas, viables cualquier día y realmente eficaces. Esta guía ofrece a los cuidadores una rutina completa desde un sillón firme y cómo progresar cuando el nivel actual se queda corto.",
         "sections": {
@@ -1360,8 +1360,8 @@
         }
       },
       "freezingOfGait": {
-        "seoTitle": "Cómo detener la congelación de la marcha en casa con Parkinson | FreeBrain",
-        "seoDescription": "Qué hacer cuando los pies se quedan pegados: las estrategias de señales con más evidencia, un manual paso a paso para cuidadores durante un episodio y una casa preparada para la congelación.",
+        "seoTitle": "Cómo detener la marcha congelada con Parkinson | FreeBrain",
+        "seoDescription": "Cuando los pies se quedan pegados: estrategias de señales con evidencia, un manual para cuidadores y una casa preparada para el freezing.",
         "title": "Cómo detener la congelación de la marcha en casa con Parkinson",
         "intro": "La congelación de la marcha — los pies que de repente se niegan a moverse — es una de las partes más comunes y más manejables del Parkinson. No es debilidad ni un signo de deterioro: es un problema de señal que el cerebro puede resolver con las señales adecuadas.",
         "sections": {

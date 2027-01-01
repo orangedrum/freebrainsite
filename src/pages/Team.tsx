@@ -20,7 +20,7 @@ const Team = () => {
     <div className="flex min-h-screen flex-col bg-background font-sans">
       <Helmet>
         <title>FreeBrain Research Team & Advisors | FreeBrain</title>
-        <meta name="description" content="Meet the FreeBrain research team and advisors — experts in neurology, movement therapy, and neuroscience driving our mission to make movement medicine accessible." />
+        <meta name="description" content="Meet the FreeBrain research team and advisors — experts in neurology, movement therapy, and neuroscience working to make movement medicine accessible." />
         <link rel="canonical" href="https://www.freethebrains.com/team" />
         <meta property="og:title" content="FreeBrain Research Team & Advisors | FreeBrain" />
         <meta property="og:description" content="Meet the FreeBrain research team and advisors — experts in neurology, movement therapy, and neuroscience." />

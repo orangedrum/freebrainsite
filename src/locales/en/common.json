@@ -27,7 +27,7 @@
     "title": "Bunny Escape Challenge",
     "subtitle": "A playful two-hand neuro exercise: make sure both hands are free and try this challenge.",
     "metaTitle": "Bunny Escape Hand Coordination Challenge | FreeBrain",
-    "metaDescription": "Try FreeBrain's playful two-hand neuro exercise. Keep both hands free, switch two illustrated hand poses as the pace speeds up, and see your self-reported time.",
+    "metaDescription": "Try FreeBrain's playful two-hand neuro exercise: keep both hands free, switch two illustrated hand poses as the pace speeds up, and check your time.",
     "prepareTitle": "Prepare Yourself",
     "handsStepTitle": "You'll Need Both Hands",
     "mobileSetup": "Place your phone down with the screen facing you to follow along.",
@@ -623,7 +623,7 @@
   },
   "pilot": {
     "seoTitle": "The FreeBrain Pilot — Q1 2027 | FreeBrain",
-    "seoDescription": "A 12-week pilot across 1–3 care facilities — what we're testing, how it runs, and how physical therapists, care facilities, academic partners and sponsors can take part.",
+    "seoDescription": "A 12-week pilot across 1–3 care facilities: what we're testing, how it runs, and how therapists, facilities, academics and sponsors can take part.",
     "hero": {
       "pill": "Q1 2027 · 12-Week Pilot",
       "title": "A pilot you can actually see inside",
@@ -746,7 +746,7 @@
   },
   "pilotHomes": {
     "seoTitle": "Free Weekly Movement Sessions for Your Care Home | FreeBrain",
-    "seoDescription": "12-week FreeBrain pilot for care homes: a free 1-hour in-person session every week, deeply discounted platform access, director reports — and a lifetime discount for facilities that complete all 12 weeks. Cancel anytime.",
+    "seoDescription": "12-week FreeBrain pilot for care homes: free weekly 1-hour sessions, discounted platform access, director reports, and a lifetime discount for completers.",
     "hero": {
       "pill": "12-Week Pilot · Free weekly session",
       "titleLead": "FREE",
@@ -810,8 +810,8 @@
     }
   },
   "lisbonPilot": {
-    "seoTitle": "Free Lisbon Tango Movement Pilot for Care Institutions | FreeBrain",
-    "seoDescription": "Free weekly 45-minute tango workshops for Lisbon care institutions supporting people with Parkinson's and cognitive decline. Staff-supervised. Apply by 30 Nov 2026.",
+    "seoTitle": "Free Lisbon Tango Pilot for Care Institutions | FreeBrain",
+    "seoDescription": "Free weekly 45-minute tango workshops for Lisbon care institutions supporting people with Parkinson's. Staff-supervised. Apply by 30 Nov 2026.",
     "heroTitle": "Lisbon Pilot",
     "heroSubtitle": "Neurohealth movement and Lisbon innovation",
     "signUp": "Sign Up",
@@ -935,7 +935,7 @@
       "5": "Cleveland Clinic"
     },
     "seoTitle": "The Evidence Behind Movement Therapy | FreeBrain",
-    "seoDescription": "Every movement therapy claim on FreeBrain, linked to peer-reviewed research: dance and Parkinson's, balance exercise and falls, rhythmic cueing, and exercise and the aging brain.",
+    "seoDescription": "Every movement therapy claim on FreeBrain, linked to peer-reviewed research: dance and Parkinson's, balance and falls, rhythmic cueing, and the aging brain.",
     "hero": {
       "pill": "Evidence & Sources",
       "title": "What the research actually shows",
@@ -1063,7 +1063,7 @@
   },
   "learn": {
     "seoTitle": "Parkinson's Exercise Guides for Caregivers | FreeBrain Learn",
-    "seoDescription": "Free, research-backed guides for caregivers: how to help a parent with Parkinson's exercise safely, and safe balance exercises to do at home. Every claim linked to its source.",
+    "seoDescription": "Free, research-backed caregiver guides: exercise safely with Parkinson's, balance exercises at home — every claim linked to its source.",
     "hero": {
       "pill": "FreeBrain Learn",
       "title": "Research-backed guides for safer movement at home",
@@ -1095,7 +1095,7 @@
     "articles": {
       "safelyExercise": {
         "seoTitle": "How to Help a Parent with Parkinson's Exercise Safely | FreeBrain",
-        "seoDescription": "A caregiver's guide to safe exercise with Parkinson's: medical clearance, medication timing, seated-first routines, stop signs, and rhythm cues that help freezing of gait.",
+        "seoDescription": "Caregiver's guide to safe Parkinson's exercise: medical clearance, medication timing, seated-first routines, stop signs, and rhythm cues for freezing.",
         "title": "How to Help a Parent with Parkinson's Exercise Safely",
         "intro": "Movement is one of the most powerful things a family can do for a parent with Parkinson's — and the safest way to start is slowly, with clearance and a few ground rules. This guide walks you through it, step by step.",
         "sections": {
@@ -1179,7 +1179,7 @@
       },
       "balanceExercises": {
         "seoTitle": "Safe Balance Exercises for Parkinson's at Home | FreeBrain",
-        "seoDescription": "A safe home setup and a short seated-to-standing balance routine for Parkinson's, backed by Cochrane evidence: exercise cuts the rate of falls by about 23%.",
+        "seoDescription": "A safe home setup and short seated-to-standing balance routine for Parkinson's, backed by Cochrane evidence: exercise cuts falls about 23%.",
         "title": "Safe Balance Exercises for Parkinson's at Home",
         "intro": "Balance is one of the first skills Parkinson's erodes — and one of the best protected by training. This guide gives you a safe room setup and a short routine you can do at home, seated first and standing only when cleared.",
         "sections": {
@@ -1272,7 +1272,7 @@
       },
       "seatedExercises": {
         "seoTitle": "Seated Exercises for Parkinson's: Caregiver Guide | FreeBrain",
-        "seoDescription": "A safe seated exercise routine for Parkinson's — chair setup, warm-up, a full seated program and how to progress, including for patients who use a wheelchair or have limited mobility.",
+        "seoDescription": "A safe seated Parkinson's exercise routine: chair setup, warm-up, a full program and how to progress — including wheelchair users.",
         "title": "Seated Exercises for Parkinson's: A Caregiver's Guide",
         "intro": "Seated exercises are the safest way to start — no fall risk, doable on any day, and genuinely effective. This guide gives caregivers a complete routine to run from a sturdy chair, plus how to progress once the current level feels easy.",
         "sections": {
@@ -1361,7 +1361,7 @@
       },
       "freezingOfGait": {
         "seoTitle": "How to Stop Freezing of Gait at Home with Parkinson's | FreeBrain",
-        "seoDescription": "What to do when the feet stick: the cueing strategies with the strongest evidence, a step-by-step playbook for caregivers during an episode, and a freeze-friendly home setup.",
+        "seoDescription": "When the feet stick: evidence-based cueing strategies, a caregiver playbook for each episode, and a freeze-friendly home setup.",
         "title": "How to Stop Freezing of Gait at Home with Parkinson's",
         "intro": "Freezing of gait — the feet suddenly refusing to move — is one of the most common and most manageable parts of Parkinson's. It is not weakness and it is not a sign of decline: it is a signal problem the brain can work around with the right cues.",
         "sections": {

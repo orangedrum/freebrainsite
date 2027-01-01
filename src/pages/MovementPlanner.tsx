@@ -64,7 +64,7 @@ export const MovementPlanner = () => {
             "description": "Build a personalized 10-minute movement plan for Parkinson's disease. Free tool for freezing of gait, tremor, and postural instability."
           })}
         </script>
-        <meta name="description" content="Build a personalized 10-minute movement plan for Parkinson's disease. Free tool for freezing of gait, tremor, and postural instability. Seated, assisted, or independent exercises." />
+        <meta name="description" content="Build a 10-minute movement plan for Parkinson's disease. Free tool for freezing of gait, tremor, and postural instability — seated, assisted, or solo." />
         <link rel="canonical" href="https://www.freethebrains.com/movement-planner" />
         <meta property="og:title" content="Free Movement Plan for Parkinson's Disease | FreeBrain" />
         <meta property="og:description" content="Build a personalized 10-minute movement plan for Parkinson's disease. Free tool for freezing of gait, tremor, and postural instability." />

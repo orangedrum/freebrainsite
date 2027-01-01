@@ -79,7 +79,7 @@ export const Movements = () => {
             "description": "Free guided movement videos for Parkinson's, MS, stroke recovery, epilepsy, and 15+ neurological conditions."
           })}
         </script>
-        <meta name="description" content="Free guided movement videos for Parkinson's, MS, stroke recovery, epilepsy, and 15+ neurological conditions. Filter by condition, mobility level, and session time. No equipment needed." />
+        <meta name="description" content="Free guided movement videos for Parkinson's, MS, stroke recovery, epilepsy, and 15+ conditions. Filter by condition and mobility — no equipment needed." />
         <link rel="canonical" href="https://www.freethebrains.com/movements" />
         <meta property="og:title" content="Free Movement Exercises for Neurological Conditions | FreeBrain" />
         <meta property="og:description" content="Free guided movement videos for Parkinson's, MS, stroke recovery, epilepsy, and 15+ neurological conditions." />

@@ -27,7 +27,7 @@
     "title": "Desafio de coordenação: o coelho escapa",
     "subtitle": "Um neuroexercício divertido para as duas mãos: deixe ambas as mãos livres e experimente este desafio.",
     "metaTitle": "Desafio de coordenação: o coelho escapa | FreeBrain",
-    "metaDescription": "Experimente o neuroexercício divertido para as duas mãos da FreeBrain. Mantenha ambas livres, alterne duas posições ilustradas conforme o ritmo acelera e veja seu tempo autodeclarado.",
+    "metaDescription": "Experimente o neuroexercício divertido para as duas mãos da FreeBrain: mantenha ambas livres, alterne duas posições ilustradas e veja seu tempo.",
     "prepareTitle": "Prepare-se",
     "handsStepTitle": "Você vai precisar das mãos",
     "mobileSetup": "Deixe o celular com a tela voltada para você para acompanhar o desafio.",
@@ -611,7 +611,7 @@
   },
   "pilot": {
     "seoTitle": "O Piloto FreeBrain — Q1 2027 | FreeBrain",
-    "seoDescription": "Um piloto de 12 semanas em 1–3 lares de cuidado — o que estamos testando, como funciona e como fisioterapeutas, lares de cuidado, parceiros acadêmicos e patrocinadores podem participar.",
+    "seoDescription": "Piloto de 12 semanas em 1–3 lares: o que testamos, como funciona e como fisioterapeutas, lares, acadêmicos e patrocinadores participam.",
     "hero": {
       "pill": "Q1 2027 · Piloto de 12 semanas",
       "title": "Um piloto que você pode ver por dentro",
@@ -733,8 +733,8 @@
     }
   },
   "pilotHomes": {
-    "seoTitle": "Sessões de movimento gratuitas todas as semanas para o seu lar de idosos | FreeBrain",
-    "seoDescription": "Piloto FreeBrain de 12 semanas para lares de cuidado: uma sessão presencial de 1 hora gratuita todas as semanas, acesso à plataforma com grande desconto, relatórios para a direção — e um desconto vitalício para lares que completam as 12 semanas. Cancele a qualquer momento.",
+    "seoTitle": "Sessões de movimento gratuitas para lares | FreeBrain",
+    "seoDescription": "Piloto FreeBrain de 12 semanas para lares: sessão presencial gratuita de 1 hora por semana, acesso com grande desconto, relatórios e desconto vitalício.",
     "hero": {
       "pill": "Piloto de 12 semanas · Sessão semanal grátis",
       "titleLead": "GRÁTIS",
@@ -798,7 +798,7 @@
     }
   },
   "lisbonPilot": {
-    "seoTitle": "Piloto gratuito de movimento com tango em Lisboa para instituições de cuidado | FreeBrain",
+    "seoTitle": "Piloto de tango grátis em Lisboa para instituições | FreeBrain",
     "seoDescription": "Workshops gratuitos semanais de tango (45 min) para instituições de cuidado de Lisboa, com supervisão da equipe. Inscrições até 30 de novembro de 2026.",
     "heroTitle": "Piloto de Lisboa",
     "heroSubtitle": "Neurosaúde, movimento e inovação em Lisboa",
@@ -923,7 +923,7 @@
       "5": "Clínica Cleveland"
     },
     "seoTitle": "A evidência por trás da terapia de movimento | FreeBrain",
-    "seoDescription": "Cada afirmação sobre terapia de movimento no FreeBrain, ligada a investigação revista por pares: dança e Parkinson, exercício de equilíbrio e quedas, sinais rítmicos e exercício e o cérebro envelhecido.",
+    "seoDescription": "Cada afirmação do FreeBrain sobre terapia de movimento, ligada a investigação revista por pares: danza e Parkinson, equilíbrio e quedas, sinais rítmicos.",
     "hero": {
       "pill": "Evidência e fontes",
       "title": "O que a investigação realmente mostra",
@@ -1062,8 +1062,8 @@
     }
   },
   "learn": {
-    "seoTitle": "Guias de exercícios para cuidadores de Parkinson | FreeBrain Learn",
-    "seoDescription": "Guias gratuitos e baseados em evidências para cuidadores: como ajudar um pai com Parkinson a fazer exercício com segurança e exercícios de equilíbrio seguros em casa. Cada afirmação tem ligação à sua fonte.",
+    "seoTitle": "Guias de exercício para cuidadores de Parkinson | FreeBrain Learn",
+    "seoDescription": "Guias gratuitos para cuidadores baseados em evidência: exercício seguro com Parkinson, equilíbrio em casa — cada afirmação com fonte.",
     "hero": {
       "pill": "FreeBrain Learn",
       "title": "Guias respaldados por evidências para mais segurança em casa",
@@ -1094,8 +1094,8 @@
     },
     "articles": {
       "safelyExercise": {
-        "seoTitle": "Como ajudar um pai com Parkinson a fazer exercício com segurança | FreeBrain",
-        "seoDescription": "Guia para cuidadores sobre exercício seguro com Parkinson: autorização médica, horário da medicação, rotinas sentado primeiro, sinais de paragem e ritmos que ajudam na congelação da marcha.",
+        "seoTitle": "Como ajudar um pai com Parkinson a exercitar-se | FreeBrain",
+        "seoDescription": "Guia para cuidadores: exercício seguro com Parkinson — autorização médica, horário da medicação, rotinas sentado, sinais de paragem e ritmos.",
         "title": "Como ajudar um pai com Parkinson a fazer exercício com segurança",
         "intro": "Mover-se é uma das coisas mais poderosas que uma família pode fazer por um pai com Parkinson — e a forma mais segura de começar é devagar, com autorização e algumas regras. Este guia acompanha-o passo a passo.",
         "sections": {
@@ -1178,8 +1178,8 @@
         }
       },
       "balanceExercises": {
-        "seoTitle": "Exercícios de equilíbrio seguros para Parkinson em casa | FreeBrain",
-        "seoDescription": "Uma preparação segura da casa e uma breve rotina de equilíbrio de sentado para em pé no Parkinson, respaldada pela evidência Cochrane: o exercício reduz a taxa de quedas em cerca de 23%.",
+        "seoTitle": "Exercícios de equilibrio para Parkinson em casa | FreeBrain",
+        "seoDescription": "Preparação segura da casa e breve rotina de equilíbrio de sentado para em pé no Parkinson, com evidência Cochrane: o exercício reduz quedas cerca de 23%.",
         "title": "Exercícios de equilíbrio seguros para Parkinson em casa",
         "intro": "O equilíbrio é uma das primeiras habilidades que o Parkinson erosiona — e uma das melhor protegidas pelo treino. Este guia dá-lhe uma preparação segura da sala e uma breve rotina para fazer em casa, primeiro sentado e em pé só quando autorizado.",
         "sections": {
@@ -1271,8 +1271,8 @@
         }
       },
       "seatedExercises": {
-        "seoTitle": "Exercícios sentados para o Parkinson: guia para cuidadores | FreeBrain",
-        "seoDescription": "Uma rotina de exercícios sentados e segura para o Parkinson — preparação da cadeira, aquecimento, um programa completo sentado e como progredir, também para pacientes em cadeira de rodas ou com mobilidade reduzida.",
+        "seoTitle": "Exercícios sentados para Parkinson e cuidadores | FreeBrain",
+        "seoDescription": "Rotina segura de exercícios sentados para o Parkinson: preparar a cadeira, aquecer, programa completo e como progredir — também em cadeira de rodas.",
         "title": "Exercícios sentados para o Parkinson: guia para cuidadores",
         "intro": "Os exercícios sentados são a forma mais segura de começar — sem risco de quedas, viáveis em qualquer dia e realmente eficazes. Este guia dá aos cuidadores uma rotina completa a partir de uma cadeira firme e como progredir quando o nível atual já fica fácil.",
         "sections": {
@@ -1360,8 +1360,8 @@
         }
       },
       "freezingOfGait": {
-        "seoTitle": "Como parar a congelação da marcha em casa com Parkinson | FreeBrain",
-        "seoDescription": "O que fazer quando os pés ficam agarrados: as estratégias de sinalização com mais evidência, um manual passo a passo para cuidadores durante um episódio e uma casa preparada para a congelação.",
+        "seoTitle": "Como parar a congelação da marcha com Parkinson | FreeBrain",
+        "seoDescription": "Quando os pés ficam agarrados: estratégias de sinalização com evidência, um manual para cuidadores e uma casa preparada para a congelação.",
         "title": "Como parar a congelação da marcha em casa com Parkinson",
         "intro": "A congelação da marcha — os pés que de repente se recusam a mover-se — é uma das partes mais comuns e mais geríveis do Parkinson. Não é fraqueza nem sinal de deterioração: é um problema de sinal que o cérebro contorna com as sinalizações certas.",
         "sections": {
