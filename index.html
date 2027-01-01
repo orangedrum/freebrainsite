@@ -22,17 +22,12 @@
       "2 instances of meta description" and conflicting canonicals
       (https://www.freethebrains.com/ vs /movement-planner), which made Bing
       treat every page as an alternate of the homepage.
-      og/twitter tags stay here as the non-JS fallback for link previews.
+      og/twitter tags follow the same rule: every route renders exactly one
+      set through react-helmet-async, and the prerender step bakes them into
+      each route's static HTML, so link previews still work without JS.
+      Static copies here made every share show the homepage title/URL
+      (first tag wins in scrapers).
     -->
-    <meta property="og:title" content="FreeBrain — Movement Therapy for Neurological Conditions" />
-    <meta property="og:description" content="FreeBrain offers movement therapy, guided exercises, and personalized plans for Parkinson's, MS, stroke recovery, and other neurological conditions." />
-    <meta property="og:type" content="website" />
-    <meta property="og:image" content="https://vibe.filesafe.space/1782179753705442134/assets/de6cc338-aff0-4728-a0d5-b16baa753da7.png" />
-    <meta property="og:url" content="https://www.freethebrains.com/" />
-    <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:title" content="FreeBrain — Movement Therapy for Neurological Conditions" />
-    <meta name="twitter:description" content="FreeBrain offers movement therapy, guided exercises, and personalized plans for Parkinson's, MS, stroke recovery, and other neurological conditions." />
-    <meta name="twitter:image" content="https://vibe.filesafe.space/1782179753705442134/assets/de6cc338-aff0-4728-a0d5-b16baa753da7.png" />
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",

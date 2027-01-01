@@ -25,7 +25,9 @@ const Pilot = () => {
         <meta property="og:description" content={t("pilot.seoDescription")} />
         <meta property="og:url" content="https://www.freethebrains.com/pilot" />
         <meta property="og:type" content="website" />
+        <meta property="og:image" content="https://vibe.filesafe.space/1782179753705442134/assets/de6cc338-aff0-4728-a0d5-b16baa753da7.png" />
         <meta name="twitter:card" content="summary_large_image" />
+        <meta name="twitter:image" content="https://vibe.filesafe.space/1782179753705442134/assets/de6cc338-aff0-4728-a0d5-b16baa753da7.png" />
         <meta name="twitter:title" content={t("pilot.seoTitle")} />
         <meta name="twitter:description" content={t("pilot.seoDescription")} />
       </Helmet>

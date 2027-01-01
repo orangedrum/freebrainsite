@@ -70,7 +70,9 @@ export const MovementPlanner = () => {
         <meta property="og:description" content="Build a personalized 10-minute movement plan for Parkinson's disease. Free tool for freezing of gait, tremor, and postural instability." />
         <meta property="og:url" content="https://www.freethebrains.com/movement-planner" />
         <meta property="og:type" content="website" />
+        <meta property="og:image" content="https://vibe.filesafe.space/1782179753705442134/assets/de6cc338-aff0-4728-a0d5-b16baa753da7.png" />
         <meta name="twitter:card" content="summary_large_image" />
+        <meta name="twitter:image" content="https://vibe.filesafe.space/1782179753705442134/assets/de6cc338-aff0-4728-a0d5-b16baa753da7.png" />
         <meta name="twitter:title" content="Free Movement Plan for Parkinson's Disease | FreeBrain" />
         <meta name="twitter:description" content="Build a personalized 10-minute movement plan for Parkinson's disease. Free tool for freezing of gait, tremor, and postural instability." />
       </Helmet>
